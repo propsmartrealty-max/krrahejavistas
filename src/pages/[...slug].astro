@@ -18,11 +18,16 @@ const { data, slugKey } = Astro.props;
 
 const isArticle = data.category === 'blog';
 const pillarMap: Record<string, string> = {
-  'location': '/location/baner-annexe-pune',
-  'configurations': '/configurations/luxury-apartments-mahalunge',
-  'lifestyle': '/lifestyle/ultra-luxury-living-pune',
-  'investment': '/investment/real-estate-investment-baner-annexe',
-  'compare': '/compare/best-projects-in-mahalunge'
+  'location': '/project/location',
+  'configuration': '/project/floorplans',
+  'configurations': '/project/floorplans',
+  'lifestyle': '/project/amenities',
+  'investment': '/project/masterplan',
+  'compare': '/compare/best-luxury-projects-near-hinjewadi',
+  'brand': '/',
+  'micro-market': '/project/location',
+  'luxury': '/project/floorplans',
+  'Pune_Real_Estate': '/directory'
 };
 
 const breadcrumbItems = [
@@ -40,11 +45,14 @@ const schemas = [
   synthesized.schemas.product,
   synthesized.schemas.article,
 ].filter(Boolean) as Record<string, any>[];
+
+const pageKeywords = `${data.h1}, K Raheja Corp Vistas Mahalunge, K Raheja Vistas, Raheja Vistas Baner Annex, Mahalunge Pune real estate, K Raheja Corp Homes`;
 ---
 
 <BaseLayout
   title={data.title}
   description={data.description}
+  keywords={pageKeywords}
   canonical={`https://www.krahejacorpvistas.com/${slugKey}`}
   schemas={schemas}
   article={isArticle}

@@ -60,7 +60,7 @@ export async function onRequest(context) {
       <g:id>krv-2bhk-deck-001</g:id>
       <g:title><![CDATA[K Raheja Vistas - Luxury 2 BHK Deck Residence, Mahalunge Pune]]></g:title>
       <g:description><![CDATA[Ultra-premium 2 BHK deck residence at K Raheja Vistas, Baner Annexe, Mahalunge, West Pune. 75% open spaces, twin clubhouses, 5 mins from Hinjewadi IT Park. MahaRERA: PR1260002501530.]]></g:description>
-      <g:link>https://${CANONICAL_HOST}/configurations/luxury-2-bhk-apartments-mahalunge</g:link>
+      <g:link>https://${CANONICAL_HOST}/project/floorplans?type=2bhk</g:link>
       <g:image_link>https://${CANONICAL_HOST}/assets/living_room.jpg</g:image_link>
       <g:price>11000000.00 INR</g:price>
       <g:condition>new</g:condition>
@@ -78,7 +78,7 @@ export async function onRequest(context) {
       <g:id>krv-3bhk-deck-001</g:id>
       <g:title><![CDATA[K Raheja Vistas - Premium 3 BHK Deck Residence, Mahalunge Pune]]></g:title>
       <g:description><![CDATA[Ultra-luxury 3 BHK deck residence at K Raheja Vistas, Baner Annexe. Expansive private decks, temperature-controlled pool, smart home integration. MahaRERA: PR1260002501530.]]></g:description>
-      <g:link>https://${CANONICAL_HOST}/configurations/3-bhk-premium-deck-residences-baner-annexe</g:link>
+      <g:link>https://${CANONICAL_HOST}/project/floorplans?type=3bhk</g:link>
       <g:image_link>https://${CANONICAL_HOST}/assets/actual_3bhk_floorplan.jpg</g:image_link>
       <g:price>14500000.00 INR</g:price>
       <g:condition>new</g:condition>
@@ -96,7 +96,7 @@ export async function onRequest(context) {
       <g:id>krv-4bhk-premium-001</g:id>
       <g:title><![CDATA[K Raheja Vistas - Spacious 4 BHK Premium Home, Baner Annexe Pune]]></g:title>
       <g:description><![CDATA[Palatial 4 BHK premium home at K Raheja Vistas Mahalunge. Multi-generational luxury living with private decks, panoramic views, and resort-style amenities in West Pune.]]></g:description>
-      <g:link>https://${CANONICAL_HOST}/configurations/luxury-4-bhk-homes-mahalunge</g:link>
+      <g:link>https://${CANONICAL_HOST}/project/floorplans?type=4bhk</g:link>
       <g:image_link>https://${CANONICAL_HOST}/assets/actual_clubhouse.jpg</g:image_link>
       <g:price>22000000.00 INR</g:price>
       <g:condition>new</g:condition>
@@ -114,7 +114,7 @@ export async function onRequest(context) {
       <g:id>krv-duplex-001</g:id>
       <g:title><![CDATA[K Raheja Vistas - Exclusive Duplex Residence, Mahalunge West Pune]]></g:title>
       <g:description><![CDATA[Extraordinary double-height duplex residence at K Raheja Vistas, Baner Annexe. Two-floor luxury living with private terraces and panoramic Baner hill views.]]></g:description>
-      <g:link>https://${CANONICAL_HOST}/configurations/exclusive-duplex-mahalunge</g:link>
+      <g:link>https://${CANONICAL_HOST}/project/floorplans?type=duplex</g:link>
       <g:image_link>https://${CANONICAL_HOST}/assets/living_room.jpg</g:image_link>
       <g:price>28000000.00 INR</g:price>
       <g:condition>new</g:condition>
@@ -132,7 +132,7 @@ export async function onRequest(context) {
       <g:id>krv-penthouse-001</g:id>
       <g:title><![CDATA[K Raheja Vistas - Sky Penthouse, Mahalunge Baner Annexe Pune]]></g:title>
       <g:description><![CDATA[The pinnacle of luxury living — Sky Penthouses at K Raheja Vistas Mahalunge. 360-degree panoramic views, exclusive sky deck, premium concierge. The crown of West Pune.]]></g:description>
-      <g:link>https://${CANONICAL_HOST}/configurations/sky-penthouse-baner-annexe-pune</g:link>
+      <g:link>https://${CANONICAL_HOST}/project/floorplans?type=penthouse</g:link>
       <g:image_link>https://${CANONICAL_HOST}/assets/actual_master_layout.jpg</g:image_link>
       <g:price>45000000.00 INR</g:price>
       <g:condition>new</g:condition>

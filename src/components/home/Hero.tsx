@@ -27,7 +27,7 @@ export default function Hero({ personalizedHeadline = "A 7.5-acre masterpiece at
         <motion.div style={{ y, opacity, scale }} className="w-full h-full origin-center relative">
           <Image 
             src="/assets/hero-masterpiece.jpg" 
-            alt="K Raheja Vistas Mahalunge" 
+            alt="K Raheja Corp Vistas Mahalunge — Ultra-Luxury 2, 3 & 4 BHK in Baner Annexe Pune" 
             fill
             priority
             fetchPriority="high"
@@ -49,11 +49,16 @@ export default function Hero({ personalizedHeadline = "A 7.5-acre masterpiece at
           transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
           className="mb-6 flex flex-col items-center"
         >
-          <span className="text-[var(--color-luxury-gold)] tracking-[0.4em] uppercase text-xs md:text-sm font-semibold mb-6 block drop-shadow-lg">
-            K Raheja Corp Presents
-          </span>
-          <h1 className="text-6xl md:text-8xl lg:text-[10rem] font-serif text-[var(--color-luxury-pearl)] leading-[0.9] tracking-tight drop-shadow-2xl font-light">
-            VISTAS<span className="text-[var(--color-luxury-gold)] block text-5xl md:text-7xl lg:text-8xl italic mt-2 tracking-normal drop-shadow-xl">Mahalunge</span>
+          <h1 className="text-center font-serif text-[var(--color-luxury-pearl)] drop-shadow-2xl font-light">
+            <span className="block text-xs sm:text-sm md:text-base text-[var(--color-luxury-gold)] font-sans uppercase tracking-[0.35em] font-semibold mb-3">
+              K Raheja Corp Homes
+            </span>
+            <span className="block text-5xl sm:text-7xl md:text-8xl lg:text-9xl leading-[0.92] tracking-tight">
+              K RAHEJA VISTAS
+            </span>
+            <span className="text-[var(--color-luxury-gold)] block text-3xl sm:text-5xl md:text-6xl lg:text-7xl italic mt-3 tracking-normal drop-shadow-xl font-serif">
+              Mahalunge • Baner Annexe, Pune
+            </span>
           </h1>
         </motion.div>
 

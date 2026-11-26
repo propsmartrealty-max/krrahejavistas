@@ -9,25 +9,38 @@ const rootDir = path.resolve(__dirname, '..');
 const DOMAIN = 'https://www.krahejacorpvistas.com';
 const now = new Date().toISOString();
 
-// 1. Read active programmatic keys from active-routes.ts
-const activeRoutesFile = fs.readFileSync(path.join(rootDir, 'src/lib/seo/active-routes.ts'), 'utf8');
+// 1. Read active programmatic keys matching active-routes.ts
 const seoDb = JSON.parse(fs.readFileSync(path.join(rootDir, 'src/data/seo-database.json'), 'utf8'));
 
-// Filter active keys exactly matching active-routes logic
 const allKeys = Object.keys(seoDb);
-const priorityKeys = allKeys.filter((k) => {
-  const cat = seoDb[k]?.category;
-  return (
-    cat === 'brand' ||
-    cat === 'comparison' ||
-    cat === 'blog' ||
-    cat === 'luxury' ||
-    cat === 'configuration' ||
-    cat === 'Pune_Real_Estate'
-  );
+const highIntentCategories = new Set([
+  'brand',
+  'micro-market',
+  'intent',
+  'luxury',
+  'configuration',
+  'comparison',
+  'blog',
+  'Pune_Real_Estate'
+]);
+
+const coreKeys = allKeys.filter((k) => highIntentCategories.has(seoDb[k]?.category));
+
+const mahalungeKeys = allKeys.filter((k) => {
+  if (highIntentCategories.has(seoDb[k]?.category)) return false;
+  const s = (k + ' ' + (seoDb[k]?.title || '')).toLowerCase();
+  return s.includes('mahalunge');
 });
-const otherKeys = allKeys.filter((k) => !priorityKeys.includes(k)).slice(0, 100);
-const activeProgrammaticKeys = Array.from(new Set([...priorityKeys, ...otherKeys]));
+
+const banerKeys = allKeys.filter((k) => {
+  if (highIntentCategories.has(seoDb[k]?.category)) return false;
+  const s = (k + ' ' + (seoDb[k]?.title || '')).toLowerCase();
+  return !s.includes('mahalunge') && s.includes('baner');
+}).slice(0, 500);
+
+const activeProgrammaticKeys = Array.from(
+  new Set([...coreKeys, ...mahalungeKeys, ...banerKeys])
+);
 
 // 2. Define all core static pages
 const corePages = [

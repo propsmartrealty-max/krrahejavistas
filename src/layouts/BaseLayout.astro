@@ -8,6 +8,7 @@ import AiChatWidget from '@/components/ui/AiChatWidget';
 interface Props {
   title?: string;
   description?: string;
+  keywords?: string;
   canonical?: string;
   ogImage?: string;
   schemas?: Record<string, any>[];
@@ -15,8 +16,9 @@ interface Props {
 }
 
 const {
-  title = "K Raheja Vistas Mahalunge | Ultra-Luxury 2, 3 & 4 BHK Deck Homes in Pune",
-  description = "Discover K Raheja Vistas Mahalunge — 7.5-acre ultra-luxury deck residences at Baner Annexe, Pune by K Raheja Corp. 2, 3 & 4 BHK starting ₹1.10 Cr. MahaRERA: PR1260002501530. Get official price & brochure.",
+  title = "K Raheja Corp Vistas Mahalunge | 2, 3 & 4 BHK Baner Annexe, Pune",
+  description = "Official Site: K Raheja Corp Vistas Mahalunge — 7.5-acre ultra-luxury deck residences at Baner Annexe, Pune by K Raheja Corp Homes. 2, 3 & 4 BHK starting ₹93 Lakhs*. 5 mins to Hinjewadi IT Park. MahaRERA: PR1260002501530. Floor plans & brochure.",
+  keywords = "K Raheja Corp, K Raheja Vistas, K Raheja Vistas Mahalunge, K Raheja Corp Vistas Mahalunge, Raheja Vistas Baner Annex, Raheja Vistas Baner Annexe Pune, K Raheja Mahalunge, K Raheja Corp Homes, Flats in Mahalunge, 2 BHK in Mahalunge, 3 BHK in Mahalunge, 4 BHK in Mahalunge, Luxury Apartments Baner Annexe, PR1260002501530",
   canonical = Astro.url.href,
   ogImage = "https://www.krahejacorpvistas.com/assets/og-image.jpg",
   schemas = []
@@ -29,7 +31,16 @@ const fullCanonical = canonical.startsWith('http') ? canonical : `${DOMAIN}${can
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": ["RealEstateAgent", "LocalBusiness", "Organization", "ApartmentComplex"],
-  "name": "K Raheja Vistas Mahalunge Pune",
+  "name": "K Raheja Corp Vistas Mahalunge Pune",
+  "alternateName": [
+    "K Raheja Corp Vistas",
+    "K Raheja Vistas Mahalunge",
+    "K Raheja Corp Homes Pune",
+    "Raheja Vistas Baner Annex",
+    "Raheja Vistas Baner Annexe",
+    "Raheja Baner NX",
+    "K Raheja Mahalunge"
+  ],
   "legalName": "K Raheja Corp",
   "image": `${DOMAIN}/assets/k-raheja-corp-logo.svg`,
   "@id": DOMAIN,
@@ -155,16 +166,22 @@ const organizationSchema = {
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "K Raheja Vistas Mahalunge",
+  "name": "K Raheja Corp Vistas Mahalunge",
   "alternateName": [
+    "K Raheja Corp Vistas",
+    "K Raheja Vistas Mahalunge",
     "K Raheja Vistas",
     "Raheja Vistas Mahalunge",
-    "K Raheja Corp Vistas",
+    "Raheja Vistas Baner Annex",
+    "Raheja Vistas Baner Annexe",
+    "Raheja Baner NX",
+    "K Raheja Corp Homes",
+    "K Raheja Mahalunge",
     "Raheja Vistas Pune"
   ],
   "url": DOMAIN,
   "@id": `${DOMAIN}/#website`,
-  "description": "Official website of K Raheja Vistas Mahalunge — ultra-luxury 2, 3 & 4 BHK deck residences at Baner Annexe, Pune by K Raheja Corp.",
+  "description": "Official website of K Raheja Corp Vistas Mahalunge — ultra-luxury 2, 3 & 4 BHK deck residences at Baner Annexe, Pune by K Raheja Corp.",
   "inLanguage": "en-IN",
   "publisher": {
     "@type": "Organization",
@@ -342,6 +359,7 @@ const floorPlanSchemas = [
     <!-- Primary Metadata -->
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="keywords" content={keywords} />
     <link rel="canonical" href={fullCanonical} />
 
     <!-- Google Site Name & Branding -->

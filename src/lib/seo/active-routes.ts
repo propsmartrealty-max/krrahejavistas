@@ -12,24 +12,37 @@ export interface SeoPageData {
 const db = seoDatabase as Record<string, SeoPageData>;
 const allKeys = Object.keys(db);
 
-// High-intent clusters: brand, comparison, blog, configuration, luxury, Pune_Real_Estate
-const priorityKeys = allKeys.filter((k) => {
-  const cat = db[k]?.category;
-  return (
-    cat === 'brand' ||
-    cat === 'comparison' ||
-    cat === 'blog' ||
-    cat === 'luxury' ||
-    cat === 'configuration' ||
-    cat === 'Pune_Real_Estate'
-  );
+// 1. High-intent priority categories: developer brand, micro-market, intent, luxury, configurations
+const highIntentCategories = new Set([
+  'brand',
+  'micro-market',
+  'intent',
+  'luxury',
+  'configuration',
+  'comparison',
+  'blog',
+  'Pune_Real_Estate'
+]);
+
+const coreKeys = allKeys.filter((k) => highIntentCategories.has(db[k]?.category));
+
+// 2. High-intent Mahalunge queries (all keys targeting mahalunge in slug or title)
+const mahalungeKeys = allKeys.filter((k) => {
+  if (highIntentCategories.has(db[k]?.category)) return false;
+  const s = (k + ' ' + (db[k]?.title || '')).toLowerCase();
+  return s.includes('mahalunge');
 });
 
-// Top location & investment clusters
-const otherKeys = allKeys.filter((k) => !priorityKeys.includes(k)).slice(0, 100);
+// 3. High-intent Baner queries (top keys targeting baner in slug or title)
+const banerKeys = allKeys.filter((k) => {
+  if (highIntentCategories.has(db[k]?.category)) return false;
+  const s = (k + ' ' + (db[k]?.title || '')).toLowerCase();
+  return !s.includes('mahalunge') && s.includes('baner');
+}).slice(0, 500);
 
+// Combine and deduplicate
 export const activeProgrammaticKeys: string[] = Array.from(
-  new Set([...priorityKeys, ...otherKeys])
+  new Set([...coreKeys, ...mahalungeKeys, ...banerKeys])
 );
 
 export const activeProgrammaticKeySet: Set<string> = new Set(activeProgrammaticKeys);
