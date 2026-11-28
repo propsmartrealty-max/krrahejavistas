@@ -39,10 +39,10 @@ export default function Header() {
         }`}
       >
         {/* Single Liner Brand Logo & Text */}
-        <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group flex-shrink-0">
+        <Link href="/" aria-label="K Raheja Corp Vistas Mahalunge — Home" className="flex items-center gap-2.5 sm:gap-3 group flex-shrink-0">
           <Image 
             src="/assets/logo.png" 
-            alt="K Raheja Corp Logo" 
+            alt="K Raheja Corp Vistas Mahalunge Logo" 
             width={34} 
             height={34} 
             className="h-8 w-8 sm:h-9 sm:w-9 object-contain drop-shadow-md group-hover:scale-105 transition-transform" 

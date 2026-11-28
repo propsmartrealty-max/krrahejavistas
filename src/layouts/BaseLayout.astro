@@ -17,7 +17,7 @@ interface Props {
 }
 
 const {
-  title = "K Raheja Corp Vistas Mahalunge | 2, 3 & 4 BHK Baner Annexe, Pune",
+  title = "K Raheja Corp Vistas Mahalunge | 2, 3 & 4 BHK Baner Annexe",
   description = "Official Site: K Raheja Corp Vistas Mahalunge — 7.5-acre ultra-luxury deck residences at Baner Annexe, Pune by K Raheja Corp Homes. 2, 3 & 4 BHK starting ₹93 Lakhs*. 5 mins to Hinjewadi IT Park. MahaRERA: PR1260002501530. Floor plans & brochure.",
   keywords = "K Raheja Corp, K Raheja Vistas, K Raheja Vistas Mahalunge, K Raheja Corp Vistas Mahalunge, Raheja Vistas Baner Annex, Raheja Vistas Baner Annexe Pune, K Raheja Mahalunge, K Raheja Corp Homes, Flats in Mahalunge, 2 BHK in Mahalunge, 3 BHK in Mahalunge, 4 BHK in Mahalunge, Luxury Apartments Baner Annexe, PR1260002501530",
   canonical = Astro.url.href,
@@ -27,13 +27,16 @@ const {
 } = Astro.props;
 
 const DOMAIN = "https://www.krahejacorpvistas.com";
+const SITE_NAME = "K Raheja Corp Vistas Mahalunge";
 const fullCanonical = canonical.startsWith('http') ? canonical : `${DOMAIN}${canonical}`;
+const isHomePage = !noindex && (fullCanonical === DOMAIN || fullCanonical === `${DOMAIN}/`);
+const isFloorPlansOrHome = !noindex && (isHomePage || fullCanonical.startsWith(`${DOMAIN}/project/floorplans`));
 
 // Core E-E-A-T RealEstateAgent & ApartmentComplex schema
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": ["RealEstateAgent", "LocalBusiness", "Organization", "ApartmentComplex"],
-  "name": "K Raheja Corp Vistas Mahalunge Pune",
+  "name": SITE_NAME,
   "alternateName": [
     "K Raheja Corp Vistas",
     "K Raheja Vistas Mahalunge",
@@ -45,8 +48,8 @@ const organizationSchema = {
   ],
   "legalName": "K Raheja Corp",
   "image": `${DOMAIN}/assets/k-raheja-corp-logo.svg`,
-  "@id": DOMAIN,
-  "url": DOMAIN,
+  "@id": `${DOMAIN}/#organization`,
+  "url": `${DOMAIN}/`,
   "telephone": "+91-7744009295",
   "sameAs": [
     "https://www.wikidata.org/wiki/Q6342823",
@@ -164,24 +167,17 @@ const organizationSchema = {
   }
 };
 
-// Google Site Name WebSite Schema
+// Google Site Name WebSite Schema (emitted strictly on homepage per Google guidelines)
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "K Raheja Corp Vistas Mahalunge",
+  "name": SITE_NAME,
   "alternateName": [
-    "K Raheja Corp Vistas",
     "K Raheja Vistas Mahalunge",
-    "K Raheja Vistas",
-    "Raheja Vistas Mahalunge",
-    "Raheja Vistas Baner Annex",
-    "Raheja Vistas Baner Annexe",
-    "Raheja Baner NX",
-    "K Raheja Corp Homes",
-    "K Raheja Mahalunge",
-    "Raheja Vistas Pune"
+    "K Raheja Corp Vistas",
+    "K Raheja Vistas"
   ],
-  "url": DOMAIN,
+  "url": `${DOMAIN}/`,
   "@id": `${DOMAIN}/#website`,
   "description": "Official website of K Raheja Corp Vistas Mahalunge — ultra-luxury 2, 3 & 4 BHK deck residences at Baner Annexe, Pune by K Raheja Corp.",
   "inLanguage": "en-IN",
@@ -195,14 +191,6 @@ const websiteSchema = {
       "width": 512,
       "height": 512
     }
-  },
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": {
-      "@type": "EntryPoint",
-      "urlTemplate": `${DOMAIN}/directory?q={search_term_string}`
-    },
-    "query-input": "required name=search_term_string"
   }
 };
 
@@ -365,8 +353,8 @@ const floorPlanSchemas = [
     <link rel="canonical" href={fullCanonical} />
 
     <!-- Google Site Name & Branding -->
-    <meta name="application-name" content="K Raheja Vistas Mahalunge" />
-    <meta name="apple-mobile-web-app-title" content="K Raheja Vistas Mahalunge" />
+    <meta name="application-name" content={SITE_NAME} />
+    <meta name="apple-mobile-web-app-title" content={SITE_NAME} />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="mobile-web-app-capable" content="yes" />
 
@@ -404,7 +392,7 @@ const floorPlanSchemas = [
     <meta property="og:url" content={fullCanonical} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:site_name" content="K Raheja Vistas Mahalunge" />
+    <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -428,10 +416,10 @@ const floorPlanSchemas = [
     <link rel="alternate" type="application/rss+xml" title="K Raheja Vistas - Google Shopping & Merchant Feed" href="https://www.krahejacorpvistas.com/api/google-merchant-feed" />
 
     <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
-    <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
-    <script type="application/ld+json" set:html={JSON.stringify(videoSchema)} />
-    {floorPlanSchemas.map((fp) => (
+    {isHomePage && <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />}
+    {!noindex && <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />}
+    {isHomePage && <script type="application/ld+json" set:html={JSON.stringify(videoSchema)} />}
+    {isFloorPlansOrHome && floorPlanSchemas.map((fp) => (
       <script type="application/ld+json" set:html={JSON.stringify(fp)} />
     ))}
     {schemas.map((schema) => (

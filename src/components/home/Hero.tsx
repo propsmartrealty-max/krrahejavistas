@@ -53,11 +53,11 @@ export default function Hero({ personalizedHeadline = "A 7.5-acre masterpiece at
             <span className="block text-xs sm:text-sm md:text-base text-[var(--color-luxury-gold)] font-sans uppercase tracking-[0.35em] font-semibold mb-3">
               K Raheja Corp Homes
             </span>
-            <span className="block text-5xl sm:text-7xl md:text-8xl lg:text-9xl leading-[0.92] tracking-tight">
-              K RAHEJA VISTAS
+            <span className="block text-5xl sm:text-7xl md:text-8xl lg:text-9xl leading-[0.92] tracking-tight uppercase">
+              K Raheja Corp Vistas
             </span>
             <span className="text-[var(--color-luxury-gold)] block text-3xl sm:text-5xl md:text-6xl lg:text-7xl italic mt-3 tracking-normal drop-shadow-xl font-serif">
-              Mahalunge • Baner Annexe, Pune
+              Mahalunge, Baner Annexe, Pune
             </span>
           </h1>
         </motion.div>

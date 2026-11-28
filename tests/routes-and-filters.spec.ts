@@ -12,7 +12,7 @@ test.describe('Core Routes, Filters & Lead Capture Verification', () => {
 
     await page.goto('/');
     await expect(page).toHaveTitle(/K Raheja Corp Vistas Mahalunge/);
-    await expect(page.locator('h1')).toContainText('K RAHEJA VISTAS');
+    await expect(page.locator('h1')).toContainText(/K Raheja Corp Vistas/i);
     await expect(page.locator('a[href="/project/specifications"]')).toHaveCount(0);
     await expect(page.locator('a[href="/updates"]').first()).toBeVisible();
   });

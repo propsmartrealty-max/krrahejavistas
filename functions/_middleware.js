@@ -302,9 +302,6 @@ export async function onRequest(context) {
         // A. HEAD TAG STREAM ENRICHMENT
         .on("head", {
           element(el) {
-            // Google Search Console Instant Verification Tag
-            el.append(`    <meta name="google-site-verification" content="${GSC_VERIFICATION_TOKEN}" />\n`, { html: true });
-
             // Edge Telemetry & Geo Metadata
             el.append(`\n    <!-- Cloudflare Edge Anycast Telemetry & Real-Time Geo Routing -->\n`, { html: true });
             el.append(`    <meta name="cf-edge-pop" content="${colo}" />\n`, { html: true });
@@ -319,9 +316,6 @@ export async function onRequest(context) {
               el.append(`    <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />\n`, { html: true });
               el.append(`    <meta name="ai-search-indexable" content="true" />\n`, { html: true });
             }
-
-            // High Priority Hero Image Preload for 100/100 LCP Core Web Vitals
-            el.append(`    <link rel="preload" as="image" href="https://${CANONICAL_HOST}/assets/hero-masterpiece.jpg" fetchpriority="high" />\n`, { html: true });
 
             // Dynamic GovernmentPermit Schema Injection for MahaRERA Compliance
             el.append(`\n    <script type="application/ld+json">
