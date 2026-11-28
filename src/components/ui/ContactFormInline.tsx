@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -22,7 +22,10 @@ type FormInput = {
   configuration: '2BHK' | '3BHK' | '4BHK' | 'Duplex' | 'Undecided';
 };
 
+const subscribeNoop = () => () => {};
+
 export default function ContactFormInline() {
+  const isHydrated = useSyncExternalStore(subscribeNoop, () => true, () => false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitResult, setSubmitResult] = useState<{ success: boolean; message: string } | null>(null);
 
@@ -90,7 +93,11 @@ export default function ContactFormInline() {
   }
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
+    <form
+      onSubmit={handleSubmit(onSubmit)}
+      data-hydrated={isHydrated ? 'true' : 'false'}
+      className="space-y-5"
+    >
       <div>
         <label className="block text-xs uppercase tracking-wider text-gray-700 dark:text-white/70 mb-1.5 font-medium">
           Full Name <span className="text-[var(--color-luxury-gold)]">*</span>

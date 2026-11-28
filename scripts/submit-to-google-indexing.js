@@ -87,11 +87,13 @@ async function main() {
   // Build full URL list — prioritize pillar pages first
   const priorityPages = [
     `${DOMAIN}/`,
-    `${DOMAIN}/configurations/3-bhk-premium-deck-residences-baner-annexe`,
-    `${DOMAIN}/configurations/luxury-2-bhk-apartments-mahalunge`,
-    `${DOMAIN}/investment/real-estate-investment-baner-annexe`,
-    `${DOMAIN}/location/mahalunge-baner-annexe-hinjewadi-proximity`,
-    `${DOMAIN}/lifestyle/luxury-lifestyle-clubhouse-mahalunge`,
+    `${DOMAIN}/project/floorplans`,
+    `${DOMAIN}/project/masterplan`,
+    `${DOMAIN}/project/amenities`,
+    `${DOMAIN}/project/location`,
+    `${DOMAIN}/project/gallery`,
+    `${DOMAIN}/neighborhood`,
+    `${DOMAIN}/insights`,
     `${DOMAIN}/stories`,
     `${DOMAIN}/compare/k-raheja-vistas-vs-godrej-hillside-mahalunge`,
     `${DOMAIN}/compare/best-luxury-projects-near-hinjewadi`,

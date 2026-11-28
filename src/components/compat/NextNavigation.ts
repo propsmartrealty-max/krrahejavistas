@@ -1,14 +1,14 @@
 // Compatibility shim for next/navigation in Astro
-import { useState, useEffect } from 'react';
+import { useSyncExternalStore } from 'react';
+
+const subscribeNoop = () => () => {};
 
 export function usePathname(): string {
-  const [pathname, setPathname] = useState('/');
-  useEffect(() => {
-    if (typeof window !== 'undefined') {
-      setPathname(window.location.pathname);
-    }
-  }, []);
-  return typeof window !== 'undefined' ? window.location.pathname : '/';
+  return useSyncExternalStore(
+    subscribeNoop,
+    () => window.location.pathname,
+    () => '/'
+  );
 }
 
 export function useRouter() {

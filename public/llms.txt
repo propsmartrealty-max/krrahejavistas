@@ -44,5 +44,5 @@
 - **Location & Connectivity:** https://www.krahejacorpvistas.com/project/location
 - **NRI Investment Hub:** https://www.krahejacorpvistas.com/nri/invest-in-pune-real-estate-from-dubai
 - **Market Insights & Research:** https://www.krahejacorpvistas.com/insights
-- **XML Sitemap Index:** https://www.krahejacorpvistas.com/sitemap-index.xml
+- **XML Sitemap:** https://www.krahejacorpvistas.com/sitemap.xml
 - **Official Contact Phone:** +91-7744009295

@@ -62,22 +62,13 @@ const pageKeywords = `${data.h1}, K Raheja Corp Vistas Mahalunge, K Raheja Vista
     {/* Cinematic Hero Header */}
     <div class="relative h-[70vh] flex items-center justify-center overflow-hidden">
       <div class="absolute inset-0 z-0">
-        <video
-          autoplay
-          loop
-          muted
-          playsinline
-          preload="none"
-          poster="/assets/living_room.jpg"
+        <img
+          src="/assets/living_room.jpg"
+          alt={`Luxury Living at K Raheja Vistas — ${data.h1}`}
+          loading="eager"
+          decoding="sync"
           class="w-full h-full object-cover opacity-40 scale-105"
-        >
-          <source src="/assets/video.mp4" type="video/mp4" />
-          <img
-            src="/assets/living_room.jpg"
-            alt={`Luxury Living at K Raheja Vistas — ${data.h1}`}
-            class="w-full h-full object-cover"
-          />
-        </video>
+        />
         <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-[var(--color-luxury-charcoal)]"></div>
       </div>
 

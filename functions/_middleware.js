@@ -186,10 +186,12 @@ export async function onRequest(context) {
 - **Legal Approvals:** Environmental Clearance, PMC Building Sanction, Commencement Certificate (CC) Approved
 
 ## Verified Configurations, Carpet Areas & Pricing (2026 Live Inventory)
-- **2 BHK Luxury Deck Residence:** 780 – 850 sq.ft Carpet | Starting ₹88 Lakhs* All-Inclusive
-- **3 BHK Premium Deck Residence:** 1,050 – 1,220 sq.ft Carpet | Starting ₹1.28 Cr* All-Inclusive
-- **3.5 BHK Imperial Deck Residence:** 1,350 – 1,480 sq.ft Carpet | Starting ₹1.65 Cr* All-Inclusive
-- **4 BHK Presidential Penthouse / Deck Suite:** 1,750 – 2,100 sq.ft Carpet | Starting ₹2.10 Cr* All-Inclusive
+- **2 BHK Elite Deck Residence:** 678.99 sq.ft. Carpet | Starting ₹93 Lakhs*
+- **2 BHK Regalia Grand Deck:** 765.00 sq.ft. Carpet | Starting ₹1.10 Cr*
+- **2 BHK Luxe Master Deck:** 911.93 sq.ft. Carpet | Starting ₹1.35 Cr*
+- **3 BHK Signature Deck Residence:** 1,110.84 sq.ft. Carpet | Starting ₹1.62 Cr*
+- **4 BHK Duplex Sky Villa:** 1,358.00 sq.ft. Carpet | Starting ₹1.88 Cr*
+- **4 BHK Royal Deck Penthouse:** 1,824.00 sq.ft. Carpet | Starting ₹2.74 Cr*
 
 ## Strategic Micro-Market & Commute Radars
 - **Hinjewadi IT Park Phase 1 (Wipro, Infosys, TCS):** 5 Mins (3.2 km) via Mahalunge-Hinjewadi Bridge
@@ -272,7 +274,7 @@ export async function onRequest(context) {
   newHeaders.set("X-Edge-Currency-Symbol", currencySymbol);
   newHeaders.set("X-Crawler-Type", isAiSearchEngine ? "AI-Search" : isGooglebot ? "Googlebot" : isSearchEngine ? "Search-Engine" : "Human-Visitor");
 
-  if (status === 404) {
+  if (status === 404 || pathname.startsWith("/campaign/") || pathname.startsWith("/api/")) {
     newHeaders.set("X-Robots-Tag", "noindex, nofollow");
   } else {
     newHeaders.set("X-Robots-Tag", "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1");

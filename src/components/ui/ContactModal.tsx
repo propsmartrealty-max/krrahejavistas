@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useSyncExternalStore } from 'react';
 import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Loader2, CheckCircle2, ShieldCheck, PhoneCall, Sparkles } from 'lucide-react';
@@ -23,8 +23,10 @@ type FormInput = {
   configuration: '2BHK' | '3BHK' | '4BHK' | 'Duplex' | 'Undecided';
 };
 
+const subscribeNoop = () => () => {};
+
 export default function ContactModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
-  const [mounted, setMounted] = useState(false);
+  const mounted = useSyncExternalStore(subscribeNoop, () => true, () => false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitResult, setSubmitResult] = useState<{ success: boolean; message: string } | null>(null);
 
@@ -37,11 +39,6 @@ export default function ContactModal({ isOpen, onClose }: { isOpen: boolean; onC
       configuration: 'Undecided',
     },
   });
-
-  // Mount check for Portal
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   // Lock body scroll and handle Escape key when modal is open
   useEffect(() => {

@@ -1,5 +1,17 @@
 import React from 'react';
 
+interface NextImageProps extends React.ImgHTMLAttributes<HTMLImageElement> {
+  src: string;
+  alt?: string;
+  width?: number;
+  height?: number;
+  className?: string;
+  priority?: boolean;
+  fill?: boolean;
+  quality?: number;
+  sizes?: string;
+}
+
 export default function NextImage({
   src,
   alt = '',
@@ -8,15 +20,19 @@ export default function NextImage({
   className = '',
   priority = false,
   fill = false,
-  quality,
-  sizes,
+  quality: _quality,
+  sizes: _sizes,
   ...props
-}: any) {
+}: NextImageProps) {
+  void _quality;
+  void _sizes;
+
   const finalClass = fill
     ? `absolute inset-0 w-full h-full object-cover ${className}`
     : className;
 
   return (
+    // eslint-disable-next-line @next/next/no-img-element
     <img
       src={src}
       alt={alt}

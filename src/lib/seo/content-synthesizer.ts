@@ -91,7 +91,7 @@ export function synthesizeSeoContent(slug: string, h1: string, category: string)
 
   // 3. Financial Matrix
   const financialMatrix = [
-    { item: "Base Price Range", value: normalizedSlug.includes('2-bhk') ? "₹88 L – ₹95 L*" : normalizedSlug.includes('4-bhk') ? "₹2.10 Cr – ₹2.45 Cr*" : "₹1.28 Cr – ₹1.68 Cr*", note: "Exclusive of statutory taxes and floor rise" },
+    { item: "Base Price Range", value: normalizedSlug.includes('2-bhk') ? "₹93 L – ₹1.35 Cr*" : normalizedSlug.includes('4-bhk') ? "₹1.88 Cr – ₹2.74 Cr*" : "₹1.62 Cr* Onwards", note: "Exclusive of statutory taxes and floor rise" },
     { item: "Estimated Stamp Duty (Maharashtra)", value: "7% (6% Stamp Duty + 1% Local Metro Cess)", note: "Payable upon formal agreement for sale" },
     { item: "Registration Charges", value: "₹30,000 (Standard Gov. Cap)", note: "Fixed statutory charge for residential transactions" },
     { item: "Projected Rental Yield", value: "4.8% – 6.2% per annum", note: "Driven by 300,000+ high-income Hinjewadi IT professionals" },
@@ -199,8 +199,8 @@ export function synthesizeSeoContent(slug: string, h1: string, category: string)
     "offers": {
       "@type": "AggregateOffer",
       "priceCurrency": "INR",
-      "lowPrice": "8800000",
-      "highPrice": "24500000",
+      "lowPrice": "9300000",
+      "highPrice": "27400000",
       "offerCount": "650",
       "availability": "https://schema.org/InStock",
       "seller": {
@@ -268,7 +268,7 @@ export function synthesizeSeoContent(slug: string, h1: string, category: string)
     ],
     "offers": {
       "@type": "Offer",
-      "price": normalizedSlug.includes('2-bhk') ? "8800000" : normalizedSlug.includes('4-bhk') ? "21000000" : "12800000",
+      "price": normalizedSlug.includes('2-bhk') ? "9300000" : normalizedSlug.includes('4-bhk') ? "18800000" : "16200000",
       "priceCurrency": "INR",
       "priceValidUntil": "2026-12-31",
       "availability": "https://schema.org/InStock",

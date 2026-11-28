@@ -37,7 +37,7 @@ const ALLOWED_BOT_SUBSTRINGS = [
   'claude',
 ];
 
-export async function onRequest(context: any, next: any) {
+export async function onRequest(_context: unknown, next: () => Promise<Response> | Response) {
   return next();
 }
 

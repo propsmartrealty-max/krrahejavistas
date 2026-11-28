@@ -5,8 +5,8 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
-  workers: process.env.CI ? 1 : undefined,
-  reporter: 'html',
+  workers: process.env.CI ? 1 : 1,
+  reporter: [['html', { open: 'never' }]],
   use: {
     baseURL: 'http://localhost:3005',
     trace: 'on-first-retry',
@@ -18,8 +18,13 @@ export default defineConfig({
     },
   ],
   webServer: {
-    command: 'npm run start -- -p 3005',
+    command: 'npx astro preview --port 3005 --ignore-lock',
     url: 'http://localhost:3005',
-    reuseExistingServer: !process.env.CI,
+    reuseExistingServer: false,
+    env: {
+      ASTRO_TELEMETRY_DISABLED: '1',
+      ASTRO_PREVIEW_BACKGROUND: '1',
+      XDG_CONFIG_HOME: '/tmp',
+    },
   },
 });

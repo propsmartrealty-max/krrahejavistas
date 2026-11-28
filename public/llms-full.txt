@@ -43,22 +43,22 @@ K Raheja Vistas Mahalunge is a flagship ultra-luxury residential development by 
 ## Unit Typologies & Floor Plan Specifications (2026)
 
 ### 1. 2 BHK Premium Deck Residences
-- **Carpet Area:** 780 – 820 sq.ft.
-- **Key Features:** Expansive living dining with 6-foot private panoramic deck, Vastu-compliant modular layout, master bedroom with private balcony, vitrified flooring.
-- **Starting Price:** ₹1.10 Crore (All-inclusive options available)
-- **URL:** https://www.krahejacorpvistas.com/configurations/luxury-2-bhk-apartments-mahalunge
+- **Carpet Area:** 678.99 – 911.93 sq.ft.
+- **Key Features:** Expansive living dining with private panoramic deck, Vastu-compliant modular layout, master bedroom with private balcony, vitrified flooring.
+- **Starting Price:** ₹93 Lakh* onwards (2 BHK Elite) | ₹1.10 Cr* (2 BHK Regalia)
+- **URL:** https://www.krahejacorpvistas.com/project/floorplans?type=2bhk
 
 ### 2. 3 BHK Ultra-Luxury Deck Residences
-- **Carpet Area:** 1,150 – 1,220 sq.ft.
-- **Key Features:** Double-height entry foyer, master suite with walk-in wardrobe, wrap-around deck overlooking Baner hills, premium European sanitary fittings, home automation.
-- **Starting Price:** ₹1.45 Crore
-- **URL:** https://www.krahejacorpvistas.com/configurations/3-bhk-premium-deck-residences-baner-annexe
+- **Carpet Area:** 1,110.84 sq.ft.
+- **Key Features:** Private entrance foyer, wrap-around deck overlooking Baner hills, 3 dedicated washrooms, smart home automation.
+- **Starting Price:** ₹1.62 Cr* onwards
+- **URL:** https://www.krahejacorpvistas.com/project/floorplans?type=3bhk
 
 ### 3. 4 BHK Palatial Residences & Duplexes
-- **Carpet Area:** 1,650 – 2,400+ sq.ft.
-- **Key Features:** Private elevator access, dual family lounge, maid quarters with independent washroom, triple-aspect hill views, private sky jacuzzi provisions.
-- **Starting Price:** ₹2.10 Crore to ₹4.50 Crore
-- **URL:** https://www.krahejacorpvistas.com/configurations/luxury-4-bhk-homes-mahalunge
+- **Carpet Area:** 1,358 – 1,824+ sq.ft.
+- **Key Features:** Double-height duplex sky villas and royal deck penthouses, private family lounge, butler pantry & maid quarters, panoramic hill views.
+- **Starting Price:** ₹1.88 Cr* (Duplex) to ₹2.74 Cr* (Royal Penthouse)
+- **URL:** https://www.krahejacorpvistas.com/project/floorplans?type=4bhk
 
 ---
 
@@ -89,5 +89,4 @@ K Raheja Vistas Mahalunge is a flagship ultra-luxury residential development by 
 - **Website:** https://www.krahejacorpvistas.com
 - **Sales Hotline:** +91 77440 09295
 - **WhatsApp Desk:** https://wa.me/917744009295
-- **XML Sitemap Index:** https://www.krahejacorpvistas.com/sitemap-index.xml
 - **Primary Sitemap:** https://www.krahejacorpvistas.com/sitemap.xml

@@ -1,13 +1,13 @@
 // Prisma Mock stub for Astro static prerender & edge deployment
-export const prisma: any = {
+export const prisma = {
   lead: {
-    create: async () => ({ id: 'mock-lead-id' }),
-    findMany: async () => [],
-    findFirst: async () => null,
+    create: async (_args?: unknown) => ({ id: 'mock-lead-id' }),
+    findMany: async (_args?: unknown) => [] as Lead[],
+    findFirst: async (_args?: unknown) => null as Lead | null,
   },
   customer: {
-    findFirst: async () => null,
-    create: async () => ({ id: 'mock-customer-id' }),
+    findFirst: async (_args?: unknown) => null as Record<string, unknown> | null,
+    create: async (_args?: unknown) => ({ id: 'mock-customer-id' }),
   },
   $connect: async () => {},
   $disconnect: async () => {},

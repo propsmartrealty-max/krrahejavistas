@@ -1,7 +1,7 @@
 'use client';
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 
-import { useState } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import EmiCalculator from '@/components/ui/EmiCalculator';
 import ContactModal from '@/components/ui/ContactModal';
@@ -14,6 +14,7 @@ interface FloorPlanItem {
   name: string;
   carpet: string;
   price: string;
+  numericPrice: string;
   image: string;
   desc: string;
   highlights: string[];
@@ -26,6 +27,7 @@ const floorPlans: FloorPlanItem[] = [
     name: '2 BHK Elite Deck Residence', 
     carpet: '678.99 sq.ft. Carpet', 
     price: '₹93 Lakh* onwards',
+    numericPrice: '9300000',
     image: '/assets/floorplan-2bhk-elite.webp',
     desc: 'Thoughtfully designed 2 BHK layout maximizing living space with private deck, open kitchen layout, and dedicated utility space.',
     highlights: ['Cross-ventilation layout', 'Private scenic deck', 'Vastu compliant entrance']
@@ -36,6 +38,7 @@ const floorPlans: FloorPlanItem[] = [
     name: '2 BHK Regalia Grand Deck', 
     carpet: '765.00 sq.ft. Carpet', 
     price: '₹1.10 Cr* onwards',
+    numericPrice: '11000000',
     image: '/assets/floorplan-2bhk-regalia.webp',
     desc: 'Premium 2 BHK deck home with panoramic foothill vistas, Italian marble living zone, master bedroom suite, and smart home automation.',
     highlights: ['Extended master bedroom', 'Spacious living deck', 'Soundproof double-glazing']
@@ -46,6 +49,7 @@ const floorPlans: FloorPlanItem[] = [
     name: '2 BHK Luxe Master Deck', 
     carpet: '911.93 sq.ft. Carpet', 
     price: '₹1.35 Cr* onwards',
+    numericPrice: '13500000',
     image: '/assets/floorplan-2bhk-luxe.webp',
     desc: 'Expansive 2 BHK residence featuring dual decks, walk-in wardrobe space in master suite, and large gourmet kitchen with utility niche.',
     highlights: ['Dual expansive decks', 'Walk-in wardrobe niche', 'Full modular kitchen space']
@@ -56,6 +60,7 @@ const floorPlans: FloorPlanItem[] = [
     name: '3 BHK Signature Deck Residence', 
     carpet: '1,110.84 sq.ft. Carpet', 
     price: '₹1.62 Cr* onwards',
+    numericPrice: '16200000',
     image: '/assets/floorplan-3bhk-signature.webp',
     desc: 'Signature 3-bedroom residence offering sweeping 180° nature views, private entrance foyer, palatial living-dining deck, and master suite.',
     highlights: ['180° panoramic deck', 'Private entrance foyer', '3 dedicated washrooms']
@@ -66,6 +71,7 @@ const floorPlans: FloorPlanItem[] = [
     name: '4 BHK Royal Deck Penthouse', 
     carpet: '1,824.00 sq.ft. Carpet', 
     price: '₹2.74 Cr* onwards',
+    numericPrice: '27400000',
     image: '/assets/floorplan-4bhk-royal.webp',
     desc: 'The Crown Jewel. Palatial 4 BHK master home with wrap-around balconies, private family lounge, and bespoke luxury finishes throughout.',
     highlights: ['Wrap-around sky balconies', 'Private family lounge', 'Butler pantry & maid room']
@@ -76,6 +82,7 @@ const floorPlans: FloorPlanItem[] = [
     name: '4 BHK Duplex Sky Villa', 
     carpet: '1,358.00 sq.ft. Carpet', 
     price: '₹1.88 Cr* onwards',
+    numericPrice: '18800000',
     image: '/assets/floorplan-4bhk-duplex.webp',
     desc: 'Double-height ceiling architectural duplex with private rooftop terrace, dedicated upper-level family sanctuary, and custom craftsmanship.',
     highlights: ['Double-height ceiling', 'Upper & lower living wings', 'Private sky terrace']
@@ -86,6 +93,7 @@ const floorPlans: FloorPlanItem[] = [
     name: 'Bespoke Combined Jodi Flats', 
     carpet: '1,370.04 sq.ft. Carpet', 
     price: '₹1.80 Cr* onwards',
+    numericPrice: '18000000',
     image: '/assets/floorplan-jodi-flats.webp',
     desc: 'Seamlessly combined multi-generational layout with twin master suites, private independent wings, and expansive entertaining hall.',
     highlights: ['Twin master suites', 'Two separate entrances', 'Multi-generational design']
@@ -120,7 +128,7 @@ const itemListSchema = {
       },
       "offers": { 
         "@type": "Offer", 
-        "price": plan.price.replace(/[^0-9]/g, '') || "9300000", 
+        "price": plan.numericPrice, 
         "priceCurrency": "INR", 
         "availability": "https://schema.org/InStock", 
         "url": "https://www.krahejacorpvistas.com/project/floorplans" 
@@ -168,17 +176,32 @@ const siteVisitEventSchema = {
   "isAccessibleForFree": true
 };
 
+const SUPPORTED_FILTERS = new Set(['2bhk', '3bhk', '4bhk', 'duplex', 'penthouse', 'jodi']);
+const subscribeNoop = () => () => {};
+const getUrlFilter = () => {
+  const typeParam = new URLSearchParams(window.location.search).get('type')?.toLowerCase();
+  return typeParam && SUPPORTED_FILTERS.has(typeParam) ? typeParam : 'all';
+};
+
 export default function FloorPlansPage() {
   const breadcrumbs = [
     { label: "Home", href: "/" },
     { label: "Luxury Floor Plans", href: "/project/floorplans" }
   ];
 
-  const [activeFilter, setActiveFilter] = useState('all');
+  const urlFilter = useSyncExternalStore(subscribeNoop, getUrlFilter, () => 'all');
+  const [manualFilter, setManualFilter] = useState<string | null>(null);
+  const activeFilter = manualFilter ?? urlFilter;
+  const setActiveFilter = (value: string) => setManualFilter(value);
   const [contactModalOpen, setContactModalOpen] = useState(false);
   const [selectedPlan, setSelectedPlan] = useState<FloorPlanItem | null>(null);
 
-  const filteredPlans = floorPlans.filter(plan => activeFilter === 'all' || plan.type === activeFilter);
+  const filteredPlans = floorPlans.filter((plan) => {
+    if (activeFilter === 'all') return true;
+    if (activeFilter === 'duplex') return plan.name.toLowerCase().includes('duplex');
+    if (activeFilter === 'penthouse') return plan.name.toLowerCase().includes('penthouse');
+    return plan.type === activeFilter;
+  });
 
   return (
     <div className="bg-[var(--color-luxury-pearl)] min-h-screen">

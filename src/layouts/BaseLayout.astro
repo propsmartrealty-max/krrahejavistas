@@ -13,6 +13,7 @@ interface Props {
   ogImage?: string;
   schemas?: Record<string, any>[];
   article?: boolean;
+  noindex?: boolean;
 }
 
 const {
@@ -21,7 +22,8 @@ const {
   keywords = "K Raheja Corp, K Raheja Vistas, K Raheja Vistas Mahalunge, K Raheja Corp Vistas Mahalunge, Raheja Vistas Baner Annex, Raheja Vistas Baner Annexe Pune, K Raheja Mahalunge, K Raheja Corp Homes, Flats in Mahalunge, 2 BHK in Mahalunge, 3 BHK in Mahalunge, 4 BHK in Mahalunge, Luxury Apartments Baner Annexe, PR1260002501530",
   canonical = Astro.url.href,
   ogImage = "https://www.krahejacorpvistas.com/assets/og-image.jpg",
-  schemas = []
+  schemas = [],
+  noindex = false
 } = Astro.props;
 
 const DOMAIN = "https://www.krahejacorpvistas.com";
@@ -381,8 +383,8 @@ const floorPlanSchemas = [
     <link rel="manifest" href="/manifest.json" />
 
     <!-- Robots & Crawler Directives -->
-    <meta name="robots" content="index, follow" />
-    <meta name="googlebot" content="index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1" />
+    <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow"} />
+    <meta name="googlebot" content={noindex ? "noindex, nofollow" : "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"} />
     <meta name="google-site-verification" content="U4zCae0__dM1wPXQMTDzwTTofHld4Y0kkiJqZ0uOC1c" />
 
     <!-- Hreflang Alternates (Strict Google Multi-Regional Guidelines) -->

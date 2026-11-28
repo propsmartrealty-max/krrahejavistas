@@ -39,7 +39,7 @@ export default function KeywordMesh() {
       category: "MahaRERA & Project Trust",
       keywords: [
         { text: "MahaRERA: PR1260002501530", href: "https://maharera.mahaonline.gov.in" },
-        { text: "Raheja Vistas Possession Date", href: "/project/specifications" },
+        { text: "Raheja Vistas Possession Date", href: "/updates" },
         { text: "Raheja Vistas Price List 2026", href: "/project/floorplans" },
         { text: "Master Layout & 40+ Amenities", href: "/project/amenities" },
         { text: "Site Address & Location Map", href: "/project/location" },

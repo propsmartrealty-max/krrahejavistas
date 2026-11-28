@@ -19,8 +19,7 @@ Disallow: /portal/
 
 User-Agent: Googlebot-Video
 Allow: /
-Allow: /assets/video.mp4
-Allow: /assets/video-thumb.jpg
+Allow: /assets/
 
 User-Agent: Googlebot-News
 Allow: /

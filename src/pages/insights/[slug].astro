@@ -1,0 +1,168 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/ui/Breadcrumbs';
+import AeoFaqBlock from '@/components/seo/AeoFaqBlock';
+import ContactFormInline from '@/components/ui/ContactFormInline';
+import { FEATURED_ARTICLES, type InsightArticle } from '@/data/insights';
+
+export function getStaticPaths() {
+  return FEATURED_ARTICLES.map((article) => ({
+    params: { slug: article.routeSlug },
+    props: { article },
+  }));
+}
+
+const { article } = Astro.props as { article: InsightArticle };
+
+const canonicalUrl = `https://www.krahejacorpvistas.com/${article.slug}`;
+const breadcrumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Market Insights', href: '/insights' },
+  { label: article.title, href: `/${article.slug}` },
+];
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'NewsArticle',
+  headline: article.title,
+  description: article.excerpt,
+  image: 'https://www.krahejacorpvistas.com/assets/og-image.jpg',
+  datePublished: article.publishedDate,
+  dateModified: new Date().toISOString(),
+  author: {
+    '@type': 'Organization',
+    name: 'K Raheja Corp Homes',
+    url: 'https://www.krahejacorpvistas.com',
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'K Raheja Vistas Mahalunge Insights',
+    logo: {
+      '@type': 'ImageObject',
+      url: 'https://www.krahejacorpvistas.com/assets/logo.png',
+    },
+  },
+  mainEntityOfPage: canonicalUrl,
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: breadcrumbs.map((item, idx) => ({
+    '@type': 'ListItem',
+    position: idx + 1,
+    name: item.label,
+    item: item.href === '/' ? 'https://www.krahejacorpvistas.com/' : `https://www.krahejacorpvistas.com${item.href}`,
+  })),
+};
+
+const relatedArticles = FEATURED_ARTICLES.filter((a) => a.routeSlug !== article.routeSlug);
+---
+
+<BaseLayout
+  title={`${article.title} | K Raheja Corp Vistas Mahalunge`}
+  description={article.excerpt}
+  keywords={`${article.title}, K Raheja Corp Vistas Mahalunge, Mahalunge real estate, Baner Annexe Pune, MahaRERA PR1260002501530`}
+  canonical={canonicalUrl}
+  schemas={[articleSchema, breadcrumbSchema]}
+  article={true}
+>
+  <article class="min-h-screen bg-[var(--color-luxury-charcoal)] pt-32 pb-20 px-6">
+    <div class="container mx-auto max-w-4xl">
+      <Breadcrumbs items={breadcrumbs} client:idle />
+
+      <header class="mt-6 mb-12 border-b border-white/10 pb-10">
+        <div class="flex flex-wrap items-center gap-3 mb-4 text-xs uppercase tracking-widest">
+          <span class="text-[var(--color-luxury-gold)] font-bold">{article.badge} · {article.category}</span>
+          <span class="text-white/40">•</span>
+          <span class="text-white/60">{article.readTime} read</span>
+          <span class="text-white/40">•</span>
+          <span class="text-emerald-400 font-semibold">MahaRERA: PR1260002501530</span>
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-serif text-[var(--color-luxury-pearl)] font-light leading-tight mb-6">
+          {article.title}
+        </h1>
+        <p class="text-lg text-white/75 leading-relaxed">
+          {article.excerpt}
+        </p>
+      </header>
+
+      {/* Key Metrics Grid */}
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+        {article.keyMetrics.map((metric) => (
+          <div class="p-5 rounded-2xl bg-black/40 border border-white/10">
+            <div class="text-[11px] uppercase tracking-wider text-white/50 mb-1">{metric.label}</div>
+            <div class="text-base font-serif font-bold text-[var(--color-luxury-gold)]">{metric.value}</div>
+          </div>
+        ))}
+      </div>
+
+      {/* Article Body */}
+      <div class="glass-panel p-8 sm:p-12 rounded-3xl border border-white/10 bg-black/40 space-y-10 mb-16">
+        {article.sections.map((section) => (
+          <section class="space-y-4">
+            <h2 class="text-2xl sm:text-3xl font-serif text-[var(--color-luxury-pearl)] font-light">
+              {section.heading}
+            </h2>
+            {section.paragraphs.map((para) => (
+              <p class="text-white/80 text-base sm:text-lg leading-relaxed font-light">
+                {para}
+              </p>
+            ))}
+          </section>
+        ))}
+
+        <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row gap-4">
+          <a
+            href="/project/floorplans"
+            class="px-8 py-4 bg-[var(--color-luxury-gold)] text-[var(--color-luxury-charcoal)] font-bold uppercase tracking-widest text-xs text-center hover:bg-white transition-colors"
+          >
+            View Official Floor Plans &amp; Pricing
+          </a>
+          <a
+            href="tel:+917744009295"
+            class="px-8 py-4 border border-white/25 text-white font-bold uppercase tracking-widest text-xs text-center hover:border-[var(--color-luxury-gold)] hover:text-[var(--color-luxury-gold)] transition-colors"
+          >
+            Speak With Advisory Desk: +91 77440 09295
+          </a>
+        </div>
+      </div>
+
+      {/* Direct Brochure & Pricing Enquiry */}
+      <div class="bg-[#0e1422] rounded-3xl border border-white/10 p-6 sm:p-10 mb-16 shadow-2xl">
+        <div class="mb-6">
+          <span class="text-xs uppercase tracking-[0.2em] text-[var(--color-luxury-gold)] font-bold block mb-2">
+            Official Research &amp; Cost Sheet
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-serif text-white font-light">
+            Download K Raheja Vistas Dossier &amp; Price Breakup
+          </h2>
+        </div>
+        <ContactFormInline client:visible />
+      </div>
+
+      {/* Related Market Insights */}
+      <div class="mb-12">
+        <h3 class="text-2xl font-serif text-[var(--color-luxury-pearl)] mb-6">More Market Insights</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {relatedArticles.map((rel) => (
+            <a
+              href={`/${rel.slug}`}
+              class="p-6 rounded-2xl bg-black/40 border border-white/10 hover:border-[var(--color-luxury-gold)]/50 transition-all block group"
+            >
+              <span class="text-[11px] text-[var(--color-luxury-gold)] uppercase tracking-widest font-bold block mb-2">
+                {rel.badge} · {rel.category}
+              </span>
+              <h4 class="text-lg font-serif text-white group-hover:text-[var(--color-luxury-gold)] transition-colors mb-2">
+                {rel.title}
+              </h4>
+              <span class="text-xs text-white/40 uppercase tracking-wider">{rel.readTime} read</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <AeoFaqBlock keyword={article.title} client:visible />
+</BaseLayout>

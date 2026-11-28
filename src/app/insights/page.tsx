@@ -2,45 +2,13 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { Metadata } from 'next';
 import Link from '@/components/compat/NextLink';
 import Image from '@/components/compat/NextImage';
+import { FEATURED_ARTICLES } from '@/data/insights';
 
 export const metadata: Metadata = {
   title: 'Market Insights & Research | K Raheja Vistas Mahalunge Pune',
   description: 'Expert real estate insights, market reports, and investment guides for Pune\'s luxury property market. Authoritative analysis on Mahalunge, Baner Annexe, and West Pune.',
   alternates: { canonical: 'https://www.krahejacorpvistas.com/insights' }
 };
-
-const FEATURED_ARTICLES = [
-  {
-    slug: 'insights/mahalunge-real-estate-market-report-2026',
-    title: 'Mahalunge Real Estate Market Report 2026',
-    excerpt: 'Comprehensive data on price trends, 18% YoY appreciation, rental yields, and the 2026–2031 investment outlook for West Pune.',
-    category: 'Market Report', readTime: '8 min', badge: '🔥 Trending'
-  },
-  {
-    slug: 'insights/nri-guide-buying-property-pune-2026',
-    title: 'Complete NRI Guide to Buying Property in Pune 2026',
-    excerpt: 'Step-by-step legal and financial guide: FEMA compliance, NRE/NRO accounts, home loans, TDS, and DTAA tax benefits for NRI buyers.',
-    category: 'NRI Guide', readTime: '12 min', badge: '🌍 NRI Special'
-  },
-  {
-    slug: 'insights/why-west-pune-fastest-growing-luxury-market',
-    title: "Why West Pune is India's Fastest Growing Luxury Market",
-    excerpt: 'Data-driven analysis of how the Hinjewadi IT engine and Metro Phase 3 are driving unprecedented appreciation in Mahalunge.',
-    category: 'Market Analysis', readTime: '6 min', badge: '📊 Data Report'
-  },
-  {
-    slug: 'insights/k-raheja-corp-5-decades-excellence',
-    title: 'K Raheja Corp: 5 Decades of Delivering Excellence',
-    excerpt: "50 million sqft delivered. 94% on-time delivery rate. India's most trusted developer and the story behind K Raheja Vistas.",
-    category: 'Developer Profile', readTime: '5 min', badge: '🏆 Heritage'
-  },
-  {
-    slug: 'insights/7-reasons-buy-3bhk-mahalunge-2027',
-    title: '7 Reasons to Buy a 3 BHK in Mahalunge Before 2027',
-    excerpt: 'Metro impact, Hinjewadi Phase 3 expansion, rental yield analysis and why the 2026 window is your last chance at current pricing.',
-    category: 'Investment Guide', readTime: '7 min', badge: '⏰ Time-Sensitive'
-  }
-];
 
 const insightsSchema = {
   "@context": "https://schema.org",

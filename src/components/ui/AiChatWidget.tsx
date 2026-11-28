@@ -58,25 +58,27 @@ export default function AiChatWidget() {
       setCaptureStep('phone');
     } 
     else if (captureStep === 'phone') {
-      setLeadData(prev => ({ ...prev, phone: userInput }));
-      aiResponse = "Perfect. And finally, your email address so I can send you the brochure?";
-      setCaptureStep('email');
+      const digits = userInput.replace(/\D/g, '');
+      if (digits.length < 10) {
+        aiResponse = "Please provide a valid 10-digit phone number so our sales advisor can reach you.";
+      } else {
+        setLeadData(prev => ({ ...prev, phone: digits.slice(-10) }));
+        aiResponse = "Perfect. And finally, your email address so I can send you the brochure?";
+        setCaptureStep('email');
+      }
     } 
     else if (captureStep === 'email') {
       const finalData = { ...leadData, email: userInput };
       setLeadData(finalData);
-      aiResponse = "Excellent. I am registering your interest directly with our Executive Sales Team...";
       setCaptureStep('submitted');
       
       // FIRE SERVER ACTION
       const result = await submitLead(finalData);
       
-      await new Promise(resolve => setTimeout(resolve, 1500));
-      
       if (result.success) {
-        aiResponse = `Registration successful! An executive will contact you shortly. Reference ID: ${result.leadId?.substring(0,6).toUpperCase()}`;
+        aiResponse = `Registration successful! An executive will contact you shortly. Reference ID: ${result.leadId || 'KRV-VIP'}`;
       } else {
-        aiResponse = "Apologies, there was an error submitting your details. Please try again or call us directly.";
+        aiResponse = result.message || "Apologies, there was an error submitting your details. Please try again or call +91 77440 09295.";
         setCaptureStep('idle');
       }
     } 
