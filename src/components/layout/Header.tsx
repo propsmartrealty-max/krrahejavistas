@@ -38,21 +38,31 @@ export default function Header() {
             : 'bg-black/75 backdrop-blur-xl border-white/10 px-4 sm:px-6 py-3 shadow-[0_4px_24px_rgba(0,0,0,0.5)]'
         }`}
       >
-        {/* Single Liner Brand Logo & Text */}
+        {/* Bespoke Graphical Brand Logo Lockup */}
         <Link href="/" aria-label="K Raheja Corp Vistas Mahalunge — Home" className="flex items-center gap-2.5 sm:gap-3 group flex-shrink-0">
-          <Image 
-            src="/assets/raheja-vistas-emblem-gold.png" 
-            alt="K Raheja Corp Vistas Mahalunge Logo" 
-            width={36} 
-            height={36} 
-            className="h-8 w-8 sm:h-9 sm:w-9 object-contain drop-shadow-[0_2px_8px_rgba(212,175,55,0.35)] group-hover:scale-105 transition-transform" 
-            priority 
-          />
-          <div className="flex items-center gap-2">
-            <span className="font-google-sans tracking-tight text-white text-base sm:text-lg font-bold uppercase whitespace-nowrap group-hover:text-[var(--color-luxury-gold)] transition-colors">
-              K Raheja Vistas
-            </span>
-            <span className="hidden sm:inline-flex items-center text-[9px] tracking-[0.22em] text-[var(--color-luxury-gold)] font-google-sans uppercase font-semibold px-2 py-0.5 rounded-full bg-[var(--color-luxury-gold)]/10 border border-[var(--color-luxury-gold)]/30 whitespace-nowrap">
+          <div className="relative h-9 w-9 sm:h-10 sm:w-10 rounded-xl bg-gradient-to-br from-[#D4AF37]/15 via-[#D4AF37]/5 to-transparent border border-[#D4AF37]/35 group-hover:border-[#D4AF37]/75 flex items-center justify-center shadow-[0_0_16px_rgba(212,175,55,0.18)] transition-all duration-300">
+            <Image 
+              src="/assets/raheja-vistas-emblem-gold.png" 
+              alt="K Raheja Corp Vistas Mahalunge Logo" 
+              width={30} 
+              height={30} 
+              className="h-6 w-6 sm:h-7 sm:w-7 object-contain drop-shadow-[0_1px_6px_rgba(212,175,55,0.45)] group-hover:scale-105 transition-transform duration-300" 
+              priority 
+            />
+          </div>
+          <span className="hidden sm:block h-6 w-px bg-gradient-to-b from-transparent via-[#D4AF37]/50 to-transparent" aria-hidden="true" />
+          <div className="flex items-center gap-2.5">
+            <div className="flex flex-col leading-none">
+              <span className="text-[8px] sm:text-[9px] tracking-[0.34em] text-white/70 font-google-sans uppercase font-medium flex items-center gap-1 whitespace-nowrap">
+                <span>K Raheja</span>
+                <span className="inline-block h-1 w-1 rotate-45 bg-[#D4AF37]" aria-hidden="true" />
+              </span>
+              <span className="font-serif tracking-[0.16em] text-[15px] sm:text-[18px] font-semibold uppercase whitespace-nowrap bg-gradient-to-r from-[#FAFAFA] via-[#F7E7B4] to-[#D4AF37] bg-clip-text text-transparent group-hover:from-[#FFFFFF] group-hover:to-[#E8C864] transition-all">
+                Vistas
+              </span>
+            </div>
+            <span className="hidden sm:inline-flex items-center gap-1.5 text-[9px] tracking-[0.22em] text-[#E6C868] font-google-sans uppercase font-semibold px-2.5 py-0.5 rounded-full bg-[#D4AF37]/10 border border-[#D4AF37]/30 whitespace-nowrap">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#D4AF37] shadow-[0_0_6px_#D4AF37]" aria-hidden="true" />
               Mahalunge
             </span>
           </div>

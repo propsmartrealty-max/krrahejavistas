@@ -10,14 +10,24 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             
             <div className="col-span-1 md:col-span-1">
-              <div className="mb-6">
-                <Image
-                  src="/assets/raheja-vistas-logo-light.png"
-                  alt="Raheja Vistas West Pune — K Raheja Corp Mahalunge"
-                  width={180}
-                  height={120}
-                  className="h-24 w-auto object-contain opacity-95 hover:opacity-100 transition-opacity"
-                />
+              <div className="mb-6 inline-flex flex-col items-start">
+                <div className="relative p-3 rounded-2xl bg-gradient-to-b from-white/[0.04] to-transparent border border-[#D4AF37]/20">
+                  <Image
+                    src="/assets/raheja-vistas-logo-light.png"
+                    alt="Raheja Vistas West Pune — K Raheja Corp Mahalunge"
+                    width={190}
+                    height={120}
+                    className="h-24 w-auto object-contain opacity-95 hover:opacity-100 transition-opacity"
+                  />
+                </div>
+                <div className="mt-3 w-full flex items-center gap-2" aria-hidden="true">
+                  <span className="flex-1 h-px bg-gradient-to-r from-[#D4AF37]/60 to-transparent" />
+                  <span className="h-1.5 w-1.5 rotate-45 bg-[#D4AF37]" />
+                  <span className="flex-1 h-px bg-gradient-to-l from-[#D4AF37]/60 to-transparent" />
+                </div>
+                <span className="mt-2 text-[9px] tracking-[0.28em] text-[#D4AF37] uppercase font-google-sans font-semibold">
+                  K Raheja Corp · Baner Annexe
+                </span>
               </div>
               <p className="text-sm text-gray-400 mb-6 leading-relaxed">
                 Timeless Living Above the City. Experience ultra-luxury 2, 3 &amp; 4 BHK premium deck residences on 7.5 acres at Baner Annexe, Mahalunge by K Raheja Corp.
