@@ -307,7 +307,7 @@ export default function MasterPlanPage() {
                 <div className="relative w-full h-full min-h-[420px]">
                   <Image 
                     src={activeModalImage.src}
-                    alt={activeModalImage.title}
+                    alt={`${activeModalImage.title} — K Raheja Corp Vistas Mahalunge, Baner Annexe Pune`}
                     fill
                     className="object-contain"
                     priority

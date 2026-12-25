@@ -27,7 +27,7 @@ export default function PortalLogin() {
       <div className="absolute inset-0 z-0">
         <Image 
           src="/assets/living_room.jpg" 
-          alt="Luxury Living" 
+          alt="K Raheja Corp Vistas Mahalunge — Luxury Deck Residences, Baner Annexe Pune" 
           fill
           className="object-cover opacity-20 scale-105"
         />

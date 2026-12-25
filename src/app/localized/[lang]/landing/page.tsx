@@ -29,7 +29,7 @@ export default function LocalizedLandingPage({ params }: { params: { lang: 'en' 
         <div className="absolute inset-0 z-0">
           <Image 
             src="/assets/hero-masterpiece.jpg" 
-            alt="K Raheja Vistas Mahalunge" 
+            alt="K Raheja Corp Vistas Mahalunge — 2, 3 & 4 BHK Luxury Deck Homes, Baner Annexe Pune" 
             fill
             priority
             className="object-cover opacity-60 mix-blend-overlay"

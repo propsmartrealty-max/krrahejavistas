@@ -15,7 +15,7 @@ export default function CampaignPage({ params }: { params: { id: string } }) {
         <div className="absolute inset-0 z-0">
           <Image 
             src="/assets/hero-masterpiece.jpg" 
-            alt="K Raheja Vistas Mahalunge" 
+            alt="K Raheja Corp Vistas Mahalunge — Luxury Deck Homes Near Hinjewadi, West Pune" 
             fill
             priority
             className="object-cover opacity-60 mix-blend-overlay"

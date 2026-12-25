@@ -71,7 +71,7 @@ export default function Amenities() {
                 <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-700 z-10" />
                 <motion.img 
                   src={item.image} 
-                  alt={item.title} 
+                  alt={`${item.title} — K Raheja Corp Vistas Mahalunge, Baner Annexe Pune`} 
                   className="w-full h-full object-cover scale-105 group-hover:scale-110 transition-transform duration-1000"
                 />
                 <div className="absolute bottom-0 left-0 w-full p-10 z-20 bg-gradient-to-t from-black via-black/80 to-transparent">

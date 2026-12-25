@@ -73,7 +73,7 @@ export default function InsightsPage() {
           <Link href={`/${FEATURED_ARTICLES[0].slug}`} className="group block glass-panel rounded-3xl overflow-hidden border border-white/10 hover:border-[var(--color-luxury-gold)]/40 transition-all duration-500">
             <div className="grid grid-cols-1 md:grid-cols-2">
               <div className="relative h-64 md:h-auto bg-gradient-to-br from-amber-900/60 to-yellow-900/40 flex items-center justify-center overflow-hidden">
-                <Image src="/assets/actual_master_layout.jpg" alt={FEATURED_ARTICLES[0].title} fill className="object-cover opacity-50 group-hover:scale-105 transition-transform duration-700" />
+                <Image src="/assets/actual_master_layout.jpg" alt={`Master Layout — ${FEATURED_ARTICLES[0].title} | K Raheja Corp Vistas Mahalunge`} fill className="object-cover opacity-50 group-hover:scale-105 transition-transform duration-700" />
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent to-[var(--color-luxury-charcoal)] hidden md:block" />
               </div>
               <div className="p-10 md:p-14 flex flex-col justify-center">

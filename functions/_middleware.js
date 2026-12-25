@@ -387,21 +387,39 @@ export async function onRequest(context) {
           }
         })
 
-        // D. CORE WEB VITALS: IMAGE PRIORITIZATION & ASYNC DECODING
+        // D. CORE WEB VITALS & IMAGE SEO: PRIORITIZATION, LAZY DECODING & SMART ALT TEXT
         .on("img", {
           element(el) {
-            const src = el.getAttribute("src") || "";
-            const alt = el.getAttribute("alt") || "";
+            const src = (el.getAttribute("src") || "").toLowerCase();
+            const alt = (el.getAttribute("alt") || "").trim();
+
+            const smartAlt = () => {
+              if (src.includes("hero") || src.includes("masterpiece")) return "K Raheja Corp Vistas Mahalunge — 7.5-Acre Luxury Deck Residences in Baner Annexe, West Pune";
+              if (src.includes("2bhk-elite")) return "2 BHK Elite Deck Residence (678.99 sq.ft. Carpet) Floor Plan — K Raheja Corp Vistas Mahalunge";
+              if (src.includes("2bhk-regalia")) return "2 BHK Regalia Grand Deck (765 sq.ft. Carpet) Floor Plan — K Raheja Corp Vistas Mahalunge";
+              if (src.includes("2bhk-luxe")) return "2 BHK Luxe Master Deck (911.93 sq.ft. Carpet) Floor Plan — K Raheja Corp Vistas Mahalunge";
+              if (src.includes("3bhk-signature")) return "3 BHK Signature Deck Residence (1,110.84 sq.ft. Carpet) Floor Plan — K Raheja Corp Vistas Mahalunge";
+              if (src.includes("jodi")) return "Bespoke Combined Jodi Flat (1,370.04 sq.ft. Carpet) Floor Plan — K Raheja Corp Vistas Mahalunge";
+              if (src.includes("duplex")) return "3 BHK Duplex Sky Villa (1,358 sq.ft. Carpet) 3D Floor Plan — K Raheja Corp Vistas Mahalunge";
+              if (src.includes("royal")) return "4 BHK Royal Deck Penthouse (1,824 sq.ft. Carpet) — K Raheja Corp Vistas Mahalunge";
+              if (src.includes("masterplan") || src.includes("master_layout") || src.includes("master-layout")) return "7.5-Acre Masterplan Layout with 75% Open Space — K Raheja Corp Vistas Mahalunge Pune";
+              if (src.includes("tower-floor")) return "Typical Tower Floor Cluster Layout — K Raheja Corp Vistas Mahalunge Pune";
+              if (src.includes("clubhouse")) return "Twin Grand Clubhouses & Half-Olympic Pool — K Raheja Corp Vistas Mahalunge Pune";
+              if (src.includes("raheja-vistas-emblem") || src.includes("raheja-vistas-logo") || src.includes("logo")) return "Raheja Vistas West Pune — Official K Raheja Corp Mahalunge Logo";
+              return "K Raheja Corp Vistas Mahalunge — Luxury 2, 3 & 4 BHK Deck Homes, Baner Annexe Pune";
+            };
 
             if (src.includes("hero") || src.includes("masterpiece")) {
               el.setAttribute("fetchpriority", "high");
               el.setAttribute("loading", "eager");
               el.setAttribute("decoding", "sync");
-              if (!alt) el.setAttribute("alt", "K Raheja Vistas Mahalunge 7.5-Acre Luxury Landmark Baner Annexe Pune");
             } else {
               if (!el.hasAttribute("loading")) el.setAttribute("loading", "lazy");
               if (!el.hasAttribute("decoding")) el.setAttribute("decoding", "async");
-              if (!alt) el.setAttribute("alt", "K Raheja Vistas Mahalunge Pune Floor Plans & Amenities");
+            }
+
+            if (!alt || alt.length < 10) {
+              el.setAttribute("alt", smartAlt());
             }
           }
         })
