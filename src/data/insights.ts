@@ -630,5 +630,67 @@ export const FEATURED_ARTICLES: InsightArticle[] = [
         ]
       }
     ]
+  },
+  {
+    slug: 'insights/pune-real-estate-market-guide-2026-west-vs-south-east',
+    routeSlug: 'pune-real-estate-market-guide-2026-west-vs-south-east',
+    title: 'Pune Real Estate Guide 2026: West vs South vs East',
+    excerpt: 'Macro comparison of Pune’s top residential belts — Mahalunge–Baner–Hinjewadi (West), NIBM–Mohammedwadi (South) & Kharadi–Viman Nagar (East).',
+    category: 'Market Analysis',
+    readTime: '9 min',
+    badge: '🗺️ Pune Macro',
+    publishedDate: '2026-12-25T14:30:00+05:30',
+    keyMetrics: [
+      { label: 'West Pune Anchor', value: 'Hinjewadi + Baner + Metro 3' },
+      { label: 'South Pune Anchor', value: 'NIBM / Dorabjee / Greenery' },
+      { label: 'East Pune Anchor', value: 'Kharadi IT + Airport Access' },
+      { label: 'Key Buyer Law', value: 'MahaRERA Escrow Protection' },
+    ],
+    sections: [
+      {
+        heading: '1. Why West Pune Leads IT-Driven Luxury Absorption in 2026',
+        paragraphs: [
+          'Pune’s residential market splits cleanly into three demand engines: West Pune (Mahalunge, Baner Annexe, Balewadi, Wakad, Hinjewadi), South Pune (NIBM Road, Mohammedwadi, Undri), and East Pune (Kharadi, Viman Nagar, Wagholi). West Pune consistently captures the largest share of branded luxury demand due to the convergence of Rajiv Gandhi Infotech Park, Balewadi High Street, the Mumbai–Pune Expressway, and Pune Metro Line 3.',
+          'Within West Pune, Mahalunge–Baner Annexe offers larger land parcels and lower entry rates per sq.ft. than core Baner—enabling flagship communities like K Raheja Corp Vistas (MahaRERA: PR1260002501530) to deliver 75% open space and twin clubhouses.'
+        ]
+      },
+      {
+        heading: '2. Matching Your Home Search to the Right Pune Micro-Market',
+        paragraphs: [
+          'Choose West Pune (Baner Annexe / Mahalunge) for Hinjewadi IT commutes, modern deck apartments, and Metro Line 3 upside. Choose South Pune (Off NIBM — where K Raheja Corp Homes offers Galaxy, Helios, Stellar, Sterling, and Aurum) for quieter hillside family living near established schools and Dorabjee Mall. Choose East Pune if your workplace sits inside EON IT Park, World Trade Center Kharadi, or near Pune International Airport.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'insights/k-raheja-vistas-mahalunge-vs-top-pune-luxury-projects',
+    routeSlug: 'k-raheja-vistas-mahalunge-vs-top-pune-luxury-projects',
+    title: 'K Raheja Vistas Mahalunge vs Top West Pune Projects',
+    excerpt: 'An objective buyer checklist comparing K Raheja Vistas Mahalunge against West Pune luxury benchmarks on land, open space, decks & developer trust.',
+    category: 'Buyer Guide',
+    readTime: '8 min',
+    badge: '🏆 Benchmark',
+    publishedDate: '2026-12-25T14:45:00+05:30',
+    keyMetrics: [
+      { label: 'Land & Open Space', value: '7.5 Acres | 75% Open' },
+      { label: 'Amenities Count', value: '40+ Lifestyle & Wellness' },
+      { label: 'Developer Track Record', value: 'K Raheja Corp (Since 1956)' },
+      { label: 'Entry Pricing Band', value: '₹93L* – ₹4.50 Cr*' },
+    ],
+    sections: [
+      {
+        heading: '1. Five Objective Factors That Separate Tier-1 Luxury Launches',
+        paragraphs: [
+          'When comparing luxury apartments across Mahalunge, Baner, and Balewadi, smart buyers evaluate five measurable fundamentals: (1) institutional developer execution history, (2) open-space-to-tower density ratio, (3) usable RERA carpet area and private deck width, (4) MahaRERA compliance and escrow transparency, and (5) dual connectivity to both IT parks and everyday social infrastructure.',
+          'K Raheja Corp Vistas Mahalunge (PR1260002501530) scores strongly across each dimension—pairing five decades of institutional delivery with 7.5 acres of 75%-open neoclassical design, 40+ amenities (half-Olympic pool, pickleball, padel, stargazing deck, sky screen arena), and 5–12 minute commutes to Hinjewadi Phase 1 and Balewadi High Street.'
+        ]
+      },
+      {
+        heading: '2. Next Step: Compare Floor Plans & Verify on MahaRERA',
+        paragraphs: [
+          'Before committing to any West Pune project, compare side-by-side carpet areas, all-inclusive cost sheets (including stamp duty, registration, and GST), and live construction progress directly at the site sales office and on maharera.mahaonline.gov.in.'
+        ]
+      }
+    ]
   }
 ];

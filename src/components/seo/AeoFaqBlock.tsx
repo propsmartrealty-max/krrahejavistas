@@ -10,7 +10,7 @@ const VOICE_FAQS = [
   },
   {
     question: "Is K Raheja Vistas Mahalunge a good real estate investment in 2026?",
-    answer: "Yes. Mahalunge is West Pune's fastest-growing luxury corridor. Backed by K Raheja Corp's execution pedigree, proximity to Hinjewadi Phase 1, and the upcoming Pune Metro Line 3, the project offers strong rental yields of 4.5–5.5% and high capital appreciation potential."
+    answer: "Yes. Mahalunge (Baner Annexe) is one of West Pune's strongest luxury growth corridors. Backed by K Raheja Corp's 5-decade track record, 5–12 minute access to Hinjewadi Phase 1, the PMRDA Hi-Tech City TPS, and Pune Metro Line 3, the project offers resilient rental yield potential (~3.8–4.6% p.a. gross) and strong long-term appreciation outlook."
   },
   {
     question: "Where is K Raheja Vistas located in Pune?",
@@ -30,7 +30,27 @@ const VOICE_FAQS = [
   },
   {
     question: "Is there a Pune Metro connection near K Raheja Vistas?",
-    answer: "Yes. The upcoming Pune Metro Line 3 (Hinjewadi–Shivajinagar corridor) has a station in close proximity to K Raheja Vistas Mahalunge, providing rapid congestion-free transit across Pune."
+    answer: "Yes. The upcoming Pune Metro Line 3 (Hinjewadi–Shivajinagar corridor) has stations at Balewadi, Baner, and Wakad close to K Raheja Vistas Mahalunge, providing rapid congestion-free transit across West and Central Pune."
+  },
+  {
+    question: "What are all the K Raheja Corp residential projects in Pune?",
+    answer: "K Raheja Corp Homes' current Pune portfolio spans West Pune (Raheja Vistas Baner Annexe / Mahalunge, Raheja Viva plots & villas at Pirangut, and Raheja Estrella country homes on Paud Road) and South Pune Off NIBM (Raheja Galaxy, Helios, Raheja Stellar, Raheja Sterling, and Raheja Aurum). Earlier legacy/resale names include Raheja Reserve, Raheja Vistas Premiere, Raheja Vistas Phase I, Raheja Woods, Raheja Orion, and Raheja Nova."
+  },
+  {
+    question: "How is Raheja Vistas Baner Annexe different from Raheja Vistas NIBM or Vistas Premiere?",
+    answer: "Raheja Vistas Baner Annexe (Mahalunge, MahaRERA PR1260002501530) is K Raheja Corp's current flagship West Pune launch serving Hinjewadi, Baner, and Balewadi. Raheja Vistas Phase I and Raheja Vistas Premiere are earlier completed South Pune developments near NIBM Road — always verify the micro-market and MahaRERA ID before booking."
+  },
+  {
+    question: "What unique sports and wellness amenities are at Raheja Vistas Baner Annexe?",
+    answer: "Beyond twin grand clubhouses, the 7.5-acre, 75%-open community features 40+ curated amenities including a half-Olympic swimming pool, jacuzzi, pickleball court, padel court, laser sports, yoga deck, stargazing deck, sky screen outdoor arena, landscaped gardens, pet park, and resident guest rooms."
+  },
+  {
+    question: "What are the stamp duty, registration, and GST charges in Pune for 2026 buyers?",
+    answer: "In Pune (Maharashtra), standard stamp duty is typically 7% (6% for eligible female homebuyers), GST on eligible under-construction residential units is generally 5% without ITC, plus registration fees. Always request an official all-inclusive cost sheet to confirm exact statutory charges applicable to your unit."
+  },
+  {
+    question: "Can NRIs from the UAE, USA, UK, or Singapore buy at K Raheja Vistas Mahalunge?",
+    answer: "Yes. NRIs and OCIs can purchase residential property in India under FEMA regulations via NRE/NRO banking channels or home loans from leading Indian banks. Remote video site tours, Power of Attorney (POA) documentation support, and TDS compliance guidance are available through the official sales desk."
   }
 ];
 
@@ -69,7 +89,7 @@ export default function AeoFaqBlock({ keyword }: { keyword: string }) {
   const faqPageSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": faqs.slice(0, 8).map((faq) => ({
+    "mainEntity": faqs.map((faq) => ({
       "@type": "Question",
       "name": faq.question,
       "acceptedAnswer": {
