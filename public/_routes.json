@@ -20,6 +20,8 @@
     "/default-indexnow-key.txt",
     "/llms.txt",
     "/llms-full.txt",
+    "/openapi.json",
+    "/.well-known/*",
     "/file.svg",
     "/globe.svg",
     "/next.svg",

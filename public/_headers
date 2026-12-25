@@ -89,6 +89,18 @@
   Cache-Control: public, max-age=86400
   CDN-Cache-Control: max-age=86400
 
+/openapi.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=3600, s-maxage=86400
+  CDN-Cache-Control: max-age=86400
+  Access-Control-Allow-Origin: *
+
+/.well-known/*
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=3600, s-maxage=86400
+  CDN-Cache-Control: max-age=86400
+  Access-Control-Allow-Origin: *
+
 /default-indexnow-key.txt
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=86400

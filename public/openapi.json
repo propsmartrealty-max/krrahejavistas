@@ -1,0 +1,163 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "K Raheja Corp Vistas Mahalunge — Official AI & Property API",
+    "version": "1.0.0",
+    "description": "Official machine-readable API for K Raheja Corp Vistas Mahalunge (Baner Annexe, Pune). MahaRERA: PR1260002501530. Supports Google Gemini, ChatGPT Custom GPT Actions, Perplexity, Claude, and autonomous AI agents.",
+    "contact": {
+      "name": "K Raheja Corp Vistas Sales Desk",
+      "url": "https://www.krahejacorpvistas.com",
+      "email": "propsmartrealty@gmail.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://www.krahejacorpvistas.com",
+      "description": "Production Cloudflare Global Edge"
+    }
+  ],
+  "paths": {
+    "/api/ai-context": {
+      "get": {
+        "operationId": "getProjectContext",
+        "summary": "Retrieve canonical K Raheja Corp Vistas Mahalunge project knowledge graph",
+        "description": "Returns verified MahaRERA registration, pricing, carpet areas, towers, amenities, commute distances, and official links.",
+        "responses": {
+          "200": {
+            "description": "Canonical project context JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ai-concierge": {
+      "get": {
+        "operationId": "getConciergeStatus",
+        "summary": "Check cross-AI concierge gateway provider status (Gemini, Workers AI, OpenAI)",
+        "responses": {
+          "200": {
+            "description": "Provider status JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "askConcierge",
+        "summary": "Ask the MahaRERA-grounded K Raheja Vistas AI concierge",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "query": { "type": "string", "description": "User question about pricing, floor plans, possession, or location." },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": { "type": "string", "enum": ["user", "assistant"] },
+                        "content": { "type": "string" }
+                      },
+                      "required": ["role", "content"]
+                    }
+                  },
+                  "preferredProvider": {
+                    "type": "string",
+                    "enum": ["auto", "gemini", "cloudflare", "openai"]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Grounded AI concierge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "reply": { "type": "string" },
+                    "provider": { "type": "string" },
+                    "model": { "type": "string" },
+                    "grounded": { "type": "boolean" },
+                    "maharera": { "type": "string" },
+                    "suggestedActions": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "label": { "type": "string" },
+                          "href": { "type": "string" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/leads": {
+      "post": {
+        "operationId": "submitEnquiry",
+        "summary": "Submit a buyer enquiry or private site visit request",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["name", "phone"],
+                "properties": {
+                  "name": { "type": "string" },
+                  "phone": { "type": "string" },
+                  "email": { "type": "string" },
+                  "configuration": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Lead submission acknowledgement"
+          }
+        }
+      }
+    },
+    "/api/google-merchant-feed": {
+      "get": {
+        "operationId": "getPropertyMerchantFeed",
+        "summary": "Retrieve Google Merchant Center RSS/XML property inventory feed",
+        "responses": {
+          "200": {
+            "description": "RSS/XML inventory feed",
+            "content": {
+              "application/rss+xml": {
+                "schema": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -154,6 +154,7 @@ export async function onRequest(context) {
       headers: {
         "Content-Type": "application/rss+xml; charset=utf-8",
         "Cache-Control": "public, max-age=3600, s-maxage=86400",
+        "Vary": "Accept",
         "Access-Control-Allow-Origin": "*",
         "X-Robots-Tag": "index, follow",
         "X-Edge-Service": "Google-Merchant-Feed"
@@ -167,7 +168,7 @@ export async function onRequest(context) {
   const isGooglebot = /googlebot|googlebot-image|googlebot-video|googlebot-news|google-inspectiontool|adsbot-google/i.test(userAgent);
   const isBingbot = /bingbot|bingpreview|msnbot/i.test(userAgent);
   const isSearchEngine = isGooglebot || isBingbot || /yandex|baiduspider|applebot|duckduckbot|sogou/i.test(userAgent);
-  const isAiSearchEngine = /gptbot|chatgpt-user|perplexitybot|claudebot|anthropic-ai|bytespider|cohere-ai|amazonbot|diffbot|facebookexternalhit|meta-externalagent|google-extended/i.test(userAgent);
+  const isAiSearchEngine = /gptbot|oai-searchbot|chatgpt-user|perplexitybot|perplexity-user|claudebot|claude-web|anthropic-ai|cohere-ai|amazonbot|meta-externalagent|google-extended|applebot-extended/i.test(userAgent);
   const wantsMarkdown = acceptHeader.includes("text/markdown") || url.searchParams.get("format") === "markdown";
 
   // --------------------------------------------------------------------------
@@ -217,6 +218,7 @@ export async function onRequest(context) {
         "X-Robots-Tag": "index, follow, max-snippet:-1",
         "X-GEO-Engine": "Raheja-Edge-Markdown-1.0",
         "Cache-Control": "public, max-age=3600, s-maxage=86400",
+        "Vary": "Accept",
         "Access-Control-Allow-Origin": "*"
       }
     });
@@ -274,13 +276,17 @@ export async function onRequest(context) {
   newHeaders.set("X-Edge-Currency-Symbol", currencySymbol);
   newHeaders.set("X-Crawler-Type", isAiSearchEngine ? "AI-Search" : isGooglebot ? "Googlebot" : isSearchEngine ? "Search-Engine" : "Human-Visitor");
 
-  if (status === 404 || pathname.startsWith("/campaign/") || pathname.startsWith("/api/")) {
+  const isPublicApiFeed = pathname === "/api/ai-context" || pathname === "/api/google-merchant-feed";
+  if (status === 404 || pathname.startsWith("/campaign/") || (pathname.startsWith("/api/") && !isPublicApiFeed)) {
     newHeaders.set("X-Robots-Tag", "noindex, nofollow");
   } else {
     newHeaders.set("X-Robots-Tag", "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1");
-    // Edge RAM Micro-Caching for sub-15ms TTFB
-    newHeaders.set("Cache-Control", "public, max-age=0, s-maxage=604800, stale-while-revalidate=86400");
-    newHeaders.set("CDN-Cache-Control", "max-age=604800");
+    if (!pathname.startsWith("/api/")) {
+      // Edge RAM Micro-Caching for sub-15ms TTFB
+      newHeaders.set("Cache-Control", "public, max-age=0, s-maxage=604800, stale-while-revalidate=86400");
+      newHeaders.set("CDN-Cache-Control", "max-age=604800");
+      newHeaders.set("Vary", "Accept");
+    }
   }
 
   newHeaders.set("Server-Timing", `edge;desc="Cloudflare Anycast ${colo}", proc;dur=${duration}, cdn;desc="HIT"`);
@@ -295,7 +301,7 @@ export async function onRequest(context) {
   const contentType = response.headers.get("content-type") || "";
 
   if (contentType.includes("text/html")) {
-    newHeaders.set("Link", "<https://fonts.googleapis.com>; rel=preconnect, <https://fonts.gstatic.com>; rel=preconnect; crossorigin, <https://www.krahejacorpvistas.com/sitemap.xml>; rel=sitemap");
+    newHeaders.set("Link", "<https://fonts.googleapis.com>; rel=preconnect, <https://fonts.gstatic.com>; rel=preconnect; crossorigin, <https://www.krahejacorpvistas.com/sitemap.xml>; rel=sitemap, <https://www.krahejacorpvistas.com/llms.txt>; rel=alternate; type=\"text/markdown\", <https://www.krahejacorpvistas.com/openapi.json>; rel=service-desc; type=\"application/json\", <https://www.krahejacorpvistas.com/.well-known/agent-card.json>; rel=describedby; type=\"application/json\"");
 
     if (typeof HTMLRewriter !== "undefined") {
       const rewriter = new HTMLRewriter()

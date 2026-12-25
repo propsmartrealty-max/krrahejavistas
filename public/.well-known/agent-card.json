@@ -1,0 +1,50 @@
+{
+  "name": "K Raheja Corp Vistas Mahalunge Concierge Agent",
+  "description": "MahaRERA-grounded property discovery, pricing, floor plan, NRI investment, and site visit scheduling agent for K Raheja Corp Vistas Mahalunge (Baner Annexe, Pune).",
+  "url": "https://www.krahejacorpvistas.com",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "K Raheja Corp Vistas Mahalunge Portal",
+    "url": "https://www.krahejacorpvistas.com"
+  },
+  "documentationUrl": "https://www.krahejacorpvistas.com/llms-full.txt",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["application/json", "text/plain"],
+  "defaultOutputModes": ["application/json", "text/markdown"],
+  "skills": [
+    {
+      "id": "project-context",
+      "name": "Canonical Project Knowledge Graph",
+      "description": "Retrieve verified MahaRERA details, configurations, carpet areas, pricing, towers, and connectivity.",
+      "tags": ["real-estate", "pune", "mahalunge", "baner-annexe", "maharera"],
+      "examples": ["What is the MahaRERA number for K Raheja Vistas Mahalunge?", "Compare 2 BHK and 3 BHK carpet areas and starting prices."]
+    },
+    {
+      "id": "concierge-qa",
+      "name": "Cross-AI Real Estate Concierge",
+      "description": "Natural-language Q&A backed by Gemini, Cloudflare Workers AI, OpenAI, and a verified knowledge base.",
+      "tags": ["gemini", "chatgpt", "concierge", "site-visit"],
+      "examples": ["How far is Hinjewadi Phase 1 from K Raheja Vistas?", "Is it FEMA compliant for NRI buyers from Dubai?"]
+    },
+    {
+      "id": "lead-registration",
+      "name": "Private Preview & Brochure Request",
+      "description": "Register buyer interest to receive floor plans, cost sheet, and VIP site visit scheduling.",
+      "tags": ["lead", "booking", "brochure"]
+    }
+  ],
+  "endpoints": {
+    "context": "https://www.krahejacorpvistas.com/api/ai-context",
+    "concierge": "https://www.krahejacorpvistas.com/api/ai-concierge",
+    "leads": "https://www.krahejacorpvistas.com/api/leads",
+    "openapi": "https://www.krahejacorpvistas.com/openapi.json",
+    "llmsTxt": "https://www.krahejacorpvistas.com/llms.txt",
+    "llmsFullTxt": "https://www.krahejacorpvistas.com/llms-full.txt",
+    "sitemap": "https://www.krahejacorpvistas.com/sitemap.xml",
+    "merchantFeed": "https://www.krahejacorpvistas.com/api/google-merchant-feed"
+  }
+}

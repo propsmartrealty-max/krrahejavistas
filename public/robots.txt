@@ -111,15 +111,25 @@ Disallow: /campaign/
 Crawl-delay: 3
 
 User-Agent: GPTBot
+User-Agent: OAI-SearchBot
 User-Agent: ChatGPT-User
 User-Agent: ClaudeBot
+User-Agent: Claude-Web
+User-Agent: anthropic-ai
 User-Agent: PerplexityBot
+User-Agent: Perplexity-User
 User-Agent: cohere-ai
 User-Agent: Amazonbot
 Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /openapi.json
+Allow: /.well-known/
+Allow: /api/ai-context
 Disallow: /admin/
 Disallow: /portal/
-Disallow: /api/
+Disallow: /api/leads
+Disallow: /api/indexing
 Disallow: /campaign/
 
 User-Agent: AhrefsBot

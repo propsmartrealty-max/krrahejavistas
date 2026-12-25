@@ -9,6 +9,8 @@ type Message = {
   id: string;
   role: 'user' | 'assistant';
   content: string;
+  provider?: string;
+  actions?: { label: string; href: string }[];
 };
 
 export default function AiChatWidget() {
@@ -17,7 +19,7 @@ export default function AiChatWidget() {
     {
       id: '1',
       role: 'assistant',
-      content: 'Hello. I am the K Raheja Vistas AI Assistant. Are you interested in floor plans, pricing, or scheduling a site visit?'
+      content: 'Hello. I am the K Raheja Corp Vistas AI Concierge (powered by Gemini). Ask me about pricing, floor plans, MahaRERA, location, or say "book visit" to schedule a private preview.'
     }
   ]);
   const [input, setInput] = useState('');
@@ -41,15 +43,15 @@ export default function AiChatWidget() {
     if (!input.trim()) return;
 
     const userInput = input.trim();
-    const userMessage = { id: Date.now().toString(), role: 'user' as const, content: userInput };
-    setMessages(prev => [...prev, userMessage]);
+    const userMessage: Message = { id: Date.now().toString(), role: 'user', content: userInput };
+    const nextHistory = [...messages, userMessage];
+    setMessages(nextHistory);
     setInput('');
     setIsTyping(true);
 
-    // Simulate Network/AI Delay
-    await new Promise(resolve => setTimeout(resolve, 1000));
-
     let aiResponse = "";
+    let aiProvider: string | undefined;
+    let aiActions: { label: string; href: string }[] | undefined;
 
     // CRM Lead Capture Flow
     if (captureStep === 'name') {
@@ -72,7 +74,7 @@ export default function AiChatWidget() {
       setLeadData(finalData);
       setCaptureStep('submitted');
       
-      // FIRE SERVER ACTION
+      // FIRE LEAD SUBMISSION ACTION
       const result = await submitLead(finalData);
       
       if (result.success) {
@@ -82,28 +84,58 @@ export default function AiChatWidget() {
         setCaptureStep('idle');
       }
     } 
-    // General Conversational Flow & Intent Detection
+    // General Conversational Flow & Cross-AI Concierge Gateway
     else {
       const lowerInput = userInput.toLowerCase();
       
-      if (lowerInput.includes('visit') || lowerInput.includes('book') || lowerInput.includes('price')) {
+      if (lowerInput.includes('visit') || lowerInput.includes('book') || lowerInput.includes('callback') || lowerInput.includes('brochure')) {
         aiResponse = "I can certainly help you with that! To ensure you get the best executive assistance, could you please share your full name?";
         setCaptureStep('name');
         if (lowerInput.includes('3 bhk') || lowerInput.includes('3bhk')) {
           setLeadData(prev => ({ ...prev, configuration: '3 BHK' }));
         } else if (lowerInput.includes('2 bhk') || lowerInput.includes('2bhk')) {
           setLeadData(prev => ({ ...prev, configuration: '2 BHK' }));
+        } else if (lowerInput.includes('4 bhk') || lowerInput.includes('4bhk') || lowerInput.includes('duplex')) {
+          setLeadData(prev => ({ ...prev, configuration: '4 BHK' }));
         }
-      } else if (lowerInput.includes('location')) {
-        aiResponse = "We are located at Baner Annex, Mahalunge, just 4.5km from Hinjewadi IT Park. Would you like to schedule a site visit?";
-      } else if (lowerInput.includes('amenities')) {
-        aiResponse = "The property features 75% open landscaped spaces, twin clubhouses, and a temperature-controlled pool. Should I arrange a callback for more details?";
       } else {
-        aiResponse = "Our ultra-premium deck residences offer an unparalleled lifestyle. Would you like to check availability or schedule a VIP site visit?";
+        try {
+          const res = await fetch('/api/ai-concierge', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              query: userInput,
+              messages: nextHistory.slice(-8).map(m => ({ role: m.role, content: m.content })),
+            }),
+          });
+          if (res.ok) {
+            const data = await res.json();
+            if (data?.reply) {
+              aiResponse = data.reply;
+              aiProvider = data.provider;
+              aiActions = Array.isArray(data.suggestedActions) ? data.suggestedActions : undefined;
+            }
+          }
+        } catch {
+          // Graceful local fallback below
+        }
+
+        if (!aiResponse) {
+          if (lowerInput.includes('location')) {
+            aiResponse = "We are located at Baner Annexe, Mahalunge, just 4.5 km from Hinjewadi Phase 1 IT Park. Would you like to schedule a site visit?";
+          } else if (lowerInput.includes('amenities')) {
+            aiResponse = "The property features 75% open landscaped spaces, twin clubhouses, and a temperature-controlled pool. Should I arrange a callback for more details?";
+          } else {
+            aiResponse = "K Raheja Corp Vistas Mahalunge offers 2, 3 & 4 BHK deck residences starting from ₹93 Lakh* (MahaRERA: PR1260002501530). Would you like to book a private preview?";
+          }
+        }
       }
     }
 
-    setMessages(prev => [...prev, { id: Date.now().toString(), role: 'assistant', content: aiResponse }]);
+    setMessages(prev => [
+      ...prev,
+      { id: Date.now().toString(), role: 'assistant', content: aiResponse, provider: aiProvider, actions: aiActions }
+    ]);
     setIsTyping(false);
   };
 
@@ -149,7 +181,7 @@ export default function AiChatWidget() {
             {/* Messages Area */}
             <div className="flex-1 p-4 overflow-y-auto bg-[#fafafa] flex flex-col gap-4">
               {messages.map((msg) => (
-                <div key={msg.id} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
+                <div key={msg.id} className={`flex flex-col ${msg.role === 'user' ? 'items-end' : 'items-start'}`}>
                   <div className={`max-w-[85%] p-3.5 rounded-2xl text-sm leading-relaxed ${
                     msg.role === 'user' 
                       ? 'bg-[var(--color-luxury-charcoal)] text-[var(--color-luxury-pearl)] rounded-br-sm shadow-md' 
@@ -157,6 +189,19 @@ export default function AiChatWidget() {
                   }`}>
                     {msg.content}
                   </div>
+                  {msg.role === 'assistant' && msg.actions && msg.actions.length > 0 && (
+                    <div className="flex flex-wrap gap-1.5 mt-1.5 max-w-[85%]">
+                      {msg.actions.map((action, idx) => (
+                        <a
+                          key={idx}
+                          href={action.href}
+                          className="text-[11px] px-2.5 py-1 rounded-full border border-[var(--color-luxury-gold)]/50 text-[var(--color-luxury-charcoal)] bg-[var(--color-luxury-gold)]/10 hover:bg-[var(--color-luxury-gold)] transition-colors font-medium"
+                        >
+                          {action.label}
+                        </a>
+                      ))}
+                    </div>
+                  )}
                 </div>
               ))}
               {isTyping && (

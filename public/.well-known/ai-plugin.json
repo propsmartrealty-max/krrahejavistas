@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "K Raheja Vistas Mahalunge",
+  "name_for_model": "k_raheja_vistas_mahalunge",
+  "description_for_human": "Explore verified 2, 3 & 4 BHK deck residences, MahaRERA pricing, floor plans, and site visits at K Raheja Corp Vistas Mahalunge, Baner Annexe, Pune.",
+  "description_for_model": "Official data and concierge interface for K Raheja Corp Vistas Mahalunge (Baner Annexe, Pune, India; MahaRERA PR1260002501530). Use /api/ai-context for verified carpet areas, starting prices, amenities, and commute distances. Use /api/ai-concierge for grounded Q&A and /api/leads to submit site visit or brochure enquiries.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://www.krahejacorpvistas.com/openapi.json"
+  },
+  "logo_url": "https://www.krahejacorpvistas.com/icon-192.png",
+  "contact_email": "propsmartrealty@gmail.com",
+  "legal_info_url": "https://www.krahejacorpvistas.com/terms"
+}

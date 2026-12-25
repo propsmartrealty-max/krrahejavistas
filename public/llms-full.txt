@@ -90,3 +90,9 @@ K Raheja Vistas Mahalunge is a flagship ultra-luxury residential development by 
 - **Sales Hotline:** +91 77440 09295
 - **WhatsApp Desk:** https://wa.me/917744009295
 - **Primary Sitemap:** https://www.krahejacorpvistas.com/sitemap.xml
+- **Structured AI Context JSON:** https://www.krahejacorpvistas.com/api/ai-context
+- **Cross-AI Concierge API (Gemini / Workers AI / OpenAI):** https://www.krahejacorpvistas.com/api/ai-concierge
+- **OpenAPI 3.1 Specification:** https://www.krahejacorpvistas.com/openapi.json
+- **Agent Card Manifest:** https://www.krahejacorpvistas.com/.well-known/agent-card.json
+- **AI Plugin Manifest:** https://www.krahejacorpvistas.com/.well-known/ai-plugin.json
+- **Google Merchant Inventory Feed:** https://www.krahejacorpvistas.com/api/google-merchant-feed

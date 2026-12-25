@@ -412,8 +412,11 @@ const floorPlanSchemas = [
     <!-- LCP Preload: Banner Image -->
     <link rel="preload" as="image" href="/assets/hero-masterpiece.jpg" fetchpriority="high" />
 
-    <!-- Google Shopping / Merchant Feed Autodiscovery -->
+    <!-- Google Shopping / Merchant Feed & Cross-AI Agent Discovery -->
     <link rel="alternate" type="application/rss+xml" title="K Raheja Vistas - Google Shopping & Merchant Feed" href="https://www.krahejacorpvistas.com/api/google-merchant-feed" />
+    <link rel="alternate" type="text/markdown" title="K Raheja Vistas - LLMs Summary" href="https://www.krahejacorpvistas.com/llms.txt" />
+    <link rel="service-desc" type="application/json" href="https://www.krahejacorpvistas.com/openapi.json" />
+    <link rel="describedby" type="application/json" href="https://www.krahejacorpvistas.com/.well-known/agent-card.json" />
 
     <!-- JSON-LD Structured Data -->
     {isHomePage && <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />}

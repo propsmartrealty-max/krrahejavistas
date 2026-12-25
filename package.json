@@ -11,7 +11,9 @@
     "postinstall": "prisma generate",
     "start": "astro preview",
     "lint": "eslint",
-    "test:seo": "node scripts/verify-seo-rank-1.mjs && node scripts/verify-programmatic-seo.mjs"
+    "test:seo": "node scripts/verify-seo-rank-1.mjs && node scripts/verify-programmatic-seo.mjs",
+    "test:ecosystem": "node scripts/verify-ecosystem-health.mjs",
+    "index:google:dry": "node scripts/submit-to-google-indexing.js --dry-run"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^14.3.1",
