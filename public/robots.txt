@@ -1,5 +1,7 @@
 User-Agent: Googlebot
 Allow: /
+Allow: /api/ai-context
+Allow: /api/google-merchant-feed
 Disallow: /admin/
 Disallow: /portal/
 Disallow: /api/
@@ -45,6 +47,7 @@ Disallow: /api/
 
 User-Agent: Storebot-Google
 Allow: /
+Allow: /api/google-merchant-feed
 Disallow: /admin/
 Disallow: /portal/
 Disallow: /api/
@@ -66,6 +69,8 @@ Allow: /
 
 User-Agent: Bingbot
 Allow: /
+Allow: /api/ai-context
+Allow: /api/google-merchant-feed
 Disallow: /admin/
 Disallow: /portal/
 Disallow: /api/

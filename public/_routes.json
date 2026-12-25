@@ -4,6 +4,7 @@
     "/*"
   ],
   "exclude": [
+    "/_astro/*",
     "/_next/*",
     "/assets/*",
     "/favicon.ico",
@@ -21,10 +22,6 @@
     "/llms.txt",
     "/llms-full.txt",
     "/openapi.json",
-    "/.well-known/*",
-    "/file.svg",
-    "/globe.svg",
-    "/next.svg",
-    "/window.svg"
+    "/.well-known/*"
   ]
 }

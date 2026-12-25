@@ -4,8 +4,25 @@ export const prerender = true;
 
 const INVENTORY = [
   {
+    id: 'krv-2bhk-elite-001',
+    title: 'K Raheja Vistas - 2 BHK Elite Deck Residence, Mahalunge Pune',
+    description: 'Signature 2 BHK Elite deck residence at K Raheja Corp Vistas Mahalunge, Baner Annexe, West Pune starting at ₹93L*. 75% open spaces, twin clubhouses. MahaRERA: PR1260002501530.',
+    link: 'https://www.krahejacorpvistas.com/project/floorplans?type=2bhk',
+    image_link: 'https://www.krahejacorpvistas.com/assets/floorplan-2bhk-regalia.webp',
+    price: '9300000 INR',
+    condition: 'new',
+    availability: 'in_stock',
+    brand: 'K Raheja Corp',
+    google_product_category: 'Real Estate',
+    custom_label_0: '2 BHK Elite',
+    custom_label_1: 'Mahalunge',
+    custom_label_2: 'West Pune',
+    custom_label_3: 'Deck Residence',
+    custom_label_4: 'Luxury'
+  },
+  {
     id: 'krv-2bhk-deck-001',
-    title: 'K Raheja Vistas - Luxury 2 BHK Deck Residence, Mahalunge Pune',
+    title: 'K Raheja Vistas - 2 BHK Regalia Grand Deck Residence, Mahalunge Pune',
     description: 'Ultra-premium 2 BHK deck residence at K Raheja Vistas, Baner Annexe, Mahalunge, West Pune. 75% open spaces, twin clubhouses, proximity to Hinjewadi IT Park. MahaRERA Registered.',
     link: 'https://www.krahejacorpvistas.com/project/floorplans?type=2bhk',
     image_link: 'https://www.krahejacorpvistas.com/assets/floorplan-2bhk-regalia.webp',

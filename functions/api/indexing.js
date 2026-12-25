@@ -41,8 +41,9 @@ export async function onRequestGet(context) {
       service: 'Unified Indexing Hub (IndexNow + Google Indexing Script)',
       canonicalHost: CANONICAL_HOST,
       sitemapUrl: `https://${CANONICAL_HOST}/sitemap.xml`,
-      indexNowKeyConfigured: true,
-      authRequiredForPost: Boolean(env.INDEXING_SECRET),
+      indexNowKeyConfigured: Boolean(env.INDEXNOW_KEY),
+      authRequiredForPost: true,
+      authConfigured: Boolean(env.INDEXING_SECRET),
       googleIndexingApiMode: 'CLI / Service Account via scripts/submit-to-google-indexing.js',
       defaultUrlCount: DEFAULT_URLS.length,
     }),
@@ -54,16 +55,24 @@ export async function onRequestPost(context) {
   const env = context.env || {};
   const secret = env.INDEXING_SECRET;
 
-  if (secret) {
-    const authHeader = context.request.headers.get('Authorization') || '';
-    const customHeader = context.request.headers.get('X-Indexing-Secret') || '';
-    const token = authHeader.replace(/^Bearer\s+/i, '').trim() || customHeader.trim();
-    if (token !== secret) {
-      return new Response(JSON.stringify({ success: false, error: 'Unauthorized' }), {
-        status: 401,
-        headers: HEADERS,
-      });
-    }
+  if (!secret) {
+    return new Response(
+      JSON.stringify({
+        success: false,
+        error: 'Indexing endpoint disabled: INDEXING_SECRET is not configured.',
+      }),
+      { status: 503, headers: HEADERS }
+    );
+  }
+
+  const authHeader = context.request.headers.get('Authorization') || '';
+  const customHeader = context.request.headers.get('X-Indexing-Secret') || '';
+  const token = authHeader.replace(/^Bearer\s+/i, '').trim() || customHeader.trim();
+  if (token !== secret) {
+    return new Response(JSON.stringify({ success: false, error: 'Unauthorized' }), {
+      status: 401,
+      headers: HEADERS,
+    });
   }
 
   const body = await context.request.json().catch(() => ({}));
@@ -79,20 +88,30 @@ export async function onRequestPost(context) {
     );
   }
 
-  const key = env.INDEXNOW_KEY || 'default-indexnow-key';
-  const payload = {
-    host: CANONICAL_HOST,
-    key,
-    keyLocation: `https://${CANONICAL_HOST}/${key}.txt`,
-    urlList: safeUrls,
-  };
-
   if (body.dryRun === true) {
     return new Response(
       JSON.stringify({ success: true, dryRun: true, urlCount: safeUrls.length, sample: safeUrls.slice(0, 5) }),
       { status: 200, headers: HEADERS }
     );
   }
+
+  const key = env.INDEXNOW_KEY;
+  if (!key || key === 'default-indexnow-key') {
+    return new Response(
+      JSON.stringify({
+        success: false,
+        error: 'INDEXNOW_KEY is not configured with a real verification key.',
+      }),
+      { status: 503, headers: HEADERS }
+    );
+  }
+
+  const payload = {
+    host: CANONICAL_HOST,
+    key,
+    keyLocation: `https://${CANONICAL_HOST}/${key}.txt`,
+    urlList: safeUrls,
+  };
 
   const endpoints = [
     'https://api.indexnow.org/indexnow',
