@@ -44,6 +44,9 @@
 - **Location & Connectivity:** https://www.krahejacorpvistas.com/project/location
 - **NRI Investment Hub:** https://www.krahejacorpvistas.com/nri/invest-in-pune-real-estate-from-dubai
 - **Market Insights & Research:** https://www.krahejacorpvistas.com/insights
+- **K Raheja Corp Pune Projects Portfolio (2026):** https://www.krahejacorpvistas.com/insights/k-raheja-corp-pune-projects-portfolio-2026
+- **Vistas Mahalunge vs NIBM / Mohammed Wadi:** https://www.krahejacorpvistas.com/insights/k-raheja-vistas-mahalunge-vs-nibm-mohammed-wadi
+- **Complete Buyer Guide 2026:** https://www.krahejacorpvistas.com/insights/k-raheja-vistas-mahalunge-complete-buyers-guide-2026
 - **XML Sitemap:** https://www.krahejacorpvistas.com/sitemap.xml
 - **Full Technical Specification:** https://www.krahejacorpvistas.com/llms-full.txt
 - **Structured AI Context JSON:** https://www.krahejacorpvistas.com/api/ai-context

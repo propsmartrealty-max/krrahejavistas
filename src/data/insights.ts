@@ -432,5 +432,76 @@ export const FEATURED_ARTICLES: InsightArticle[] = [
         ]
       }
     ]
+  },
+  {
+    slug: 'insights/k-raheja-corp-pune-projects-portfolio-2026',
+    routeSlug: 'k-raheja-corp-pune-projects-portfolio-2026',
+    title: 'K Raheja Corp Pune Projects 2026: Complete Portfolio',
+    excerpt: 'Explore K Raheja Corp Homes Pune residential & commercial footprint — Vistas Mahalunge (Baner Annexe), NIBM Road, Commerzone & Mindspace.',
+    category: 'Developer Portfolio',
+    readTime: '8 min',
+    badge: '🏛️ Brand Authority',
+    publishedDate: '2026-12-25T13:00:00+05:30',
+    keyMetrics: [
+      { label: 'Developer Legacy', value: '5+ Decades (Since 1956)' },
+      { label: '2026 Flagship Project', value: 'Vistas Mahalunge (Baner Annexe)' },
+      { label: 'Flagship MahaRERA', value: 'PR1260002501530' },
+      { label: 'Pune Commercial Arms', value: 'Commerzone & Mindspace' },
+    ],
+    sections: [
+      {
+        heading: '1. K Raheja Corp Residential & Commercial Ecosystem in Pune',
+        paragraphs: [
+          'K Raheja Corp brings over five decades of institutional real estate delivery across India, anchored in Pune by both Grade-A commercial campuses (such as Commerzone IT Park in Yerwada and Mindspace-grade business environments) and landmark residential townships under K Raheja Corp Homes.',
+          'In 2026, the flagship new-generation residential offering in West Pune is K Raheja Corp Vistas Mahalunge (Baner Annexe, MahaRERA: PR1260002501530)—a 7.5-acre luxury deck residence community positioned directly between Hinjewadi IT Park and Balewadi High Street.'
+        ]
+      },
+      {
+        heading: '2. Why Buyers Distinguish Vistas Mahalunge from Legacy NIBM Phases',
+        paragraphs: [
+          'Many Pune homebuyers researching "K Raheja Vistas" encounter older references to K Raheja Corp’s earlier NIBM Road / Mohammed Wadi residential developments in South Pune. While those communities established strong brand trust and resale liquidity, K Raheja Corp Vistas Mahalunge represents a distinct West Pune launch tailored to Hinjewadi, Baner, and Balewadi professionals.',
+          'Before booking or comparing prices, always verify the exact micro-market, tower configuration, carpet areas, and MahaRERA ID (PR1260002501530 for Mahalunge Baner Annexe) on the official MahaRERA portal.'
+        ]
+      },
+      {
+        heading: '3. Institutional Quality & Long-Term Resale Advantage',
+        paragraphs: [
+          'Across Indian metros, K Raheja Corp communities maintain superior resale liquidity and corporate tenant preference because of disciplined engineering standards, sustainable design certifications, spacious club infrastructure, and transparent legal compliance.',
+          'Explore floor plans, current 2026 cost sheets, and site visit scheduling directly on the K Raheja Corp Vistas Mahalunge portal.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'insights/k-raheja-vistas-mahalunge-vs-nibm-mohammed-wadi',
+    routeSlug: 'k-raheja-vistas-mahalunge-vs-nibm-mohammed-wadi',
+    title: 'K Raheja Vistas Mahalunge vs NIBM / Mohammed Wadi (2026)',
+    excerpt: 'Clear disambiguation and ROI comparison between K Raheja Vistas Mahalunge (West Pune) and earlier NIBM Road / Mohammed Wadi communities.',
+    category: 'Market Analysis',
+    readTime: '7 min',
+    badge: '⚖️ Project Guide',
+    publishedDate: '2026-12-25T13:15:00+05:30',
+    keyMetrics: [
+      { label: 'Mahalunge Corridor', value: 'West Pune (Baner Annexe)' },
+      { label: 'Primary IT Driver', value: 'Hinjewadi Ph 1–3 & Baner' },
+      { label: 'Metro Connectivity', value: 'Pune Metro Line 3' },
+      { label: '2026 Starting Ticket', value: '₹93L* (2 BHK Elite)' },
+    ],
+    sections: [
+      {
+        heading: '1. West Pune Growth Corridor vs Established South Pune',
+        paragraphs: [
+          'K Raheja Vistas Mahalunge (Baner Annexe) sits in Pune’s fastest-appreciating IT and lifestyle belt—5 to 12 minutes from Hinjewadi Phases 1–3, Balewadi High Street, and the Mumbai–Pune Expressway. By contrast, NIBM Road / Mohammed Wadi serves South Pune families prioritizing established schools, quieter hillsides, and proximity to Hadapsar or Camp.',
+          'For IT executives, NRI investors, and buyers targeting Pune Metro Line 3 transit-oriented appreciation, Mahalunge delivers stronger rental velocity and new-inventory warranty backed by MahaRERA PR1260002501530.'
+        ]
+      },
+      {
+        heading: '2. Quick Buyer Decision Framework',
+        paragraphs: [
+          'Choose K Raheja Corp Vistas Mahalunge if you work in Hinjewadi, Baner, Balewadi, or Wakad, want modern cantilevered deck architecture starting from ₹93L*, or seek high-liquidity corporate leasing demand through 2030.',
+          'Choose NIBM / Mohammed Wadi only if your daily commute centers around South Pune, Wanowrie, Kondhwa, or Magarpatta–Hadapsar and you prefer resale inventory in an older completed society.'
+        ]
+      }
+    ]
   }
 ];
