@@ -503,5 +503,132 @@ export const FEATURED_ARTICLES: InsightArticle[] = [
         ]
       }
     ]
+  },
+  {
+    slug: 'insights/k-raheja-corp-south-pune-nibm-projects-guide',
+    routeSlug: 'k-raheja-corp-south-pune-nibm-projects-guide',
+    title: 'K Raheja Corp South Pune & NIBM Projects Guide (2026)',
+    excerpt: 'Compare current Off NIBM residences by K Raheja Corp Homes — Raheja Galaxy, Helios, Stellar, Sterling & Aurum near Dorabjee Mall & Mohammedwadi.',
+    category: 'Developer Portfolio',
+    readTime: '8 min',
+    badge: '🏙️ South Pune',
+    publishedDate: '2026-12-25T13:30:00+05:30',
+    keyMetrics: [
+      { label: 'Core Corridor', value: 'Off NIBM / Mohammedwadi' },
+      { label: '2 & 3 BHK Options', value: 'Galaxy & Sterling' },
+      { label: '4 BHK Limited / Ultra-Luxe', value: 'Helios & Stellar' },
+      { label: 'Key Retail Landmark', value: 'Dorabjee Mall (NIBM)' },
+    ],
+    sections: [
+      {
+        heading: '1. Current Off NIBM Residential Portfolio',
+        paragraphs: [
+          'K Raheja Corp Homes maintains an extensive South Pune residential footprint off NIBM Road and Mohammedwadi. Current portfolio developments include Raheja Galaxy (2 & 3 BHK residences), Raheja Sterling (2 & 3 BHK balcony homes), Helios (limited-edition 4-bedroom residences), Raheja Stellar (ultra-luxe 4-bedroom residences), and Raheja Aurum (buyers should confirm current unit configurations directly with the developer).',
+          'Proximity to Dorabjee Mall, established CBSE/ICSE schools, and quieter green slopes makes the Off NIBM corridor a consistent choice for multi-generational South Pune families.'
+        ]
+      },
+      {
+        heading: '2. Comparing South Pune NIBM vs West Pune Baner Annexe',
+        paragraphs: [
+          'Homebuyers weighing South Pune (Galaxy, Helios, Stellar, Sterling, Aurum) against West Pune’s flagship Raheja Vistas at Baner Annexe / Mahalunge (MahaRERA: PR1260002501530) should anchor their choice on daily commute, IT hub proximity (Hinjewadi & Baner vs Hadapsar/Camp), and Pune Metro Line 3 access.',
+          'Always verify current pricing, exact RERA carpet areas, possession timelines, and tower-level MahaRERA disclosures directly with the developer before booking.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'insights/k-raheja-viva-estrella-west-pune-villas-townhouses',
+    routeSlug: 'k-raheja-viva-estrella-west-pune-villas-townhouses',
+    title: 'Raheja Viva & Estrella: West Pune Villas & Townhouses',
+    excerpt: 'Explore K Raheja Corp’s low-rise West Pune portfolio along Paud Road & Pirangut — independent villas, twin villas, plots & country homes.',
+    category: 'Villas & Townhouses',
+    readTime: '7 min',
+    badge: '🏡 Villas Guide',
+    publishedDate: '2026-12-25T13:45:00+05:30',
+    keyMetrics: [
+      { label: 'Corridor', value: 'Paud Road – Pirangut' },
+      { label: 'Raheja Viva Formats', value: 'Plots, Townhouses & Villas' },
+      { label: 'Raheja Estrella Formats', value: '2 & 3 BHK Country Homes' },
+      { label: 'Buyer Profile', value: 'Low-Density Nature Living' },
+    ],
+    sections: [
+      {
+        heading: '1. Raheja Viva — Independent Villas, Twin Villas & Plots',
+        paragraphs: [
+          'Positioned along the scenic Paud Road–Pirangut belt west of Chandani Chowk and Bavdhan, Raheja Viva offers a low-rise alternative to high-rise apartment living, spanning palatial plots, townhouses, and independent/twin villas within a gated hillside setting.',
+          'It appeals to buyers prioritizing land ownership, privacy, and outdoor greenery while remaining connected to West Pune’s expanding road network.'
+        ]
+      },
+      {
+        heading: '2. Raheja Estrella — Country Homes & Townhouses',
+        paragraphs: [
+          'Located at Raheja Viva on Paud Road, Raheja Estrella delivers 2 and 3-bedroom country homes and townhouses tailored for families seeking spacious low-density layouts rather than compact suburban flats.',
+          'Buyers comparing West Pune high-rise deck residences (Raheja Vistas Baner Annexe / Mahalunge) with low-rise townhouses (Viva & Estrella) can evaluate commute time to Hinjewadi vs weekend-style greenery and plot autonomy.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'insights/k-raheja-corp-pune-legacy-resale-projects-guide',
+    routeSlug: 'k-raheja-corp-pune-legacy-resale-projects-guide',
+    title: 'K Raheja Corp Legacy & Resale Projects in Pune (Guide)',
+    excerpt: 'Historical reference & resale verification guide for Raheja Reserve, Vistas Premiere, Vistas Phase I, Woods, Orion & Nova — separated from new launches.',
+    category: 'Resale & History',
+    readTime: '6 min',
+    badge: '📚 Legacy Index',
+    publishedDate: '2026-12-25T14:00:00+05:30',
+    keyMetrics: [
+      { label: 'Vistas Premiere Club', value: '32,500 sq.ft. Clubhouse' },
+      { label: 'Vistas Premiere Config', value: '3, 3.5 & 4 BHK' },
+      { label: 'Status Note', value: 'Verify Resale / Completion' },
+      { label: 'Group Distinction', value: 'Homes vs Commerzone/Novotel' },
+    ],
+    sections: [
+      {
+        heading: '1. Earlier & Legacy Pune Residential Names',
+        paragraphs: [
+          'To ensure complete accuracy for homebuyers, K Raheja Corp’s earlier and legacy Pune developments—including Raheja Reserve (NIBM), Raheja Vistas Premiere (NIBM, featuring 3, 3.5 & 4 BHK homes and a 32,500 sq.ft. clubhouse), Raheja Vistas Phase I (Off NIBM), Raheja Woods, Raheja Orion (Sahyadri/West Pune), and Raheja Nova (West Pune)—should be evaluated as established/resale references rather than confused with new launches.',
+          'Buyers interested in any historical community should confirm society completion certificates, ownership history, maintenance charges, and current resale availability independently.'
+        ]
+      },
+      {
+        heading: '2. Distinguishing K Raheja Corp Group Businesses',
+        paragraphs: [
+          'K Raheja Corp is a diversified real estate group. While K Raheja Corp Homes develops residential projects like Raheja Vistas Baner Annexe, its commercial IT campuses and hospitality assets (such as Novotel Pune Nagar Road) operate under separate divisions and should not be conflated with residential project listings.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'insights/raheja-vistas-baner-annex-40-amenities-lifestyle-guide',
+    routeSlug: 'raheja-vistas-baner-annex-40-amenities-lifestyle-guide',
+    title: 'Raheja Vistas Baner Annex: 40+ Amenities & Deck Lifestyle',
+    excerpt: 'Inside the 7.5-acre, 75%-open neoclassical landmark in Mahalunge: half-Olympic pool, pickleball, padel, stargazing deck, sky screen & pet park.',
+    category: 'Lifestyle & Amenities',
+    readTime: '6 min',
+    badge: '✨ Amenities',
+    publishedDate: '2026-12-25T14:15:00+05:30',
+    keyMetrics: [
+      { label: 'Open Space Ratio', value: '75% Landscaped Open' },
+      { label: 'Curated Amenities', value: '40+ Lifestyle & Wellness' },
+      { label: 'Signature Pool', value: 'Half-Olympic Pool + Jacuzzi' },
+      { label: 'Racquet & Leisure', value: 'Pickleball, Padel, Sky Screen' },
+    ],
+    sections: [
+      {
+        heading: '1. Active Sports, Wellness & Aquatic Highlights',
+        paragraphs: [
+          'Set across 7.5 acres with 75% open landscaped area, Raheja Vistas Baner Annex / Mahalunge (MahaRERA: PR1260002501530) delivers over 40 lifestyle and wellness amenities designed around everyday resort living. Aquatic and fitness zones include a half-Olympic swimming pool, jacuzzi, yoga deck, fully equipped gymnasium, and dedicated pickleball, padel, and laser sports courts.',
+          'Neoclassical architectural detailing pairs with hillside breezes near Baner Hills, creating a calm low-density sanctuary just minutes from Hinjewadi Phase 1 and Infosys Circle.'
+        ]
+      },
+      {
+        heading: '2. Community, Leisure & Private Deck Living',
+        paragraphs: [
+          'Social and family zones span landscaped gardens, a stargazing deck, sky screen outdoor arena, dedicated pet park, and resident guest rooms for visiting family—complementing spacious private decks built into every 2, 3 & 4 BHK residence.',
+          'Schedule a guided site visit or download the official amenities brochure from the floor plans and master plan pages.'
+        ]
+      }
+    ]
   }
 ];
