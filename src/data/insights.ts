@@ -38,7 +38,7 @@ export const FEATURED_ARTICLES: InsightArticle[] = [
       {
         heading: '2026–2031 Pricing, Rental Yield & Inventory Outlook',
         paragraphs: [
-          'End-user and NRI demand for spacious deck residences (2 BHK from 678.99 to 911.93 sq.ft. carpet, 3 BHK Signature at 1,110.84 sq.ft., and 4 BHK Duplex/Royal Penthouses up to 1,824 sq.ft.) remains resilient across West Pune. Proximity to Infosys, Wipro, TCS, and Cognizant campuses supports sustained corporate leasing and 4.5%–6.0% rental yields.',
+          'End-user and NRI demand for spacious deck residences (2 BHK from 678.99 to 911.93 sq.ft. carpet, 3 BHK Signature at 1,110.84 sq.ft., 3 BHK Duplex at 1,358 sq.ft., and 4 BHK Royal Penthouses up to 1,824 sq.ft.) remains resilient across West Pune. Proximity to Infosys, Wipro, TCS, and Cognizant campuses supports sustained corporate leasing and 4.5%–6.0% rental yields.',
           'With phased deliveries commencing December 2026 onwards and full MahaRERA transparency under PR1260002501530, K Raheja Vistas captures both near-term completion visibility and multi-year corridor upside.'
         ]
       }
@@ -189,7 +189,7 @@ export const FEATURED_ARTICLES: InsightArticle[] = [
       {
         heading: '1. Verified Residence Configurations & Deck Architecture',
         paragraphs: [
-          'K Raheja Corp Vistas Mahalunge (Baner Annexe, West Pune) spans 7.5 acres with 75% landscaped open spaces and low-density high-rise towers offering panoramic Baner Hill views. Residence tiers include 2 BHK Elite (678.99 sq.ft. RERA carpet starting at ₹93L*), 2 BHK Regalia Grand Deck (765 sq.ft. from ₹1.10 Cr*), 2 BHK Luxe Master Deck (911.93 sq.ft. from ₹1.35 Cr*), 3 BHK Signature Deck (1,110.84 sq.ft. from ₹1.62 Cr*), Bespoke Combined Jodi Flats (1,370.04 sq.ft. from ₹1.80 Cr*), 4 BHK Duplex Sky Villas (1,358 sq.ft. from ₹1.88 Cr*), and 4 BHK Royal Deck Penthouses (1,824 sq.ft. from ₹2.74 Cr*).',
+          'K Raheja Corp Vistas Mahalunge (Baner Annexe, West Pune) spans 7.5 acres with 75% landscaped open spaces and low-density high-rise towers offering panoramic Baner Hill views. Residence tiers include 2 BHK Elite (678.99 sq.ft. RERA carpet starting at ₹93L*), 2 BHK Regalia Grand Deck (765 sq.ft. from ₹1.10 Cr*), 2 BHK Luxe Master Deck (911.93 sq.ft. from ₹1.35 Cr*), 3 BHK Signature Deck (1,110.84 sq.ft. from ₹1.62 Cr*), Bespoke Combined Jodi Flats (1,370.04 sq.ft. from ₹1.80 Cr*), 3 BHK Duplex Sky Villas (1,358 sq.ft. from ₹2.18 Cr*), and 4 BHK Royal Deck Penthouses (1,824 sq.ft. from ₹2.74 Cr*).',
           'Every home integrates wide private cantilevered decks, double-glazed acoustic windows, zero-passage layouts, and EV-ready covered parking designed for multi-generational families and senior IT leadership.'
         ]
       },

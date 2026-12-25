@@ -4,7 +4,7 @@
 const VOICE_FAQS = [
   {
     question: "What is the price of 2 and 3 BHK at K Raheja Vistas Mahalunge Pune?",
-    answer: "At K Raheja Vistas Mahalunge, luxury 2 BHK deck residences start from ₹93 Lakh* onwards, premium 2 BHK Regalia from ₹1.10 Cr*, and ultra-spacious 3 BHK signature residences start from ₹1.62 Cr*. 4 BHK duplex and royal penthouses are available on request."
+    answer: "At K Raheja Vistas Mahalunge, luxury 2 BHK deck residences start from ₹93 Lakh* onwards, premium 2 BHK Regalia from ₹1.10 Cr*, ultra-spacious 3 BHK signature residences from ₹1.62 Cr*, and 3 BHK duplex sky villas from ₹2.18 Cr*. 4 BHK royal penthouses start from ₹2.74 Cr*."
   },
   {
     question: "Is K Raheja Vistas Mahalunge a good real estate investment in 2026?",

@@ -56,7 +56,7 @@ export async function onRequestGet(context) {
         { type: '2 BHK Luxe Master Deck', carpetSqFt: 911.93, startingPriceINR: 13500000, displayPrice: '₹1.35 Cr*' },
         { type: '3 BHK Signature Deck Residence', carpetSqFt: 1110.84, startingPriceINR: 16200000, displayPrice: '₹1.62 Cr*' },
         { type: 'Bespoke Combined Jodi Flats', carpetSqFt: 1370.04, startingPriceINR: 18000000, displayPrice: '₹1.80 Cr*' },
-        { type: '4 BHK Duplex Sky Villa', carpetSqFt: 1358.0, startingPriceINR: 18800000, displayPrice: '₹1.88 Cr*' },
+        { type: '3 BHK Duplex Sky Villa', carpetSqFt: 1358.0, startingPriceINR: 21800000, displayPrice: '₹2.18 Cr*' },
         { type: '4 BHK Royal Deck Penthouse', carpetSqFt: 1824.0, startingPriceINR: 27400000, displayPrice: '₹2.74 Cr*' },
       ],
       connectivity: [

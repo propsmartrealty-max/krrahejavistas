@@ -134,7 +134,7 @@ export async function onRequest(context) {
       <g:description><![CDATA[Extraordinary double-height duplex residence at K Raheja Vistas, Baner Annexe. Two-floor luxury living with private terraces and panoramic Baner hill views.]]></g:description>
       <g:link>https://${CANONICAL_HOST}/project/floorplans?type=duplex</g:link>
       <g:image_link>https://${CANONICAL_HOST}/assets/living_room.jpg</g:image_link>
-      <g:price>18800000.00 INR</g:price>
+      <g:price>21800000.00 INR</g:price>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:brand><![CDATA[K Raheja Corp]]></g:brand>
@@ -209,7 +209,7 @@ export async function onRequest(context) {
 - **2 BHK Regalia Grand Deck:** 765.00 sq.ft. Carpet | Starting ₹1.10 Cr*
 - **2 BHK Luxe Master Deck:** 911.93 sq.ft. Carpet | Starting ₹1.35 Cr*
 - **3 BHK Signature Deck Residence:** 1,110.84 sq.ft. Carpet | Starting ₹1.62 Cr*
-- **4 BHK Duplex Sky Villa:** 1,358.00 sq.ft. Carpet | Starting ₹1.88 Cr*
+- **3 BHK Duplex Sky Villa:** 1,358.00 sq.ft. Carpet | Starting ₹2.18 Cr*
 - **4 BHK Royal Deck Penthouse:** 1,824.00 sq.ft. Carpet | Starting ₹2.74 Cr*
 
 ## Strategic Micro-Market & Commute Radars

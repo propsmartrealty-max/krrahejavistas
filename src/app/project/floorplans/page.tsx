@@ -78,11 +78,11 @@ const floorPlans: FloorPlanItem[] = [
   },
   { 
     id: 6, 
-    type: '4bhk', 
-    name: '4 BHK Duplex Sky Villa', 
+    type: '3bhk', 
+    name: '3 BHK Duplex Sky Villa', 
     carpet: '1,358.00 sq.ft. Carpet', 
-    price: '₹1.88 Cr* onwards',
-    numericPrice: '18800000',
+    price: '₹2.18 Cr* onwards',
+    numericPrice: '21800000',
     image: '/assets/floorplan-4bhk-duplex.webp',
     desc: 'Double-height ceiling architectural duplex with private rooftop terrace, dedicated upper-level family sanctuary, and custom craftsmanship.',
     highlights: ['Double-height ceiling', 'Upper & lower living wings', 'Private sky terrace']
@@ -105,7 +105,7 @@ const itemListSchema = {
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "K Raheja Vistas — Luxury Residence Configurations & Floor Plans",
-  "description": "Official 2 BHK, 3 BHK, 4 BHK duplex, and Jodi flat floor plans at K Raheja Vistas Mahalunge, West Pune.",
+  "description": "Official 2 BHK, 3 BHK, 3 BHK duplex, 4 BHK, and Jodi flat floor plans at K Raheja Vistas Mahalunge, West Pune.",
   "url": "https://www.krahejacorpvistas.com/project/floorplans",
   "numberOfItems": floorPlans.length,
   "itemListElement": floorPlans.map((plan, index) => ({
@@ -148,7 +148,7 @@ const howToBuySchema = {
   "supply": [{ "@type": "HowToSupply", "name": "PAN Card, Aadhaar, Income Proof" }],
   "step": [
     { "@type": "HowToStep", "position": 1, "name": "Book a Private Preview", "text": "Visit krahejacorpvistas.com or call the sales desk to schedule a private on-site preview at K Raheja Vistas Mahalunge." },
-    { "@type": "HowToStep", "position": 2, "name": "Choose Your Configuration", "text": "Select from 2 BHK (from ₹93L*), 3 BHK (from ₹1.62 Cr*) or 4 BHK Duplex (from ₹1.88 Cr*) layouts to match your lifestyle." },
+    { "@type": "HowToStep", "position": 2, "name": "Choose Your Configuration", "text": "Select from 2 BHK (from ₹93L*), 3 BHK (from ₹1.62 Cr*), 3 BHK Duplex (from ₹2.18 Cr*) or 4 BHK Royal (from ₹2.74 Cr*) layouts to match your lifestyle." },
     { "@type": "HowToStep", "position": 3, "name": "Verify MahaRERA Registration", "text": "Confirm MahaRERA registration number PR1260002501530 on maharera.mahaonline.gov.in for full legal protection." },
     { "@type": "HowToStep", "position": 4, "name": "Submit KYC Documents", "text": "Submit PAN card, Aadhaar, income proof, and bank statements. NRIs may submit passport and OCI card remotely." },
     { "@type": "HowToStep", "position": 5, "name": "Execute Sale Agreement", "text": "Sign the registered Sale Agreement and pay the booking amount. The entire process can be completed remotely for NRI buyers." }
@@ -231,7 +231,7 @@ export default function FloorPlansPage() {
           transition={{ delay: 0.4 }}
           className="max-w-3xl mx-auto text-base md:text-lg text-[var(--color-luxury-charcoal)]/80 leading-relaxed mb-10"
         >
-          Explore authentic, RERA-approved 2, 3, 4 BHK duplex and bespoke Jodi configurations at K Raheja Vistas Mahalunge. Each residence is engineered for optimal daylight, privacy, and expansive panoramic deck living. Click any layout to examine high-resolution blueprints.
+          Explore authentic, RERA-approved 2, 3, 3 BHK duplex, 4 BHK and bespoke Jodi configurations at K Raheja Vistas Mahalunge. Each residence is engineered for optimal daylight, privacy, and expansive panoramic deck living. Click any layout to examine high-resolution blueprints.
         </motion.p>
 
         {/* Filters */}
@@ -244,8 +244,8 @@ export default function FloorPlansPage() {
           {[
             { label: 'All Configurations (7)', value: 'all' },
             { label: '2 BHK Residences (3)', value: '2bhk' },
-            { label: '3 BHK Residences (1)', value: '3bhk' },
-            { label: '4 BHK & Duplex (2)', value: '4bhk' },
+            { label: '3 BHK & Duplex (2)', value: '3bhk' },
+            { label: '4 BHK Royal (1)', value: '4bhk' },
             { label: 'Bespoke Jodi Flats (1)', value: 'jodi' },
           ].map((filter) => (
             <button

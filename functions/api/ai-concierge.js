@@ -25,7 +25,7 @@ VERIFIED FACTS:
   * 2 BHK Luxe Master Deck: 911.93 sq.ft. carpet | Starting ₹1.35 Cr*
   * 3 BHK Signature Deck Residence: 1,110.84 sq.ft. carpet | Starting ₹1.62 Cr*
   * Bespoke Combined Jodi Flats: 1,370.04 sq.ft. carpet | Starting ₹1.80 Cr*
-  * 4 BHK Duplex Sky Villa: 1,358.00 sq.ft. carpet | Starting ₹1.88 Cr*
+  * 3 BHK Duplex Sky Villa: 1,358.00 sq.ft. carpet | Starting ₹2.18 Cr*
   * 4 BHK Royal Deck Penthouse: 1,824.00 sq.ft. carpet | Starting ₹2.74 Cr*
 - Amenities: 40+ lifestyle & wellness amenities, Twin Grand Clubhouses (30,000+ sq.ft.), half-Olympic / temperature-controlled infinity swimming pool, pickleball, padel, tennis/squash/badminton courts, laser sports, yoga deck, stargazing deck, sky screen arena, jacuzzi, pet park, resident guest rooms, co-working lounge, EV charging, 24/7 RFID & biometric security.
 - Pune 2026 Statutory Costs: Stamp duty typically 7% (6% for eligible female buyers), GST generally 5% on eligible under-construction homes, plus registration fees (confirm exact unit cost sheet with sales desk).
@@ -99,10 +99,10 @@ function buildGroundedFallback(query) {
     return 'The 3 BHK Signature Deck Residence offers 1,110.84 sq.ft. carpet area starting from ₹1.62 Cr*, complete with a private entrance foyer and expansive wrap-around deck. Shall I register your interest for the floor plan and latest cost sheet?';
   }
   if (q.includes('4 bhk') || q.includes('4bhk') || q.includes('duplex') || q.includes('penthouse') || q.includes('jodi')) {
-    return 'Our bespoke larger residences include Combined Jodi Flats (1,370.04 sq.ft., ₹1.80 Cr*), 4 BHK Duplex Sky Villas (1,358.00 sq.ft., ₹1.88 Cr*), and 4 BHK Royal Deck Penthouses (1,824.00 sq.ft., ₹2.74 Cr*). Would you like our senior desk to share availability?';
+    return 'Our bespoke larger residences include Combined Jodi Flats (1,370.04 sq.ft., ₹1.80 Cr*), 3 BHK Duplex Sky Villas (1,358.00 sq.ft., ₹2.18 Cr*), and 4 BHK Royal Deck Penthouses (1,824.00 sq.ft., ₹2.74 Cr*). Would you like our senior desk to share availability?';
   }
   if (q.includes('price') || q.includes('cost') || q.includes('rate') || q.includes('budget')) {
-    return '2026 starting prices at K Raheja Corp Vistas Mahalunge: 2 BHK from ₹93 Lakh*, 3 BHK Signature from ₹1.62 Cr*, Jodi Flats from ₹1.80 Cr*, 4 BHK Duplex from ₹1.88 Cr*, and Royal Penthouse from ₹2.74 Cr* (*govt charges extra). Would you like me to share the detailed cost sheet?';
+    return '2026 starting prices at K Raheja Corp Vistas Mahalunge: 2 BHK from ₹93 Lakh*, 3 BHK Signature from ₹1.62 Cr*, Jodi Flats from ₹1.80 Cr*, 3 BHK Duplex from ₹2.18 Cr*, and 4 BHK Royal Penthouse from ₹2.74 Cr* (*govt charges extra). Would you like me to share the detailed cost sheet?';
   }
   if (q.includes('possession') || q.includes('ready') || q.includes('date') || q.includes('status')) {
     return 'K Raheja Corp Vistas Mahalunge is actively under construction with phased deliveries commencing December 2026 onwards (MahaRERA: PR1260002501530). Share your contact details and our advisor will send the latest construction update.';

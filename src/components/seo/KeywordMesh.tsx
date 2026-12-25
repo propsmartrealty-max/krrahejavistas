@@ -30,7 +30,7 @@ export default function KeywordMesh() {
         { text: "2 BHK Elite Deck Residences", href: "/project/floorplans?type=2bhk" },
         { text: "2 BHK Regalia Grand Deck", href: "/project/floorplans?type=2bhk" },
         { text: "3 BHK Signature Deck Homes", href: "/project/floorplans?type=3bhk" },
-        { text: "4 BHK Duplex Sky Villas", href: "/project/floorplans?type=4bhk" },
+        { text: "3 BHK Duplex Sky Villas", href: "/project/floorplans?type=3bhk" },
         { text: "4 BHK Royal Deck Penthouses", href: "/project/floorplans" },
         { text: "Jodi Flats in Mahalunge Pune", href: "/project/floorplans" }
       ]

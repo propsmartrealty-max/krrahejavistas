@@ -38,11 +38,11 @@ const CONFIGURATIONS = [
     highlights: ['Double Private Deck Balconies', 'Master Bedroom with Wooden Flooring', 'Servant Entry & Utility Balcony', 'Smart Home Automation Package']
   },
   {
-    id: '4bhk-duplex',
-    name: '4 BHK Duplex Sky Villa',
-    carpet: '1,850 sq.ft',
+    id: '3bhk-duplex',
+    name: '3 BHK Duplex Sky Villa',
+    carpet: '1,358.00 sq.ft.',
     deck: '140 sq.ft Twin Terraces',
-    price: '₹1.88 Cr*',
+    price: '₹2.18 Cr*',
     image: '/assets/floorplan-4bhk-duplex.webp',
     description: 'Double-height luxury duplex living combining the privacy of an independent bungalow with high-rise security.',
     highlights: ['20-Foot Double Height Living Area', 'Twin Open-to-Sky Terraces', 'Dedicated Butler & Staff Quarters', 'Internal Architectural Staircase']

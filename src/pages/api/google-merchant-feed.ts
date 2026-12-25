@@ -77,7 +77,7 @@ const INVENTORY = [
     description: 'Extraordinary double-height duplex residence at K Raheja Vistas, Baner Annexe. Two-floor luxury living with private terraces and panoramic Baner hill views.',
     link: 'https://www.krahejacorpvistas.com/project/floorplans?type=duplex',
     image_link: 'https://www.krahejacorpvistas.com/assets/floorplan-4bhk-duplex.webp',
-    price: '18800000 INR',
+    price: '21800000 INR',
     condition: 'new',
     availability: 'in_stock',
     brand: 'K Raheja Corp',
