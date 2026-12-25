@@ -107,13 +107,13 @@ export default function FloorPlansPreview() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             
             {/* Left: Blueprint Visual Display */}
-            <div className="lg:col-span-7 bg-[#080d16] rounded-2xl border border-white/5 p-4 sm:p-6 relative group overflow-hidden flex items-center justify-center min-h-[320px] sm:min-h-[420px]">
-              <div className="relative w-full h-[300px] sm:h-[400px]">
+            <div className="lg:col-span-7 bg-[#080d16] rounded-2xl border border-white/5 p-5 sm:p-8 pt-14 pb-14 relative group overflow-hidden flex items-center justify-center min-h-[340px] sm:min-h-[440px]">
+              <div className="relative w-full h-[280px] sm:h-[380px]">
                 <Image
                   src={activePlan.image}
                   alt={`${activePlan.name} floor plan layout at K Raheja Vistas Mahalunge`}
                   fill
-                  className="object-contain group-hover:scale-105 transition-transform duration-500"
+                  className="object-contain object-center group-hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 1024px) 100vw, 60vw"
                 />
               </div>

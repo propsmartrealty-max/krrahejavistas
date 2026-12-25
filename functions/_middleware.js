@@ -98,7 +98,7 @@ export async function onRequest(context) {
       <g:description><![CDATA[Ultra-luxury 3 BHK deck residence at K Raheja Vistas, Baner Annexe. Expansive private decks, temperature-controlled pool, smart home integration. MahaRERA: PR1260002501530.]]></g:description>
       <g:link>https://${CANONICAL_HOST}/project/floorplans?type=3bhk</g:link>
       <g:image_link>https://${CANONICAL_HOST}/assets/actual_3bhk_floorplan.jpg</g:image_link>
-      <g:price>14500000.00 INR</g:price>
+      <g:price>16200000.00 INR</g:price>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:brand><![CDATA[K Raheja Corp]]></g:brand>
@@ -116,7 +116,7 @@ export async function onRequest(context) {
       <g:description><![CDATA[Palatial 4 BHK premium home at K Raheja Vistas Mahalunge. Multi-generational luxury living with private decks, panoramic views, and resort-style amenities in West Pune.]]></g:description>
       <g:link>https://${CANONICAL_HOST}/project/floorplans?type=4bhk</g:link>
       <g:image_link>https://${CANONICAL_HOST}/assets/actual_clubhouse.jpg</g:image_link>
-      <g:price>22000000.00 INR</g:price>
+      <g:price>18800000.00 INR</g:price>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:brand><![CDATA[K Raheja Corp]]></g:brand>
@@ -134,7 +134,7 @@ export async function onRequest(context) {
       <g:description><![CDATA[Extraordinary double-height duplex residence at K Raheja Vistas, Baner Annexe. Two-floor luxury living with private terraces and panoramic Baner hill views.]]></g:description>
       <g:link>https://${CANONICAL_HOST}/project/floorplans?type=duplex</g:link>
       <g:image_link>https://${CANONICAL_HOST}/assets/living_room.jpg</g:image_link>
-      <g:price>28000000.00 INR</g:price>
+      <g:price>18800000.00 INR</g:price>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:brand><![CDATA[K Raheja Corp]]></g:brand>
@@ -152,7 +152,7 @@ export async function onRequest(context) {
       <g:description><![CDATA[The pinnacle of luxury living — Sky Penthouses at K Raheja Vistas Mahalunge. 360-degree panoramic views, exclusive sky deck, premium concierge. The crown of West Pune.]]></g:description>
       <g:link>https://${CANONICAL_HOST}/project/floorplans?type=penthouse</g:link>
       <g:image_link>https://${CANONICAL_HOST}/assets/actual_master_layout.jpg</g:image_link>
-      <g:price>45000000.00 INR</g:price>
+      <g:price>27400000.00 INR</g:price>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:brand><![CDATA[K Raheja Corp]]></g:brand>

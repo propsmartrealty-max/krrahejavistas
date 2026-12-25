@@ -174,14 +174,14 @@ export const FEATURED_ARTICLES: InsightArticle[] = [
     slug: 'insights/k-raheja-vistas-mahalunge-complete-buyers-guide-2026',
     routeSlug: 'k-raheja-vistas-mahalunge-complete-buyers-guide-2026',
     title: 'K Raheja Vistas Mahalunge: Complete Buyer Guide 2026',
-    excerpt: 'Verified 2, 3 & 4 BHK deck floor plans, ₹93L*–₹4.50 Cr pricing, MahaRERA PR1260002501530, amenities, possession timeline & booking checklist.',
+    excerpt: 'Verified 2, 3 & 4 BHK deck floor plans, ₹93L*–₹2.74 Cr* pricing, MahaRERA PR1260002501530, amenities, possession timeline & booking checklist.',
     category: 'Buyer Guide',
     readTime: '10 min',
     badge: '🏆 Pillar Guide',
     publishedDate: '2026-12-25T10:00:00+05:30',
     keyMetrics: [
       { label: 'MahaRERA Registration', value: 'PR1260002501530' },
-      { label: 'Indicative Price Band', value: '₹93L* – ₹4.50 Cr*' },
+      { label: 'Indicative Price Band', value: '₹93L* – ₹2.74 Cr*' },
       { label: 'Land Parcel & Open Space', value: '7.5 Acres | 75% Open' },
       { label: 'Clubhouse Ecosystem', value: '28,000+ sq.ft. Twin Clubs' },
     ],
@@ -189,7 +189,7 @@ export const FEATURED_ARTICLES: InsightArticle[] = [
       {
         heading: '1. Verified Residence Configurations & Deck Architecture',
         paragraphs: [
-          'K Raheja Corp Vistas Mahalunge (Baner Annexe, West Pune) spans 7.5 acres with 75% landscaped open spaces and low-density high-rise towers offering panoramic Baner Hill views. Residence tiers include 2 BHK Elite (678.99 sq.ft. RERA carpet starting at ₹93L*), 2 BHK Regalia Grand Deck (765 sq.ft. from ₹1.10 Cr*), 3 BHK Signature Deck (1,110.84 sq.ft. from ₹1.62 Cr*), 4 BHK Duplex Sky Villas (1,358 sq.ft. from ₹2.20 Cr*), and 4 BHK Royal Deck Penthouses (1,824 sq.ft. up to ₹4.50 Cr*).',
+          'K Raheja Corp Vistas Mahalunge (Baner Annexe, West Pune) spans 7.5 acres with 75% landscaped open spaces and low-density high-rise towers offering panoramic Baner Hill views. Residence tiers include 2 BHK Elite (678.99 sq.ft. RERA carpet starting at ₹93L*), 2 BHK Regalia Grand Deck (765 sq.ft. from ₹1.10 Cr*), 2 BHK Luxe Master Deck (911.93 sq.ft. from ₹1.35 Cr*), 3 BHK Signature Deck (1,110.84 sq.ft. from ₹1.62 Cr*), Bespoke Combined Jodi Flats (1,370.04 sq.ft. from ₹1.80 Cr*), 4 BHK Duplex Sky Villas (1,358 sq.ft. from ₹1.88 Cr*), and 4 BHK Royal Deck Penthouses (1,824 sq.ft. from ₹2.74 Cr*).',
           'Every home integrates wide private cantilevered decks, double-glazed acoustic windows, zero-passage layouts, and EV-ready covered parking designed for multi-generational families and senior IT leadership.'
         ]
       },
@@ -675,7 +675,7 @@ export const FEATURED_ARTICLES: InsightArticle[] = [
       { label: 'Land & Open Space', value: '7.5 Acres | 75% Open' },
       { label: 'Amenities Count', value: '40+ Lifestyle & Wellness' },
       { label: 'Developer Track Record', value: 'K Raheja Corp (Since 1956)' },
-      { label: 'Entry Pricing Band', value: '₹93L* – ₹4.50 Cr*' },
+      { label: 'Entry Pricing Band', value: '₹93L* – ₹2.74 Cr*' },
     ],
     sections: [
       {

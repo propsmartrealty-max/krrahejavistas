@@ -281,15 +281,17 @@ export default function FloorPlansPage() {
                   {/* Floor plan Blueprint preview with Zoom overlay */}
                   <div 
                     onClick={() => setSelectedPlan(plan)}
-                    className="h-72 bg-neutral-900/5 relative cursor-zoom-in overflow-hidden border-b border-gray-100 group"
+                    className="h-80 sm:h-72 bg-white relative cursor-zoom-in overflow-hidden border-b border-gray-100 group p-3 pt-10 pb-12"
                   >
-                    <Image 
-                      src={plan.image} 
-                      alt={`${plan.name} floor plan layout at K Raheja Vistas Mahalunge`} 
-                      fill
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                      className="object-contain p-4 group-hover:scale-105 transition-transform duration-500" 
-                    />
+                    <div className="relative w-full h-full">
+                      <Image 
+                        src={plan.image} 
+                        alt={`${plan.name} floor plan layout at K Raheja Vistas Mahalunge`} 
+                        fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                        className="object-contain object-center group-hover:scale-105 transition-transform duration-500" 
+                      />
+                    </div>
                     <div className="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[11px] font-semibold px-2.5 py-1 rounded-full flex items-center gap-1.5 opacity-90 group-hover:bg-[var(--color-luxury-gold)] group-hover:text-black transition-colors">
                       <Maximize2 className="w-3.5 h-3.5" />
                       <span>Enlarge Blueprint</span>
