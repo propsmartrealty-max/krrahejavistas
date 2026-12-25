@@ -169,5 +169,140 @@ export const FEATURED_ARTICLES: InsightArticle[] = [
         ]
       }
     ]
+  },
+  {
+    slug: 'insights/k-raheja-vistas-mahalunge-complete-buyers-guide-2026',
+    routeSlug: 'k-raheja-vistas-mahalunge-complete-buyers-guide-2026',
+    title: 'K Raheja Vistas Mahalunge: Complete Buyer Guide 2026',
+    excerpt: 'Verified 2, 3 & 4 BHK deck floor plans, ₹93L*–₹4.50 Cr pricing, MahaRERA PR1260002501530, amenities, possession timeline & booking checklist.',
+    category: 'Buyer Guide',
+    readTime: '10 min',
+    badge: '🏆 Pillar Guide',
+    publishedDate: '2026-12-25T10:00:00+05:30',
+    keyMetrics: [
+      { label: 'MahaRERA Registration', value: 'PR1260002501530' },
+      { label: 'Indicative Price Band', value: '₹93L* – ₹4.50 Cr*' },
+      { label: 'Land Parcel & Open Space', value: '7.5 Acres | 75% Open' },
+      { label: 'Clubhouse Ecosystem', value: '28,000+ sq.ft. Twin Clubs' },
+    ],
+    sections: [
+      {
+        heading: '1. Verified Residence Configurations & Deck Architecture',
+        paragraphs: [
+          'K Raheja Corp Vistas Mahalunge (Baner Annexe, West Pune) spans 7.5 acres with 75% landscaped open spaces and low-density high-rise towers offering panoramic Baner Hill views. Residence tiers include 2 BHK Elite (678.99 sq.ft. RERA carpet starting at ₹93L*), 2 BHK Regalia Grand Deck (765 sq.ft. from ₹1.10 Cr*), 3 BHK Signature Deck (1,110.84 sq.ft. from ₹1.62 Cr*), 4 BHK Duplex Sky Villas (1,358 sq.ft. from ₹2.20 Cr*), and 4 BHK Royal Deck Penthouses (1,824 sq.ft. up to ₹4.50 Cr*).',
+          'Every home integrates wide private cantilevered decks, double-glazed acoustic windows, zero-passage layouts, and EV-ready covered parking designed for multi-generational families and senior IT leadership.'
+        ]
+      },
+      {
+        heading: '2. MahaRERA Verification, Payment Plans & Cost Sheet Clarity',
+        paragraphs: [
+          'Buyers should always cross-check tower approvals, carpet area schedules, and possession milestones directly on the official MahaRERA portal under registration number PR1260002501530 before booking.',
+          'The developer offers construction-linked payment plans alongside pre-approved financing from leading Indian banks (HDFC, ICICI, SBI, Axis), with transparent stamp duty, registration, and GST breakups shared on request through the official sales desk.'
+        ]
+      },
+      {
+        heading: '3. Connectivity & Lifestyle Advantage at Baner Annexe',
+        paragraphs: [
+          'Positioned right between Baner–Balewadi High Street and Hinjewadi Phase 1 IT Park, residents cut daily commutes to 5–12 minutes while staying close to the Mumbai–Pune Expressway, Pune Metro Line 3 corridor, and top international schools.',
+          'Twin 28,000+ sq.ft. clubhouses feature a temperature-controlled infinity pool, co-working lounges, fitness studio, indoor badminton/squash courts, pet park, and 5-tier access control.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'insights/mahalunge-hi-tech-city-town-planning-scheme-impact',
+    routeSlug: 'mahalunge-hi-tech-city-town-planning-scheme-impact',
+    title: 'Mahalunge–Maan Hi-Tech City TPS: 2026–2030 Growth Report',
+    excerpt: 'How PMRDA’s 250-hectare Mahalunge Town Planning Scheme, Metro Line 3, and the Pune Ring Road reshape West Pune property values.',
+    category: 'Infrastructure',
+    readTime: '8 min',
+    badge: '🚀 Infrastructure',
+    publishedDate: '2026-12-25T10:30:00+05:30',
+    keyMetrics: [
+      { label: 'TPS Masterplan Area', value: '250+ Hectares (PMRDA)' },
+      { label: 'Metro Corridor', value: 'Pune Metro Line 3 (23 km)' },
+      { label: 'Regional Access', value: 'Pune Ring Road West' },
+      { label: 'IT Job Hub Proximity', value: 'Hinjewadi Phases 1–3' },
+    ],
+    sections: [
+      {
+        heading: '1. Planned Roads, Riverfront & Civic Infrastructure',
+        paragraphs: [
+          'Unlike organic suburban sprawl, the PMRDA Mahalunge–Maan Hi-Tech City Town Planning Scheme (TPS) pre-allocates wide 24m–36m arterial roads, underground utilities, storm-water drainage, landscaped public gardens, and Mula-Mutha riverfront promenade zones.',
+          'Early-mover Grade-A communities such as K Raheja Corp Vistas Mahalunge capture immediate livability benefits as civic infrastructure phases come online ahead of 2030.'
+        ]
+      },
+      {
+        heading: '2. Pune Metro Line 3 & Expressway Multiplier',
+        paragraphs: [
+          'The 23.3 km elevated Pune Metro Line 3 connecting Hinjewadi Phase 3 to Shivajinagar via Balewadi and Baner removes peak-hour bottleneck risk for IT professionals and increases rental appeal among relocating corporate households.',
+          'Direct links to the Mumbai–Pune Expressway and the proposed Pune Ring Road further position Mahalunge–Baner Annexe as West Pune’s primary transit-oriented luxury corridor.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'insights/k-raheja-vistas-mahalunge-vs-baner-balewadi-hinjewadi',
+    routeSlug: 'k-raheja-vistas-mahalunge-vs-baner-balewadi-hinjewadi',
+    title: 'Mahalunge vs Baner vs Balewadi vs Hinjewadi: 2026 Guide',
+    excerpt: 'Side-by-side comparison of price per sq.ft., commute times, open space density, schools, and 5-year appreciation across West Pune.',
+    category: 'Market Analysis',
+    readTime: '9 min',
+    badge: '📊 Comparison',
+    publishedDate: '2026-12-25T11:00:00+05:30',
+    keyMetrics: [
+      { label: 'Baner Entry Ticket', value: '15–25% Higher / sq.ft.' },
+      { label: 'Mahalunge Open Green', value: 'Up to 75% Open Space' },
+      { label: 'Hinjewadi Phase 1 Drive', value: '5–10 Mins (Off-Peak)' },
+      { label: 'Rental Demand Driver', value: 'IT + Expats + Families' },
+    ],
+    sections: [
+      {
+        heading: '1. Price-to-Space Efficiency vs Core Baner & Balewadi',
+        paragraphs: [
+          'Core Baner and Balewadi have largely saturated land banks, pushing ticket sizes significantly higher for smaller carpet areas and tighter setbacks. Mahalunge (Baner Annexe) delivers a 15–25% entry advantage per square foot while staying only minutes from Balewadi High Street dining, retail, and schools.',
+          'At K Raheja Corp Vistas Mahalunge, that land efficiency translates directly into larger cantilevered decks, dual clubhouses, and 75% landscaped podiums rarely achievable on single-acre infill plots in Baner.'
+        ]
+      },
+      {
+        heading: '2. End-User Livability vs Pure IT Dormitory Zones',
+        paragraphs: [
+          'While Hinjewadi excels for walk-to-work proximity, families frequently prefer Baner Annexe–Mahalunge for its quieter Baner Hill micro-climate, established social ecosystem, and dual connectivity toward both Hinjewadi and central Pune (Aundh, Shivajinagar, Koregaon Park).',
+          'For investors, this dual tenant pool—senior IT executives and upgrading Baner families—reduces vacancy risk and supports resilient rental yields through market cycles.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'insights/mahalunge-social-infrastructure-schools-hospitals-it-parks',
+    routeSlug: 'mahalunge-social-infrastructure-schools-hospitals-it-parks',
+    title: 'Mahalunge Ecosystem: Schools, Hospitals, Malls & IT Parks',
+    excerpt: 'Every essential landmark within 5–20 minutes of K Raheja Vistas Mahalunge — from international schools and hospitals to IT campuses.',
+    category: 'Neighborhood Guide',
+    readTime: '6 min',
+    badge: '🌿 Ecosystem',
+    publishedDate: '2026-12-25T11:30:00+05:30',
+    keyMetrics: [
+      { label: 'Top Schools', value: 'VIBGYOR, Orchid, Global Indian' },
+      { label: 'Healthcare', value: 'Jupiter, Manipal, Lifepoint' },
+      { label: 'Retail & Dining', value: 'Balewadi High St, Westend' },
+      { label: 'Employment Hubs', value: 'Hinjewadi, Baner Tech Parks' },
+    ],
+    sections: [
+      {
+        heading: '1. Education & Healthcare Within 15 Minutes',
+        paragraphs: [
+          'Families relocating to Mahalunge–Baner Annexe benefit from immediate proximity to leading ICSE, CBSE, and IB institutions including VIBGYOR High, The Orchid School, Global Indian International School (GIIS), and Ryan International, alongside quick access to Balewadi Sports Complex.',
+          'Multi-specialty healthcare infrastructure is equally strong, with Jupiter Hospital (Baner), Manipal Hospital (Baner), and Lifepoint Multispecialty Hospital providing 24/7 emergency and tertiary care.'
+        ]
+      },
+      {
+        heading: '2. Retail, Workspaces & Nature Trails',
+        paragraphs: [
+          'Weekend leisure centers around Balewadi High Street’s curated dining district, Westend Mall (Aundh), Phoenix Mall of the Millennium (Wakad), and nature trails along the Baner–Pashan Biodiversity Park and Mula-Mutha river corridor.',
+          'With major IT employers across Rajiv Gandhi Infotech Park (Hinjewadi Phases 1–3), Panchshil Business Park, and Smartworks Balewadi within a 5–15 minute radius, K Raheja Corp Vistas Mahalunge anchors a complete 15-minute urban ecosystem.'
+        ]
+      }
+    ]
   }
 ];

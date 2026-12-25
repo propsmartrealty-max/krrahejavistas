@@ -435,6 +435,38 @@ const floorPlanSchemas = [
       <script type="application/ld+json" set:html={JSON.stringify(schema)} />
     ))}
 
+    <!-- Native HTML5 Cross-Document View Transitions & Instant MPA Navigation -->
+    <meta name="view-transition" content="same-origin" />
+    <script type="speculationrules" is:inline>
+      {
+        "prerender": [
+          {
+            "where": {
+              "and": [
+                { "href_matches": "/*" },
+                { "not": { "href_matches": "/api/*" } },
+                { "not": { "href_matches": "/admin/*" } },
+                { "not": { "href_matches": "/portal/*" } },
+                { "not": { "href_matches": "/*\\?*" } }
+              ]
+            },
+            "eagerness": "moderate"
+          }
+        ],
+        "prefetch": [
+          {
+            "where": {
+              "and": [
+                { "href_matches": "/*" },
+                { "not": { "href_matches": "/api/*" } }
+              ]
+            },
+            "eagerness": "conservative"
+          }
+        ]
+      }
+    </script>
+
     <!-- Cloudflare Real User Monitoring (RUM) Core Web Vitals Beacon -->
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "37ef9aec44cf4043bb3e5cd4249ad141"}'></script>
   </head>
