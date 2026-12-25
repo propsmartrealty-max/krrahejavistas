@@ -1,12 +1,44 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import LocationPage from '@/app/project/location/page';
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.krahejacorpvistas.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Location & Connectivity", "item": "https://www.krahejacorpvistas.com/project/location" }
+  ]
+};
+
+const placeSchema = {
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "name": "K Raheja Corp Vistas Mahalunge",
+  "description": "Ultra-luxury residential address at Baner Annexe, Mahalunge, Pune — 4.5 km to Hinjewadi Phase 1 IT Park and 2 km to Balewadi High Street.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Baner Annexe, Mahalunge",
+    "addressLocality": "Pune",
+    "addressRegion": "Maharashtra",
+    "postalCode": "411045",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 18.563551,
+    "longitude": 73.7339978
+  },
+  "hasMap": "https://maps.app.goo.gl/Ej3VN8k7QdF2vRzw5"
+};
 ---
 
 <BaseLayout
   title="Location & Connectivity | K Raheja Corp Vistas Mahalunge"
-  description="Strategic location advantage at Baner Annexe, Mahalunge. 5 minutes to Hinjewadi IT Park and Balewadi High Street with seamless access to Mumbai-Pune Expressway."
+  description="K Raheja Vistas Mahalunge location at Baner Annexe, Pune: 5 mins to Hinjewadi Phase 1 IT Park, 4 mins to Balewadi High Street & Pune Metro Line 3."
+  keywords="K Raheja Vistas Mahalunge address, Raheja Vistas Baner Annexe location map, flats near Hinjewadi Phase 1, Balewadi High Street luxury homes"
   canonical="https://www.krahejacorpvistas.com/project/location"
+  schemas={[breadcrumbSchema, placeSchema]}
 >
   <LocationPage client:load />
 </BaseLayout>

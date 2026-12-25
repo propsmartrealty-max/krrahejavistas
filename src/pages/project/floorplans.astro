@@ -1,12 +1,23 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import FloorPlansPage from '@/app/project/floorplans/page';
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.krahejacorpvistas.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Floor Plans & Prices", "item": "https://www.krahejacorpvistas.com/project/floorplans" }
+  ]
+};
 ---
 
 <BaseLayout
   title="Floor Plans & Prices | K Raheja Corp Vistas Mahalunge"
-  description="Explore official 2 BHK, 3 BHK and 4 BHK duplex floor plans and carpet area layouts at K Raheja Vistas Mahalunge, Baner Annexe, Pune. Download brochure & EMI calculation."
+  description="Official 2, 3 & 4 BHK duplex floor plans, carpet areas, and 2026 prices at K Raheja Vistas Mahalunge, Baner Annexe, Pune. MahaRERA PR1260002501530."
+  keywords="K Raheja Vistas Mahalunge floor plan, 2 BHK Mahalunge price, 3 BHK Mahalunge floor plan, 4 BHK duplex Mahalunge, Jodi flats Baner Annexe, PR1260002501530"
   canonical="https://www.krahejacorpvistas.com/project/floorplans"
+  schemas={[breadcrumbSchema]}
 >
   <FloorPlansPage client:load />
 </BaseLayout>

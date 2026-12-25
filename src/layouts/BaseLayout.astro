@@ -18,7 +18,7 @@ interface Props {
 
 const {
   title = "K Raheja Corp Vistas Mahalunge | 2, 3 & 4 BHK Baner Annexe",
-  description = "Official Site: K Raheja Corp Vistas Mahalunge — 7.5-acre ultra-luxury deck residences at Baner Annexe, Pune by K Raheja Corp Homes. 2, 3 & 4 BHK starting ₹93 Lakhs*. 5 mins to Hinjewadi IT Park. MahaRERA: PR1260002501530. Floor plans & brochure.",
+  description = "K Raheja Corp Vistas Mahalunge: 7.5-acre luxury 2, 3 & 4 BHK deck homes at Baner Annexe, Pune from ₹93L*. MahaRERA PR1260002501530. Prices & brochure.",
   keywords = "K Raheja Corp, K Raheja Vistas, K Raheja Vistas Mahalunge, K Raheja Corp Vistas Mahalunge, Raheja Vistas Baner Annex, Raheja Vistas Baner Annexe Pune, K Raheja Mahalunge, K Raheja Corp Homes, Flats in Mahalunge, 2 BHK in Mahalunge, 3 BHK in Mahalunge, 4 BHK in Mahalunge, Luxury Apartments Baner Annexe, PR1260002501530",
   canonical = Astro.url.href,
   ogImage = "https://www.krahejacorpvistas.com/assets/og-image.jpg",
@@ -394,6 +394,7 @@ const floorPlanSchemas = [
     <meta property="og:description" content={description} />
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={`${SITE_NAME} — 2, 3 & 4 BHK Luxury Deck Residences in Baner Annexe, Pune`} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="en_IN" />
@@ -403,14 +404,19 @@ const floorPlanSchemas = [
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={`${SITE_NAME} — Luxury Deck Homes at Baner Annexe, Pune`} />
 
-    <!-- Preconnect Fonts -->
+    <!-- Preconnect & Non-Blocking Google Fonts (CWV FCP/LCP optimization) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    </noscript>
 
-    <!-- LCP Preload: Banner Image -->
-    <link rel="preload" as="image" href="/assets/hero-masterpiece.jpg" fetchpriority="high" />
+    <!-- LCP Preload: Banner Image (scoped to homepage only to save bandwidth on subpages) -->
+    {isHomePage && <link rel="preload" as="image" href="/assets/hero-masterpiece.jpg" fetchpriority="high" />}
 
     <!-- Google Shopping / Merchant Feed & Cross-AI Agent Discovery -->
     <link rel="alternate" type="application/rss+xml" title="K Raheja Vistas - Google Shopping & Merchant Feed" href="https://www.krahejacorpvistas.com/api/google-merchant-feed" />

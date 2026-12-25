@@ -1,12 +1,32 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import MasterPlanPage from '@/app/project/masterplan/page';
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.krahejacorpvistas.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Master Plan & Towers", "item": "https://www.krahejacorpvistas.com/project/masterplan" }
+  ]
+};
+
+const listingSchema = {
+  "@context": "https://schema.org",
+  "@type": "RealEstateListing",
+  "name": "K Raheja Corp Vistas Mahalunge — 7.5-Acre Master Plan",
+  "description": "7 high-rise residential towers (G+2P+25) with 650 deck residences, 75% open landscaped spaces, and twin clubhouses at Baner Annexe, Mahalunge, Pune.",
+  "url": "https://www.krahejacorpvistas.com/project/masterplan",
+  "image": "https://www.krahejacorpvistas.com/assets/masterplan-layout.webp"
+};
 ---
 
 <BaseLayout
   title="Master Plan & Towers | K Raheja Corp Vistas Mahalunge"
-  description="Explore the 7.5-acre master plan layout of K Raheja Vistas Mahalunge featuring 7 residential towers, 75% landscaped open spaces and twin clubhouses."
+  description="Explore the 7.5-acre master plan of K Raheja Vistas Mahalunge: 7 towers, 650 deck homes, 75% open space & twin clubhouses. MahaRERA PR1260002501530."
+  keywords="K Raheja Vistas master plan, K Raheja Mahalunge towers, 7.5 acre layout Baner Annexe, twin clubhouses Mahalunge, PR1260002501530"
   canonical="https://www.krahejacorpvistas.com/project/masterplan"
+  schemas={[breadcrumbSchema, listingSchema]}
 >
   <MasterPlanPage client:load />
 </BaseLayout>

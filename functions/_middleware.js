@@ -316,9 +316,8 @@ export async function onRequest(context) {
             el.append(`    <meta name="cf-crawler-detected" content="${isSearchEngine || isAiSearchEngine ? "true" : "false"}" />\n`, { html: true });
             el.append(`    <meta name="maharera-registration" content="${MAHARERA_NUMBER}" />\n`, { html: true });
 
-            // Search Bot Directives
+            // Search Bot Directives (avoid duplicating googlebot already in BaseLayout)
             if (isSearchEngine || isAiSearchEngine) {
-              el.append(`    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />\n`, { html: true });
               el.append(`    <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />\n`, { html: true });
               el.append(`    <meta name="ai-search-indexable" content="true" />\n`, { html: true });
             }

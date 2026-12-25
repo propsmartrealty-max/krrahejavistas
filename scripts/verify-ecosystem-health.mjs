@@ -98,6 +98,18 @@ check(!leaked, 'No hardcoded Google/Gemini API keys in source or public files');
 const idxScript = fs.readFileSync(path.join(rootDir, 'scripts/submit-to-google-indexing.js'), 'utf8');
 check(idxScript.includes("import fs from 'node:fs'") && !idxScript.includes('require('), 'Google Indexing API script uses valid ESM imports');
 
+// 9. Verify 360° SEO & Core Web Vitals Hardening
+check(layout.includes('media="print" onload="this.media=\'all\'"'), 'BaseLayout loads Google Fonts non-blocking for CWV');
+check(layout.includes('{isHomePage && <link rel="preload" as="image" href="/assets/hero-masterpiece.jpg"'), 'BaseLayout scopes LCP hero preload to homepage only');
+check(!mw.includes('<meta name="googlebot"'), 'Middleware avoids duplicate googlebot meta tag');
+for (const p of ['floorplans.astro', 'masterplan.astro', 'amenities.astro', 'location.astro', 'gallery.astro']) {
+  const txt = fs.readFileSync(path.join(rootDir, 'src/pages/project', p), 'utf8');
+  check(txt.includes('BreadcrumbList'), `Project page has BreadcrumbList schema: ${p}`);
+}
+const indexTxt = fs.readFileSync(path.join(rootDir, 'src/pages/index.astro'), 'utf8');
+const descMatch = indexTxt.match(/description="([^"]+)"/);
+check(Boolean(descMatch && descMatch[1].length <= 160), `Homepage meta description is non-truncated (${descMatch ? descMatch[1].length : 0} chars <= 160)`);
+
 console.log('\n------------------------------------------------------');
 console.log(`Summary: ${passed} PASSED | ${failed} FAILED`);
 console.log('------------------------------------------------------\n');

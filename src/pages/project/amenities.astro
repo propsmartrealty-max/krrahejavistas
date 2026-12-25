@@ -1,12 +1,39 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import AmenitiesPage from '@/app/project/amenities/page';
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.krahejacorpvistas.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Luxury Amenities", "item": "https://www.krahejacorpvistas.com/project/amenities" }
+  ]
+};
+
+const amenitiesSchema = {
+  "@context": "https://schema.org",
+  "@type": "ApartmentComplex",
+  "name": "K Raheja Corp Vistas Mahalunge",
+  "url": "https://www.krahejacorpvistas.com/project/amenities",
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Twin Grand Clubhouses (30,000+ sq.ft.)", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Temperature-Controlled Infinity Pool", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Technogym Fitness Center & Wellness Spa", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Tennis, Squash & Badminton Courts", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "75% Landscaped Open Spaces & 2.65-Acre Courtyard", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Co-Working Lounge & Sky Observatory Deck", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "EV Charging & 24/7 RFID Biometric Security", "value": true }
+  ]
+};
 ---
 
 <BaseLayout
   title="Luxury Amenities | K Raheja Corp Vistas Mahalunge"
-  description="Discover 40+ world-class lifestyle amenities including twin clubhouses, infinity edge pool, sports courts, and wellness pavilions at K Raheja Vistas Mahalunge."
+  description="40+ luxury amenities at K Raheja Vistas Mahalunge: twin clubhouses, infinity pool, sports courts, wellness spa & 75% open green space in Baner Annexe."
+  keywords="K Raheja Vistas Mahalunge amenities, clubhouse Mahalunge, infinity pool apartments Baner Annexe, luxury flats amenities Pune"
   canonical="https://www.krahejacorpvistas.com/project/amenities"
+  schemas={[breadcrumbSchema, amenitiesSchema]}
 >
   <AmenitiesPage client:load />
 </BaseLayout>

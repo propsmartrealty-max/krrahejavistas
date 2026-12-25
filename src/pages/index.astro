@@ -9,13 +9,28 @@ import LocationRadar from '@/components/home/LocationRadar';
 import AeoFaqBlock from '@/components/seo/AeoFaqBlock';
 import ContactFormInline from '@/components/ui/ContactFormInline';
 import { CalendarCheck, ShieldCheck } from 'lucide-react';
+const homeItemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "K Raheja Corp Vistas Mahalunge — Residence Configurations",
+  "itemListOrder": "https://schema.org/ItemListOrderAscending",
+  "numberOfItems": 5,
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "2 BHK Elite Deck Residence (678.99 sq.ft.)", "url": "https://www.krahejacorpvistas.com/project/floorplans?type=2bhk" },
+    { "@type": "ListItem", "position": 2, "name": "2 BHK Regalia Grand Deck (765 sq.ft.)", "url": "https://www.krahejacorpvistas.com/project/floorplans?type=2bhk" },
+    { "@type": "ListItem", "position": 3, "name": "3 BHK Signature Deck Residence (1,110.84 sq.ft.)", "url": "https://www.krahejacorpvistas.com/project/floorplans?type=3bhk" },
+    { "@type": "ListItem", "position": 4, "name": "4 BHK Duplex Sky Villa (1,358 sq.ft.)", "url": "https://www.krahejacorpvistas.com/project/floorplans?type=4bhk" },
+    { "@type": "ListItem", "position": 5, "name": "4 BHK Royal Deck Penthouse (1,824 sq.ft.)", "url": "https://www.krahejacorpvistas.com/project/floorplans" }
+  ]
+};
 ---
 
 <BaseLayout
   title="K Raheja Corp Vistas Mahalunge | 2, 3 & 4 BHK Baner Annexe"
-  description="Official Site: K Raheja Corp Vistas Mahalunge — 7.5-acre ultra-luxury deck residences at Baner Annexe, Pune by K Raheja Corp Homes. 2, 3 & 4 BHK starting ₹93 Lakhs*. 5 mins to Hinjewadi IT Park. MahaRERA: PR1260002501530. Floor plans & brochure."
+  description="K Raheja Corp Vistas Mahalunge: 7.5-acre luxury 2, 3 & 4 BHK deck homes at Baner Annexe, Pune from ₹93L*. MahaRERA PR1260002501530. Prices & brochure."
   keywords="K Raheja Corp, K Raheja Vistas, K Raheja Vistas Mahalunge, K Raheja Corp Vistas Mahalunge, Raheja Vistas Baner Annex, Raheja Vistas Baner Annexe Pune, K Raheja Mahalunge, K Raheja Corp Homes, Flats in Mahalunge, 2 BHK in Mahalunge, 3 BHK in Mahalunge, 4 BHK in Mahalunge, Luxury Apartments Baner Annexe, PR1260002501530"
   canonical="https://www.krahejacorpvistas.com/"
+  schemas={[homeItemListSchema]}
 >
   <Hero client:load />
   <ProjectHighlights client:visible />

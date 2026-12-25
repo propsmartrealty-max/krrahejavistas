@@ -1,12 +1,39 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import GalleryPage from '@/app/project/gallery/page';
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.krahejacorpvistas.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Project Gallery", "item": "https://www.krahejacorpvistas.com/project/gallery" }
+  ]
+};
+
+const gallerySchema = {
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "name": "K Raheja Corp Vistas Mahalunge — Official Photo & Render Gallery",
+  "description": "High-resolution elevation, clubhouse, living room, private deck, swimming pool, and landscaped garden images of K Raheja Vistas Mahalunge, Pune.",
+  "url": "https://www.krahejacorpvistas.com/project/gallery",
+  "image": [
+    "https://www.krahejacorpvistas.com/assets/gallery-elevation.webp",
+    "https://www.krahejacorpvistas.com/assets/gallery-living-room.webp",
+    "https://www.krahejacorpvistas.com/assets/gallery-deck-balcony.webp",
+    "https://www.krahejacorpvistas.com/assets/gallery-clubhouse.webp",
+    "https://www.krahejacorpvistas.com/assets/gallery-swimming-pool.webp",
+    "https://www.krahejacorpvistas.com/assets/gallery-gardens.webp"
+  ]
+};
 ---
 
 <BaseLayout
   title="Project Gallery | K Raheja Corp Vistas Mahalunge"
-  description="Explore high-resolution interior, exterior and landscape renders of K Raheja Vistas Mahalunge, Pune. Ultra-luxury 2, 3 & 4 BHK deck residences."
+  description="View official interior, private deck, clubhouse, elevation & landscape photos of K Raheja Vistas Mahalunge, Baner Annexe, Pune. 2, 3 & 4 BHK homes."
+  keywords="K Raheja Vistas Mahalunge photos, Raheja Vistas Baner Annexe gallery, luxury interiors Mahalunge, sample flat images Pune"
   canonical="https://www.krahejacorpvistas.com/project/gallery"
+  schemas={[breadcrumbSchema, gallerySchema]}
 >
   <GalleryPage client:load />
 </BaseLayout>
