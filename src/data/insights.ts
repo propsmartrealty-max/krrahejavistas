@@ -304,5 +304,133 @@ export const FEATURED_ARTICLES: InsightArticle[] = [
         ]
       }
     ]
+  },
+  {
+    slug: 'insights/k-raheja-vistas-mahalunge-cost-sheet-payment-plan-2026',
+    routeSlug: 'k-raheja-vistas-mahalunge-cost-sheet-payment-plan-2026',
+    title: 'K Raheja Vistas Mahalunge Cost Sheet & Payment Plan 2026',
+    excerpt: 'Complete all-inclusive cost breakdown for 2, 3 & 4 BHK deck homes: agreement value, stamp duty, GST, registration, floor rise & CLP milestones.',
+    category: 'Pricing Guide',
+    readTime: '8 min',
+    badge: '💰 Cost Sheet',
+    publishedDate: '2026-12-25T12:00:00+05:30',
+    keyMetrics: [
+      { label: '2 BHK Elite Starting', value: '₹93L* Onwards' },
+      { label: '3 BHK Signature Starting', value: '₹1.62 Cr* Onwards' },
+      { label: 'Maharashtra Stamp Duty', value: '7% (6% Women Buyers)' },
+      { label: 'Payment Structure', value: 'Construction-Linked (CLP)' },
+    ],
+    sections: [
+      {
+        heading: '1. Understanding All-Inclusive Pricing Components',
+        paragraphs: [
+          'When evaluating apartments at K Raheja Corp Vistas Mahalunge (MahaRERA: PR1260002501530), buyers should review the complete cost sheet rather than just the base agreement value. Key line items include base rate per sq.ft., floor rise charges, preferred location charges (PLC) for hill-facing or corner decks, covered EV-ready parking, clubhouse and infrastructure development charges, 5% GST on under-construction residences, 7% stamp duty (6% for eligible female buyers in Pune), and registration fees.',
+          'Comparing RERA carpet area against total all-inclusive outflow across competing projects in Baner Annexe ensures an apples-to-apples value assessment before locking in a unit.'
+        ]
+      },
+      {
+        heading: '2. Construction-Linked Payment Plans & Bank Financing',
+        paragraphs: [
+          'Under MahaRERA norms, developer payment schedules follow verifiable construction milestones—from plinth and slab completion through finishing and occupancy certificate—protecting buyer cash flow while minimizing pre-EMI burden.',
+          'Pre-approved home loan desks from HDFC, ICICI, SBI, and Axis Bank allow salaried IT professionals and NRIs to lock competitive floating interest rates with minimal turnaround time.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'insights/k-raheja-vistas-mahalunge-maharera-verification-guide',
+    routeSlug: 'k-raheja-vistas-mahalunge-maharera-verification-guide',
+    title: 'MahaRERA PR1260002501530: Verification Checklist 2026',
+    excerpt: 'How to verify K Raheja Corp Vistas Mahalunge approvals, carpet areas, escrow compliance & possession timeline directly on MahaRERA.',
+    category: 'Legal & Compliance',
+    readTime: '6 min',
+    badge: '✅ Verified Guide',
+    publishedDate: '2026-12-25T12:15:00+05:30',
+    keyMetrics: [
+      { label: 'Official MahaRERA ID', value: 'PR1260002501530' },
+      { label: 'Developer Entity', value: 'K Raheja Corp Homes' },
+      { label: 'Escrow Protection', value: '70% Dedicated Account' },
+      { label: 'Portal Access', value: 'maharera.mahaonline.gov.in' },
+    ],
+    sections: [
+      {
+        heading: '1. Five Things to Check on the MahaRERA Portal',
+        paragraphs: [
+          'Before finalizing any booking at K Raheja Vistas Mahalunge, visit maharera.mahaonline.gov.in and search registration number PR1260002501530. Confirm the registered land parcel details, sanctioned building plans and tower floors, exact RERA carpet area of your chosen unit typology, declared possession date, and quarterly construction progress filings.',
+          'MahaRERA mandates that 70% of customer collections remain inside a dedicated project escrow account strictly for land and construction expenses—offering institutional-grade buyer protection.'
+        ]
+      },
+      {
+        heading: '2. Document Checklist Before Agreement for Sale',
+        paragraphs: [
+          'Ensure you receive the official Allotment Letter detailing unit number, carpet area, deck area, covered parking slot, and payment schedule prior to executing the registered Agreement for Sale.',
+          'NRI buyers executing via Power of Attorney (POA) can complete adjudication and biometric registration remotely with guidance from the authorized sales legal desk.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'insights/pune-metro-line-3-stations-near-mahalunge',
+    routeSlug: 'pune-metro-line-3-stations-near-mahalunge',
+    title: 'Pune Metro Line 3 Stations Near Mahalunge: Commute Guide',
+    excerpt: 'Exact Pune Metro Line 3 route map from Hinjewadi Phase 3 to Shivajinagar via Balewadi & Baner — travel times & property impact.',
+    category: 'Infrastructure',
+    readTime: '7 min',
+    badge: '🚇 Metro Impact',
+    publishedDate: '2026-12-25T12:30:00+05:30',
+    keyMetrics: [
+      { label: 'Corridor Length', value: '23.3 km Elevated' },
+      { label: 'Total Stations', value: '23 Stations (PPP)' },
+      { label: 'Key Nearby Stops', value: 'Balewadi, Baner, Wakad' },
+      { label: 'Terminal Link', value: 'Hinjewadi Ph 3 ↔ Civil Court' },
+    ],
+    sections: [
+      {
+        heading: '1. Station Access & Peak-Hour Time Savings',
+        paragraphs: [
+          'Pune Metro Line 3 (the Hinjewadi–Shivajinagar IT corridor) runs directly along the Balewadi–Baner spine adjacent to Mahalunge–Baner Annexe. Residents of K Raheja Corp Vistas Mahalunge gain rapid feeder connectivity to Balewadi, Baner, and Wakad Chowk stations.',
+          'Once fully operational, daily commutes to Hinjewadi IT Park Phases 1–3, Pune University Circle, and Shivajinagar drop dramatically compared to peak-hour highway traffic.'
+        ]
+      },
+      {
+        heading: '2. Historical Transit-Oriented Appreciation Effect',
+        paragraphs: [
+          'Across major Indian metros including Mumbai, Bengaluru, and Hyderabad, Grade-A gated communities located within 1–3 km of operational metro stations historically outperform broader suburban averages on both capital appreciation and corporate tenant retention.',
+          'For end-users and long-term investors alike, combining Metro Line 3 access with the upcoming West Pune Ring Road establishes Mahalunge as a durable high-liquidity address.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'insights/mahalunge-rental-yield-2026-it-corridor-report',
+    routeSlug: 'mahalunge-rental-yield-2026-it-corridor-report',
+    title: 'Mahalunge Rental Yield 2026: 2, 3 & 4 BHK Investor Report',
+    excerpt: 'Expected monthly rents, tenant demand from Hinjewadi & Baner IT parks, and gross vs net ROI outlook for K Raheja Vistas Mahalunge.',
+    category: 'Investment Guide',
+    readTime: '7 min',
+    badge: '📈 Yield Report',
+    publishedDate: '2026-12-25T12:45:00+05:30',
+    keyMetrics: [
+      { label: 'Target Gross Yield', value: '3.8% – 4.6% p.a.' },
+      { label: 'Core Tenant Pool', value: 'Hinjewadi & Baner IT Leads' },
+      { label: 'Vacancy Outlook', value: 'Low (< 4–6 Weeks)' },
+      { label: 'Brand Premium', value: 'Grade-A K Raheja Corp' },
+    ],
+    sections: [
+      {
+        heading: '1. Why Branded Deck Residences Command Rent Premiums',
+        paragraphs: [
+          'Corporate relocating families and senior technology executives working across Hinjewadi, Baner, and Balewadi strongly prioritize branded gated communities with 24/7 security, power backup, EV charging, co-working lounges, and reliable facility management.',
+          'K Raheja Corp Vistas Mahalunge pairs those fundamentals with rare large-deck layouts and twin clubhouses—enabling landlords to command stronger rent premiums and longer multi-year leases compared to standalone mid-tier towers.'
+        ]
+      },
+      {
+        heading: '2. Furnished vs Semi-Furnished Strategy for NRIs',
+        paragraphs: [
+          'Semi-furnished 2 BHK and 3 BHK deck homes with modular kitchens, wardrobes, and split AC units typically attract stable corporate families on 22–36 month lock-in agreements with minimal maintenance overhead.',
+          'Combined with steady capital appreciation from PMRDA Hi-Tech City TPS infrastructure rollouts and Metro Line 3 milestones, total return combines predictable rental cash flow with long-term equity growth.'
+        ]
+      }
+    ]
   }
 ];

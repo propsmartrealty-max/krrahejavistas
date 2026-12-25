@@ -57,6 +57,24 @@ export async function onRequest(context) {
     <link>https://${CANONICAL_HOST}</link>
     <description>Ultra-premium residences at K Raheja Vistas, Baner Annexe, Mahalunge, West Pune by K Raheja Corp. MahaRERA: ${MAHARERA_NUMBER}</description>
     <item>
+      <g:id>krv-2bhk-elite-001</g:id>
+      <g:title><![CDATA[K Raheja Vistas - 2 BHK Elite Deck Residence, Mahalunge Pune]]></g:title>
+      <g:description><![CDATA[Signature 2 BHK Elite deck residence at K Raheja Corp Vistas Mahalunge, Baner Annexe, West Pune starting at ₹93L*. 75% open spaces, twin clubhouses. MahaRERA: PR1260002501530.]]></g:description>
+      <g:link>https://${CANONICAL_HOST}/project/floorplans?type=2bhk</g:link>
+      <g:image_link>https://${CANONICAL_HOST}/assets/living_room.jpg</g:image_link>
+      <g:price>9300000.00 INR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand><![CDATA[K Raheja Corp]]></g:brand>
+      <g:google_product_category>Real Estate</g:google_product_category>
+      <g:custom_label_0>2 BHK Elite</g:custom_label_0>
+      <g:custom_label_1>Mahalunge</g:custom_label_1>
+      <g:custom_label_2>West Pune</g:custom_label_2>
+      <g:custom_label_3>Deck Residence</g:custom_label_3>
+      <g:custom_label_4>Luxury</g:custom_label_4>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>krv-2bhk-deck-001</g:id>
       <g:title><![CDATA[K Raheja Vistas - Luxury 2 BHK Deck Residence, Mahalunge Pune]]></g:title>
       <g:description><![CDATA[Ultra-premium 2 BHK deck residence at K Raheja Vistas, Baner Annexe, Mahalunge, West Pune. 75% open spaces, twin clubhouses, 5 mins from Hinjewadi IT Park. MahaRERA: PR1260002501530.]]></g:description>
@@ -396,6 +414,42 @@ export async function onRequest(context) {
               el.setAttribute("data-seo-section", id);
               if (id === "overview") el.setAttribute("itemprop", "description");
               if (id === "amenities") el.setAttribute("itemprop", "amenityFeature");
+            }
+          }
+        })
+
+        // F. HTML5 ARTICLE / BLOG ENRICHMENT & SEMANTIC MICRODATA
+        .on("article", {
+          element(el) {
+            if (!el.hasAttribute("itemscope")) el.setAttribute("itemscope", "");
+            if (!el.hasAttribute("itemtype")) el.setAttribute("itemtype", "https://schema.org/NewsArticle");
+            el.setAttribute("data-content-cluster", "k-raheja-vistas-mahalunge");
+            el.setAttribute("data-cf-htmlrewriter", "active");
+          }
+        })
+        .on("article header h1", {
+          element(el) {
+            el.setAttribute("itemprop", "headline");
+          }
+        })
+
+        // G. EXTERNAL LINK HARDENING & ACCESSIBILITY
+        .on("a[href^='http']", {
+          element(el) {
+            const href = el.getAttribute("href") || "";
+            if (href && !href.includes(CANONICAL_HOST) && !href.includes(APEX_HOST)) {
+              const existingRel = el.getAttribute("rel") || "";
+              const tokens = new Set(existingRel.split(/\s+/).filter(Boolean));
+              tokens.add("noopener");
+              tokens.add("noreferrer");
+              el.setAttribute("rel", [...tokens].join(" "));
+            }
+          }
+        })
+        .on("nav", {
+          element(el) {
+            if (!el.hasAttribute("aria-label")) {
+              el.setAttribute("aria-label", "Primary Navigation");
             }
           }
         });
