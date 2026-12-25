@@ -1,7 +1,5 @@
 'use client';
 
-import Script from 'next/script';
-
 // High-converting voice-search optimized FAQ dataset for Google SGE & Assistant
 const VOICE_FAQS = [
   {
@@ -101,8 +99,8 @@ export default function AeoFaqBlock({ keyword }: { keyword: string }) {
 
   return (
     <section className="w-full bg-[#0a0e17] py-20 px-4 md:px-6 border-t border-white/10 text-white relative">
-      <Script id="speakable-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema) }} />
-      <Script id="faq-page-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageSchema) }} />
+      <script id="speakable-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema) }} />
+      <script id="faq-page-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageSchema) }} />
 
       <div className="max-w-4xl mx-auto">
         <div className="text-center md:text-left mb-12">

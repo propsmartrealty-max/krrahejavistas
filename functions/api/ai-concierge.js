@@ -27,9 +27,16 @@ VERIFIED FACTS:
   * Bespoke Combined Jodi Flats: 1,370.04 sq.ft. carpet | Starting ₹1.80 Cr*
   * 4 BHK Duplex Sky Villa: 1,358.00 sq.ft. carpet | Starting ₹1.88 Cr*
   * 4 BHK Royal Deck Penthouse: 1,824.00 sq.ft. carpet | Starting ₹2.74 Cr*
-- Amenities: Twin Grand Clubhouses (30,000+ sq.ft.), temperature-controlled infinity pool, squash/tennis/badminton courts, Technogym fitness center, sky lounges, co-working lounge, EV charging, 24/7 RFID & biometric security.
+- Amenities: 40+ lifestyle & wellness amenities, Twin Grand Clubhouses (30,000+ sq.ft.), half-Olympic / temperature-controlled infinity swimming pool, pickleball, padel, tennis/squash/badminton courts, laser sports, yoga deck, stargazing deck, sky screen arena, jacuzzi, pet park, resident guest rooms, co-working lounge, EV charging, 24/7 RFID & biometric security.
+- Pune 2026 Statutory Costs: Stamp duty typically 7% (6% for eligible female buyers), GST generally 5% on eligible under-construction homes, plus registration fees (confirm exact unit cost sheet with sales desk).
+- K Raheja Corp Pune Portfolio (strictly distinguish current vs legacy/resale):
+  * West Pune Flagship: Raheja Vistas (Baner Annexe / Mahalunge — 2, 3 & 4 BHK, MahaRERA PR1260002501530)
+  * West Pune Villas & Country Homes: Raheja Viva (Paud Road / Pirangut — plots, townhouses, independent & twin villas), Raheja Estrella (Paud Road — 2 & 3 BHK country homes / townhouses)
+  * South Pune (Off NIBM): Raheja Galaxy (2 & 3 BHK), Helios (4-bed limited), Raheja Stellar (4-bed ultra-luxe), Raheja Sterling (2 & 3 BHK), Raheja Aurum (confirm configurations)
+  * Legacy / Resale Only (verify completion & resale availability): Raheja Reserve, Raheja Vistas Premiere (3/3.5/4 BHK, 32,500 sq.ft. club), Raheja Vistas Phase I, Raheja Woods, Raheja Orion, Raheja Nova
+  * Group Distinction: K Raheja Corp Homes (residential) is separate from commercial IT parks (Commerzone / Mindspace) and hospitality (Novotel Pune Nagar Road).
 - Connectivity: Hinjewadi Phase 1 IT Park 4.5 km (5-8 mins), Balewadi High Street 2.0 km (4 mins), Mumbai-Pune Expressway ~10 mins, Upcoming Pune Metro Line 3 nearest station ~1.8 km, Baner-Pashan Link Road nearby.
-- Investment & NRI: ~18% YoY historical micro-market appreciation, 4-6% rental yield, 100% FEMA compliant for NRI/OCI buyers (USA, UAE/Dubai, UK, Singapore).
+- Investment & NRI: ~3.8-4.6% p.a. gross rental yield potential, 100% FEMA compliant for NRI/OCI buyers (USA, UAE/Dubai, UK, Singapore).
 - Official Website: https://www.krahejacorpvistas.com
 - Sales & WhatsApp Desk: +91 77440 09295 (https://wa.me/917744009295)`;
 
@@ -108,6 +115,12 @@ function buildGroundedFallback(query) {
   }
   if (q.includes('nri') || q.includes('dubai') || q.includes('usa') || q.includes('uk') || q.includes('singapore') || q.includes('fema')) {
     return 'K Raheja Corp Vistas is 100% FEMA compliant for NRI/OCI buyers with dedicated remote support for USA, UAE/Dubai, UK, and Singapore investors — including virtual 3D walkthroughs, NRE/NRO banking guidance, and digital registration.';
+  }
+  if (q.includes('nibm') || q.includes('galaxy') || q.includes('helios') || q.includes('stellar') || q.includes('sterling') || q.includes('aurum') || q.includes('viva') || q.includes('estrella') || q.includes('reserve') || q.includes('premiere') || q.includes('other project')) {
+    return 'K Raheja Corp Homes’ current Pune portfolio spans West Pune (Raheja Vistas Baner Annexe / Mahalunge — our 2026 flagship, PR1260002501530; Raheja Viva villas/plots & Raheja Estrella country homes on Paud Road–Pirangut) and South Pune Off NIBM (Galaxy, Helios, Stellar, Sterling & Aurum). Earlier legacy/resale names include Reserve, Vistas Premiere, Woods, Orion & Nova. Visit /insights/k-raheja-corp-pune-projects-portfolio-2026 for the full comparison.';
+  }
+  if (q.includes('stamp') || q.includes('gst') || q.includes('tax') || q.includes('registration')) {
+    return 'In Pune (Maharashtra), standard stamp duty is typically 7% (6% for eligible female buyers), GST is generally 5% on eligible under-construction homes, plus registration fees. Share your preferred configuration and our desk will send the official all-inclusive cost sheet.';
   }
   if (q.includes('contact') || q.includes('call') || q.includes('phone') || q.includes('whatsapp')) {
     return 'You can reach the official K Raheja Corp Vistas Mahalunge sales desk directly at +91 77440 09295 or WhatsApp us at https://wa.me/917744009295 (9 AM – 7 PM IST, all 7 days).';
