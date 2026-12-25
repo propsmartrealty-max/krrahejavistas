@@ -2,7 +2,7 @@
 // Uses global fetch (Node 18+)
 
 const DOMAIN = 'www.krahejacorpvistas.com';
-const INDEXNOW_KEY = 'default-indexnow-key';
+const INDEXNOW_KEY = process.env.INDEXNOW_KEY || 'ffd260a068f7cda2e5a497e552979f8f';
 
 const coreUrls = [
   `https://${DOMAIN}/`,
