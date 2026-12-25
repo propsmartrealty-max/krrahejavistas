@@ -41,11 +41,11 @@ export default function Header() {
         {/* Single Liner Brand Logo & Text */}
         <Link href="/" aria-label="K Raheja Corp Vistas Mahalunge — Home" className="flex items-center gap-2.5 sm:gap-3 group flex-shrink-0">
           <Image 
-            src="/assets/logo.png" 
+            src="/assets/raheja-vistas-emblem-gold.png" 
             alt="K Raheja Corp Vistas Mahalunge Logo" 
-            width={34} 
-            height={34} 
-            className="h-8 w-8 sm:h-9 sm:w-9 object-contain drop-shadow-md group-hover:scale-105 transition-transform" 
+            width={36} 
+            height={36} 
+            className="h-8 w-8 sm:h-9 sm:w-9 object-contain drop-shadow-[0_2px_8px_rgba(212,175,55,0.35)] group-hover:scale-105 transition-transform" 
             priority 
           />
           <div className="flex items-center gap-2">

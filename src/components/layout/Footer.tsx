@@ -10,16 +10,14 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             
             <div className="col-span-1 md:col-span-1">
-              <div className="flex items-center gap-3.5 mb-6">
-                <Image src="/assets/logo.png" alt="K Raheja Vistas Mahalunge Pune" width={48} height={48} className="h-12 w-12 object-contain" />
-                <div className="flex flex-col">
-                  <span className="font-google-sans tracking-tight text-white text-lg font-bold uppercase leading-tight">
-                    K Raheja Vistas
-                  </span>
-                  <span className="text-[10px] tracking-[0.25em] text-[var(--color-luxury-gold)] uppercase font-semibold font-google-sans">
-                    Mahalunge • West Pune
-                  </span>
-                </div>
+              <div className="mb-6">
+                <Image
+                  src="/assets/raheja-vistas-logo-light.png"
+                  alt="Raheja Vistas West Pune — K Raheja Corp Mahalunge"
+                  width={180}
+                  height={120}
+                  className="h-24 w-auto object-contain opacity-95 hover:opacity-100 transition-opacity"
+                />
               </div>
               <p className="text-sm text-gray-400 mb-6 leading-relaxed">
                 Timeless Living Above the City. Experience ultra-luxury 2, 3 &amp; 4 BHK premium deck residences on 7.5 acres at Baner Annexe, Mahalunge by K Raheja Corp.
