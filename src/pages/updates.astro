@@ -1,12 +1,22 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import UpdatesPage from '@/app/updates/page';
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.krahejacorpvistas.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Construction Updates", "item": "https://www.krahejacorpvistas.com/updates" }
+  ]
+};
 ---
 
 <BaseLayout
   title="Construction Updates | K Raheja Corp Vistas Mahalunge"
   description="Live construction progress & timeline for K Raheja Vistas Mahalunge: slabs, twin clubhouses & possession milestones. MahaRERA PR1260002501530."
   canonical="https://www.krahejacorpvistas.com/updates"
+  schemas={[breadcrumbSchema]}
 >
   <UpdatesPage client:load />
 </BaseLayout>

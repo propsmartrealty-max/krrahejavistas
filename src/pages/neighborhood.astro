@@ -1,12 +1,22 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import NeighborhoodPage from '@/app/neighborhood/page';
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.krahejacorpvistas.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Mahalunge Neighborhood", "item": "https://www.krahejacorpvistas.com/neighborhood" }
+  ]
+};
 ---
 
 <BaseLayout
   title="Mahalunge Neighborhood | K Raheja Corp Vistas Mahalunge"
   description="Explore the strategic Baner Annexe neighborhood, Hinjewadi IT corridor proximity, upcoming Metro Line 3, and elite healthcare and educational institutions."
   canonical="https://www.krahejacorpvistas.com/neighborhood"
+  schemas={[breadcrumbSchema]}
 >
   <NeighborhoodPage client:load />
 </BaseLayout>

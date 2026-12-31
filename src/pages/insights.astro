@@ -1,12 +1,40 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import InsightsPage from '@/app/insights/page';
+import { FEATURED_ARTICLES } from '@/data/insights';
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.krahejacorpvistas.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Market Insights", "item": "https://www.krahejacorpvistas.com/insights" }
+  ]
+};
+
+const collectionSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Market Insights & Buyer Guides | K Raheja Corp Vistas Mahalunge",
+  "url": "https://www.krahejacorpvistas.com/insights",
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": FEATURED_ARTICLES.length,
+    "itemListElement": FEATURED_ARTICLES.map((article, index) => ({
+      "@type": "ListItem",
+      "position": index + 1,
+      "url": `https://www.krahejacorpvistas.com/${article.slug}`,
+      "name": article.title
+    }))
+  }
+};
 ---
 
 <BaseLayout
   title="Market Insights | K Raheja Corp Vistas Mahalunge"
   description="Expert real estate insights, market reports, and investment guides for Pune's luxury property market. Authoritative analysis on Mahalunge, Baner Annexe, and West Pune."
   canonical="https://www.krahejacorpvistas.com/insights"
+  schemas={[breadcrumbSchema, collectionSchema]}
 >
   <InsightsPage client:load />
 </BaseLayout>
