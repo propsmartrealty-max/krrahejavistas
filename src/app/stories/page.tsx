@@ -28,7 +28,7 @@ const stories = [
     coverColor: 'from-slate-900 to-zinc-800',
     emoji: '🏠',
     slides: [
-      { headline: 'The 3 BHK Deck Residence.', body: 'Over 1,400 sq ft of thoughtfully designed ultra-luxury living space. Starting from ₹1.45 Cr.' },
+      { headline: 'The 3 BHK Deck Residence.', body: '1,110.84 sq.ft. RERA carpet of thoughtfully designed luxury living space. Starting from ₹1.62 Cr*.' },
       { headline: 'Private Deck Living.', body: 'Every 3 BHK features an expansive private deck — an extension of your living room into the open sky.' },
       { headline: 'Crafted Interiors.', body: 'Premium marble flooring, modular kitchens and smart home automation pre-installed.' },
       { headline: 'MahaRERA Registered.', body: 'PR1260002501530. Complete transparency and buyer protection guaranteed.' },

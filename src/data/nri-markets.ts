@@ -9,7 +9,7 @@ export const NRI_MARKETS: Record<string, {
     headline: 'Invest in Pune\'s Most Coveted Address from Dubai',
     subheadline: 'Repatriate wealth, secure your family\'s future, and build a legacy back home.',
     title: 'Invest in Pune Real Estate from Dubai | K Raheja Vistas Mahalunge',
-    description: 'NRI real estate investment opportunity from Dubai (UAE). K Raheja Vistas Mahalunge offers ultra-luxury 2 & 3 BHK deck residences in West Pune with 18% YoY appreciation.',
+    description: 'NRI property investment from Dubai (UAE). K Raheja Vistas Mahalunge offers luxury 2, 3 & 4 BHK deck homes in West Pune near Hinjewadi IT Park.',
     benefits: [
       'Fully FEMA-compliant NRI purchase process with remote documentation',
       'Dedicated NRI Relationship Manager in Dubai & Middle East timezone',

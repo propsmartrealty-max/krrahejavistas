@@ -60,7 +60,7 @@ const relatedArticles = FEATURED_ARTICLES.filter((a) => a.routeSlug !== article.
 ---
 
 <BaseLayout
-  title={`${article.title} | K Raheja Corp Vistas Mahalunge`}
+  title={article.title.length <= 48 ? `${article.title} | K Raheja Vistas` : article.title}
   description={article.excerpt}
   keywords={`${article.title}, K Raheja Corp Vistas Mahalunge, Mahalunge real estate, Baner Annexe Pune, MahaRERA PR1260002501530`}
   canonical={canonicalUrl}

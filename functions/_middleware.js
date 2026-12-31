@@ -112,11 +112,11 @@ export async function onRequest(context) {
     </item>
     <item>
       <g:id>krv-4bhk-premium-001</g:id>
-      <g:title><![CDATA[K Raheja Vistas - Spacious 4 BHK Premium Home, Baner Annexe Pune]]></g:title>
-      <g:description><![CDATA[Palatial 4 BHK premium home at K Raheja Vistas Mahalunge. Multi-generational luxury living with private decks, panoramic views, and resort-style amenities in West Pune.]]></g:description>
+      <g:title><![CDATA[K Raheja Vistas - Spacious 4 BHK Royal Home, Baner Annexe Pune]]></g:title>
+      <g:description><![CDATA[Palatial 4 BHK royal deck residence at K Raheja Vistas Mahalunge. Multi-generational luxury living with private decks, panoramic views, and resort-style amenities in West Pune.]]></g:description>
       <g:link>https://${CANONICAL_HOST}/project/floorplans?type=4bhk</g:link>
       <g:image_link>https://${CANONICAL_HOST}/assets/actual_clubhouse.jpg</g:image_link>
-      <g:price>18800000.00 INR</g:price>
+      <g:price>27400000.00 INR</g:price>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:brand><![CDATA[K Raheja Corp]]></g:brand>

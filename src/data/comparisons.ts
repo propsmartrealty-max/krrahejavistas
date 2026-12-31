@@ -7,7 +7,7 @@ export const COMPARISONS: Record<string, {
 }> = {
   'k-raheja-vistas-vs-godrej-hillside-mahalunge': {
     title: 'K Raheja Vistas vs Godrej Hillside Mahalunge | Which is Better?',
-    description: 'Detailed comparison of K Raheja Vistas Mahalunge vs Godrej Hillside — price, amenities, location, configurations, MahaRERA compliance and investment potential in West Pune.',
+    description: 'Compare K Raheja Vistas Mahalunge vs Godrej Hillside — prices, amenities, carpet areas, location, MahaRERA & ROI in West Pune.',
     h1: 'K Raheja Vistas vs Godrej Hillside — Complete Comparison 2026',
     competitor: 'Godrej Hillside Mahalunge',
     competitorLocation: 'Mahalunge, Pune',

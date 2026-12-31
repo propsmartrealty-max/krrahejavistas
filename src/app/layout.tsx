@@ -193,8 +193,8 @@ const jsonLd = {
     {
       "@type": "Offer",
       "name": "3 BHK Ultra-Luxury Deck Residences",
-      "description": "3 BHK premium deck residences at K Raheja Vistas Mahalunge starting from ₹1.45 Crore.",
-      "price": "14500000",
+      "description": "3 BHK Signature deck residences at K Raheja Vistas Mahalunge starting from ₹1.62 Crore*.",
+      "price": "16200000",
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
       "url": `${DOMAIN}/configurations/3-bhk-luxury-deck-apartments-mahalunge-pune`,

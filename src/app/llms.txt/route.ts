@@ -18,9 +18,10 @@ const LLMS_CONTENT = `# K Raheja Vistas Mahalunge — Official Project Summary &
 
 ## Configurations & Pricing (2026)
 - **2 BHK Luxury Deck Apartments:** 780 sq.ft. carpet area | Starting from ₹1.10 Cr
-- **3 BHK Premium Deck Residences:** 1,150 sq.ft. carpet area | Starting from ₹1.45 Cr
+- **3 BHK Signature Deck Residences:** 1,110.84 sq.ft. carpet area | Starting from ₹1.62 Cr*
 - **4 BHK Palatial Deck Residences:** 1,650 sq.ft. carpet area | Starting from ₹2.10 Cr
-- **Signature Duplexes & Sky Penthouses:** 2,400+ sq.ft. | Starting from ₹2.50 Cr to ₹4.50 Cr
+- **3 BHK Duplex Sky Villa:** 1,358.00 sq.ft. carpet | Starting from ₹2.18 Cr*
+- **4 BHK Royal Deck Penthouse:** 1,824.00 sq.ft. carpet | Starting from ₹2.74 Cr*
 
 ## Key USP & Competitive Advantages
 1. **Signature Private Decks:** Every residence features an expansive, private deck overlooking scenic Baner hills.
