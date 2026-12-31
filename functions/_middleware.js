@@ -295,8 +295,36 @@ export async function onRequest(context) {
   newHeaders.set("X-Crawler-Type", isAiSearchEngine ? "AI-Search" : isGooglebot ? "Googlebot" : isSearchEngine ? "Search-Engine" : "Human-Visitor");
 
   const isPublicApiFeed = pathname === "/api/ai-context" || pathname === "/api/google-merchant-feed";
+  const isCoreHtmlRoute =
+    pathname === "/" ||
+    pathname === "/neighborhood" ||
+    pathname === "/insights" ||
+    pathname === "/stories" ||
+    pathname === "/updates" ||
+    pathname === "/privacy-policy" ||
+    pathname === "/terms" ||
+    pathname.startsWith("/project/") ||
+    pathname.startsWith("/insights/") ||
+    pathname.startsWith("/compare/") ||
+    pathname.startsWith("/nri/") ||
+    pathname.startsWith("/localized/");
+  const isStaticFile = /\.(xml|txt|json|ico|svg|png|jpg|jpeg|webp|css|js|woff2?|map|webmanifest)$/i.test(pathname);
+  const isThinProgrammaticRoute =
+    !isStaticFile &&
+    !pathname.startsWith("/api/") &&
+    !pathname.startsWith("/_astro/") &&
+    !pathname.startsWith("/.well-known/") &&
+    !pathname.startsWith("/assets/") &&
+    !isCoreHtmlRoute;
+
   if (status === 404 || pathname.startsWith("/campaign/") || (pathname.startsWith("/api/") && !isPublicApiFeed)) {
     newHeaders.set("X-Robots-Tag", "noindex, nofollow");
+  } else if (isThinProgrammaticRoute) {
+    // Google SEO Recovery: keep thin programmatic templates crawlable for PageRank
+    // while removing them from the search index (matching BaseLayout noindex={true}).
+    newHeaders.set("X-Robots-Tag", "noindex, follow");
+    newHeaders.set("Cache-Control", "public, max-age=0, s-maxage=86400, stale-while-revalidate=3600");
+    newHeaders.set("Vary", "Accept");
   } else {
     newHeaders.set("X-Robots-Tag", "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1");
     if (!pathname.startsWith("/api/")) {
