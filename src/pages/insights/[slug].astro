@@ -26,9 +26,11 @@ const articleSchema = {
   '@type': 'NewsArticle',
   headline: article.title,
   description: article.excerpt,
+  articleSection: article.category,
+  keywords: `${article.category}, K Raheja Corp Vistas Mahalunge, Baner Annexe Pune, MahaRERA PR1260002501530`,
   image: 'https://www.krahejacorpvistas.com/assets/og-image.jpg',
   datePublished: article.publishedDate,
-  dateModified: new Date().toISOString(),
+  dateModified: article.publishedDate,
   author: {
     '@type': 'Organization',
     name: 'K Raheja Corp Homes',
@@ -75,6 +77,10 @@ const relatedArticles = FEATURED_ARTICLES.filter((a) => a.routeSlug !== article.
         <div class="flex flex-wrap items-center gap-3 mb-4 text-xs uppercase tracking-widest">
           <span class="text-[var(--color-luxury-gold)] font-bold">{article.badge} · {article.category}</span>
           <span class="text-white/40">•</span>
+          <time datetime={article.publishedDate} class="text-white/60">
+            {new Date(article.publishedDate).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}
+          </time>
+          <span class="text-white/40">•</span>
           <span class="text-white/60">{article.readTime} read</span>
           <span class="text-white/40">•</span>
           <span class="text-emerald-400 font-semibold">MahaRERA: PR1260002501530</span>
@@ -86,6 +92,24 @@ const relatedArticles = FEATURED_ARTICLES.filter((a) => a.routeSlug !== article.
           {article.excerpt}
         </p>
       </header>
+
+      {/* Jump-to Table of Contents (HTML5 nav for SERP sitelinks) */}
+      {article.sections.length > 1 && (
+        <nav aria-label="Article table of contents" class="mb-10 p-6 rounded-2xl bg-black/30 border border-white/10">
+          <div class="text-[11px] uppercase tracking-[0.2em] text-[var(--color-luxury-gold)] font-bold mb-3">
+            In This Guide
+          </div>
+          <ol class="space-y-2 text-sm text-white/80 list-decimal list-inside">
+            {article.sections.map((section, idx) => (
+              <li>
+                <a href={`#section-${idx + 1}`} class="hover:text-[var(--color-luxury-gold)] transition-colors">
+                  {section.heading}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )}
 
       {/* Key Metrics Grid */}
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
@@ -99,8 +123,8 @@ const relatedArticles = FEATURED_ARTICLES.filter((a) => a.routeSlug !== article.
 
       {/* Article Body */}
       <div class="glass-panel p-8 sm:p-12 rounded-3xl border border-white/10 bg-black/40 space-y-10 mb-16">
-        {article.sections.map((section) => (
-          <section class="space-y-4">
+        {article.sections.map((section, idx) => (
+          <section id={`section-${idx + 1}`} class="space-y-4 scroll-mt-28">
             <h2 class="text-2xl sm:text-3xl font-serif text-[var(--color-luxury-pearl)] font-light">
               {section.heading}
             </h2>
@@ -142,8 +166,8 @@ const relatedArticles = FEATURED_ARTICLES.filter((a) => a.routeSlug !== article.
       </div>
 
       {/* Related Market Insights */}
-      <div class="mb-12">
-        <h3 class="text-2xl font-serif text-[var(--color-luxury-pearl)] mb-6">More Market Insights</h3>
+      <aside aria-label="Related Market Insights" class="mb-12">
+        <h2 class="text-2xl font-serif text-[var(--color-luxury-pearl)] mb-6">More Market Insights</h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {relatedArticles.map((rel) => (
             <a
@@ -153,14 +177,14 @@ const relatedArticles = FEATURED_ARTICLES.filter((a) => a.routeSlug !== article.
               <span class="text-[11px] text-[var(--color-luxury-gold)] uppercase tracking-widest font-bold block mb-2">
                 {rel.badge} · {rel.category}
               </span>
-              <h4 class="text-lg font-serif text-white group-hover:text-[var(--color-luxury-gold)] transition-colors mb-2">
+              <h3 class="text-lg font-serif text-white group-hover:text-[var(--color-luxury-gold)] transition-colors mb-2">
                 {rel.title}
-              </h4>
+              </h3>
               <span class="text-xs text-white/40 uppercase tracking-wider">{rel.readTime} read</span>
             </a>
           ))}
         </div>
-      </div>
+      </aside>
     </div>
   </article>
 

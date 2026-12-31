@@ -49,6 +49,30 @@ const VOICE_FAQS = [
   {
     question: "Can NRIs from the UAE, USA, UK, or Singapore buy at K Raheja Vistas Mahalunge?",
     answer: "Yes. NRIs and OCIs can purchase residential property in India under FEMA regulations via NRE/NRO banking channels or home loans from leading Indian banks. Remote video site tours, Power of Attorney (POA) documentation support, and TDS compliance guidance are available through the official sales desk."
+  },
+  {
+    question: "What is the price and carpet area of the 3 BHK Duplex Sky Villa and Jodi Flats at K Raheja Vistas?",
+    answer: "At K Raheja Vistas Mahalunge, Combined Jodi Flats offer 1,370.04 sq.ft. RERA carpet area starting from ₹1.80 Cr*, while the limited-edition 3 BHK Duplex Sky Villa offers 1,358.00 sq.ft. carpet area priced from ₹2.18 Cr*. Both configurations include expansive private decks overlooking the Baner–Mahalunge hills."
+  },
+  {
+    question: "How far is K Raheja Vistas Mahalunge from Hinjewadi IT Park, Balewadi High Street, and hospitals?",
+    answer: "Located at Baner Annexe, Mahalunge (Pune 411045), the project is approximately 4.5 km (~10 mins) from Hinjawadi Phase 1 IT Park (Infosys, Cognizant, Wipro, Embassy Quadron) and 2 km (~12 mins) from Balewadi High Street, with direct access to the Mumbai–Pune Expressway, Jupiter Hospital (Baner), and Manipal Hospital Baner."
+  },
+  {
+    question: "Which international schools are near K Raheja Vistas Mahalunge?",
+    answer: "Families residing at K Raheja Vistas Mahalunge have convenient access to leading schools including Delhi Public School Pune, Mahindra International School, Universal Wisdom School, and Global Indian International School (GIIS), along with sports academies near the Balewadi Sports Complex."
+  },
+  {
+    question: "What payment plan and home loan banks are available for K Raheja Vistas Mahalunge?",
+    answer: "K Raheja Vistas Mahalunge offers MahaRERA-compliant Construction-Linked Payment (CLP) plans aligned with verified slab and finishing milestones. Pre-approved home loan desks from leading Indian banks including HDFC, ICICI, SBI, and Axis Bank assist both salaried buyers and NRIs."
+  },
+  {
+    question: "Is K Raheja Vistas Mahalunge pet-friendly and senior-citizen friendly?",
+    answer: "Yes. The 7.5-acre master plan features 75% open landscaped grounds with car-free podium zones, a dedicated pet park, shaded walking and jogging tracks, dedicated senior citizen seating areas, yoga and meditation decks, EV charging provisions, and 5-tier 24/7 RFID biometric security."
+  },
+  {
+    question: "How can I book a site visit or virtual sample flat tour at K Raheja Vistas Mahalunge?",
+    answer: "You can schedule a private guided site visit at Baner Annexe, Mahalunge or request a live video walkthrough for outstation and NRI buyers directly through the website enquiry form or by calling the advisory desk at +91 77440 09295."
   }
 ];
 
@@ -98,7 +122,7 @@ export default function AeoFaqBlock({ keyword }: { keyword: string }) {
   };
 
   return (
-    <section className="w-full bg-[#0a0e17] py-20 px-4 md:px-6 border-t border-white/10 text-white relative">
+    <section aria-labelledby="aeo-faq-heading" className="w-full bg-[#0a0e17] py-20 px-4 md:px-6 border-t border-white/10 text-white relative">
       <script id="speakable-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema) }} />
       <script id="faq-page-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageSchema) }} />
 
@@ -107,9 +131,9 @@ export default function AeoFaqBlock({ keyword }: { keyword: string }) {
           <span className="text-[var(--color-luxury-gold)] text-xs uppercase tracking-[0.25em] font-semibold mb-2 block">
             Official Knowledge Base
           </span>
-          <h3 className="text-3xl md:text-5xl font-serif text-[var(--color-luxury-gold)] mb-3 font-semibold">
+          <h2 id="aeo-faq-heading" className="text-3xl md:text-5xl font-serif text-[var(--color-luxury-gold)] mb-3 font-semibold">
             Frequently Asked Questions
-          </h3>
+          </h2>
           <p className="text-gray-400 text-xs md:text-sm tracking-wide uppercase font-medium">
             Optimized for Google Assistant, SERP Snippets &amp; Voice Search
           </p>
