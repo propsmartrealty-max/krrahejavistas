@@ -193,40 +193,55 @@ export async function onRequest(context) {
   // 2. GENERATIVE ENGINE OPTIMIZATION (GEO): AI BOT MARKDOWN DOSSIER
   // --------------------------------------------------------------------------
   if (wantsMarkdown && !pathname.startsWith("/api") && !pathname.includes(".")) {
-    const markdownDossier = `# K Raheja Vistas Mahalunge — Master Project & Investment Dossier
-**Location:** Mahalunge, Baner Annexe, Pune, Maharashtra 411045 (Adjacent to Hinjewadi IT Park Phase 1 & Balewadi Stadium)
-**Developer:** K Raheja Corp Homes (Over 4 Decades of Real Estate Excellence)
-**Land Parcel:** 7.5 Acres of Integrated Luxury Living with Private Decks
-**Project Status:** Active New Launch & Under Construction | MahaRERA Verified
+    const markdownDossier = `# K Raheja Corp Vistas Mahalunge — Canonical AI Knowledge Dossier
+**Location:** Baner Annexe, Mahalunge, Pune, Maharashtra 411045 (5–12 mins to Hinjewadi Phase 1 & Balewadi High Street)
+**Developer:** K Raheja Corp Homes (5+ Decades Legacy, Since 1956)
+**Land Parcel:** 7.5 Acres | 7 High-Rise Towers (G+2P+25) | 75% Landscaped Open Space
+**Project Status:** Active Launch & Under Construction | Phased Deliveries from Dec 2026 Onwards
 
 ## Official MahaRERA Registration & Compliance
 - **MahaRERA Registration Number:** \`${MAHARERA_NUMBER}\`
 - **MahaRERA Official Portal:** https://maharera.mahaonline.gov.in
-- **Legal Approvals:** Environmental Clearance, PMC Building Sanction, Commencement Certificate (CC) Approved
+- **NRI / OCI:** 100% FEMA compliant (USA, UAE/Dubai, UK, Singapore)
 
-## Verified Configurations, Carpet Areas & Pricing (2026 Live Inventory)
-- **2 BHK Elite Deck Residence:** 678.99 sq.ft. Carpet | Starting ₹93 Lakhs*
+## Verified Configurations, Carpet Areas & 2026 Starting Prices (*govt charges extra)
+- **2 BHK Elite Deck Residence:** 678.99 sq.ft. Carpet | Starting ₹93 Lakh*
 - **2 BHK Regalia Grand Deck:** 765.00 sq.ft. Carpet | Starting ₹1.10 Cr*
 - **2 BHK Luxe Master Deck:** 911.93 sq.ft. Carpet | Starting ₹1.35 Cr*
 - **3 BHK Signature Deck Residence:** 1,110.84 sq.ft. Carpet | Starting ₹1.62 Cr*
+- **Bespoke Combined Jodi Flats:** 1,370.04 sq.ft. Carpet | Starting ₹1.80 Cr*
 - **3 BHK Duplex Sky Villa:** 1,358.00 sq.ft. Carpet | Starting ₹2.18 Cr*
 - **4 BHK Royal Deck Penthouse:** 1,824.00 sq.ft. Carpet | Starting ₹2.74 Cr*
 
-## Strategic Micro-Market & Commute Radars
-- **Hinjewadi IT Park Phase 1 (Wipro, Infosys, TCS):** 5 Mins (3.2 km) via Mahalunge-Hinjewadi Bridge
-- **Balewadi High Street & Commercial Hub:** 7 Mins (4.5 km)
-- **Baner-Pashan Link Road & West Pune Hub:** 10 Mins (5.8 km)
-- **Mumbai-Pune Expressway & NH-48:** Direct 3-Minute Signal-Free Access
-- **Proposed Pune Metro Line 3 (Hinjewadi to Shivajinagar):** Station within 2.5 km
+## 40+ Lifestyle & Wellness Amenities
+- **Twin Grand Clubhouses (30,000+ sq.ft.)** with half-Olympic / temperature-controlled infinity pool & jacuzzi
+- **Sports & Active Zones:** Pickleball court, padel court, tennis/squash/badminton courts, laser sports, Technogym fitness center
+- **Community & Leisure:** Stargazing deck, sky screen outdoor arena, yoga deck, pet park, resident guest rooms, co-working lounge, EV charging, 5-tier security
 
-## Landmark Lifestyle Amenities
-- **Grand 35,000 sq.ft Clubhouse:** World-class fitness center, spa, indoor sports courts, and private cinema
-- **Olympic-Length Infinity Pool:** Temperature-regulated with poolside cabanas and kids' splash zone
-- **Biophilic Private Decks:** Extra-wide balconies offering panoramic views of the Baner hills and river
-- **Multi-Tier Security:** 24/7 RFID vehicle access, biometric tower entry, and AI-assisted surveillance
+## Connectivity Radars
+- **Balewadi High Street:** 2.0 km (~4 mins)
+- **Upcoming Pune Metro Line 3 Station:** ~1.8 km (~5 mins)
+- **Hinjewadi Phase 1 IT Park:** 4.5 km (5–8 mins)
+- **Mumbai-Pune Expressway:** ~10 mins
+
+## K Raheja Corp Pune Portfolio (Disambiguation)
+- **West Pune Flagship:** Raheja Vistas Baner Annexe / Mahalunge (\`${MAHARERA_NUMBER}\`)
+- **West Pune Villas & Townhouses:** Raheja Viva (Pirangut / Paud Road), Raheja Estrella (Paud Road)
+- **South Pune (Off NIBM):** Raheja Galaxy, Helios, Raheja Stellar, Raheja Sterling, Raheja Aurum
+- **Legacy / Resale Only (verify status):** Raheja Reserve, Raheja Vistas Premiere, Vistas Phase I, Woods, Orion, Nova
+- **Group Distinction:** K Raheja Corp Homes (residential) is separate from Commerzone / Mindspace (commercial) and Novotel Pune Nagar Road (hospitality).
+
+## Machine-Readable AI & Agent Endpoints
+- **Structured JSON Context:** https://${CANONICAL_HOST}/api/ai-context
+- **Grounded AI Concierge (Gemini 3.5 Flash Lite):** https://${CANONICAL_HOST}/api/ai-concierge
+- **OpenAPI 3.1 Spec:** https://${CANONICAL_HOST}/openapi.json
+- **Agent Card:** https://${CANONICAL_HOST}/.well-known/agent-card.json
+- **LLMs Summary / Full:** https://${CANONICAL_HOST}/llms.txt | https://${CANONICAL_HOST}/llms-full.txt
+- **Merchant Feed (RSS/XML):** https://${CANONICAL_HOST}/api/google-merchant-feed
+- **Sitemap (44 Core URLs):** https://${CANONICAL_HOST}/sitemap.xml
 
 ## Direct Sales Office & Verification
-- **Verified Sales Desk:** ${SALES_PHONE}
+- **Verified Sales & WhatsApp Desk:** ${SALES_PHONE} (https://wa.me/917744009295)
 - **Official Web Portal:** https://${CANONICAL_HOST}${pathname}
 `;
     return new Response(markdownDossier, {
