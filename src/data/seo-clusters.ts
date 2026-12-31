@@ -8,7 +8,7 @@ export const seoClusters = [
   {
     slug: 'k-raheja-vistas-baner-annexe',
     title: 'K Raheja Vistas Baner Annexe | Premium Apartments',
-    description: 'K Raheja Vistas Baner Annexe offers luxurious 2, 3 & 4 BHK duplex apartments. Experience timeless architecture just 1.5 km from Hinjewadi IT Park.',
+    description: 'K Raheja Vistas Baner Annexe offers luxurious 2, 3, 3 BHK duplex & 4 BHK apartments. Experience timeless architecture just 1.5 km from Hinjewadi IT Park.',
     type: 'project',
   },
   {
@@ -31,8 +31,8 @@ export const seoClusters = [
   },
   {
     slug: '4-bhk-k-raheja-vistas',
-    title: '4 BHK Duplex Residences | K Raheja Vistas',
-    description: 'Bespoke 4 BHK duplex homes designed for the global elite. Crown jewel of West Pune real estate at Baner Annex.',
+    title: '3 BHK Duplex Sky Villas & 4 BHK Royal | K Raheja Vistas',
+    description: 'Bespoke 3 BHK duplex sky villas (from ₹2.18 Cr*) and 4 BHK royal deck penthouses (from ₹2.74 Cr*) at K Raheja Vistas Baner Annexe, West Pune.',
     type: 'configuration',
   },
   // We can scale this to 200+ programmatically. For demonstration, we seed the most crucial clusters.

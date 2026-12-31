@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "luxury apartments Baner Pune",
     "2 BHK Baner Annex",
     "3 BHK luxury deck apartments Pune",
-    "4 BHK duplex Mahalunge",
+    "3 BHK duplex Mahalunge",
     "K Raheja Vistas vs Godrej Hillside",
     "invest in Pune real estate from Dubai",
     "MahaRERA PR1260002501530",
