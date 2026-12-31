@@ -3,7 +3,7 @@
  * Cross-AI Concierge Gateway for K Raheja Corp Vistas Mahalunge.
  *
  * Provider Cascade (peak reliability, zero downtime):
- *  1. Google Gemini API (env.GEMINI_API_KEY, default model: gemini-2.5-flash)
+ *  1. Google Gemini API (env.GEMINI_API_KEY, default model: gemini-3.5-flash-lite)
  *  2. Cloudflare Workers AI (env.AI binding, if attached)
  *  3. OpenAI / ChatGPT API (env.OPENAI_API_KEY, default model: gpt-4o-mini)
  *  4. Deterministic MahaRERA-verified knowledge engine (always available)
@@ -144,7 +144,7 @@ async function callGemini(messages, apiKey, model) {
         contents,
         generationConfig: {
           temperature: 0.35,
-          maxOutputTokens: 320,
+          maxOutputTokens: 450,
           topP: 0.9,
         },
       }),

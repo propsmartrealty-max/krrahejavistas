@@ -3,7 +3,7 @@
   "info": {
     "title": "K Raheja Corp Vistas Mahalunge — Official AI & Property API",
     "version": "1.0.0",
-    "description": "Official machine-readable API for K Raheja Corp Vistas Mahalunge (Baner Annexe, Pune). MahaRERA: PR1260002501530. Supports Google Gemini, ChatGPT Custom GPT Actions, Perplexity, Claude, and autonomous AI agents.",
+    "description": "Official machine-readable API for K Raheja Corp Vistas Mahalunge (Baner Annexe, Pune). MahaRERA: PR1260002501530. Primary AI model: Google Gemini 3.5 Flash Lite with Cloudflare Workers AI, OpenAI gpt-4o-mini, and deterministic MahaRERA-grounded fallback. Supports Google Search, ChatGPT Search (OAI-SearchBot), Perplexity, Claude, and autonomous AI agents.",
     "contact": {
       "name": "K Raheja Corp Vistas Sales Desk",
       "url": "https://www.krahejacorpvistas.com",
